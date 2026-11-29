@@ -16,7 +16,7 @@ The Mayflower left Plymouth, England on 1620-09-06 with 102 passengers. During t
 
 They arrived on 1620-11-09 off the coast of Cape Cod. They wanted to travel southward to the designated landing site, but they were dangerously low on resources and winter was coming.
 
-They had to survive the first winter on board the ship because they couldn't build settlements, and 45 of the 102 died from the cramped conditions and limited living space. The Puritans may have had a celebration that emulated the Feast of Tabernacles (Leviticus 23:39), but it wasn't called Thanksgiving and was largely designed to honor the dead.
+They had to survive the first winter on board the ship because they couldn't build settlements, and 45 of the 102 died from the cramped conditions and limited living space. The Puritans may have had a celebration that emulated the Feast of Tabernacles (Leviticus 23:39), but it wasn't called Thanksgiving and was largely established to honor the dead.
 
 In March that next year, they met the local native tribe. There was general distrust, but they exchanged gifts and established a formal peace treaty. Further, over the next year or so the natives taught them quite a few skills to survive, especially a particular native named Squanto. The Pilgrims held a feast with them, probably sometime around October, where both sides contributed. The actual encounter involved 90 armed natives, who heard the celebratory gunfire, and they may have arrived either because they presumed the colonists were under attack or because they thought the colonists had betrayed the treaty.
 
