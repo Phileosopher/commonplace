@@ -24,6 +24,8 @@ Heat transfers through 3 major methods:
 
 All atoms exert an incredibly small attractive force toward each other, called "gravity". This is usually irrelevant for the sake of measuring anything, unless it's dealing with massive objects (like stars). However, a large enough object will pull on things to tweak that smaller object's existing motion to make the smaller object travel in an elliptical "orbit" around the larger one. When smaller things are *very* close to larger things (e.g., standing on a planet), the gravity makes things go downward very fast.
 
+While we think we're familiar with gravity, its actual force is a mystery to us. One of the best theories so far is that gravity is actually the curvature of spacetime, and objects are therefore pulled in by that curvature.
+
 ## Waves and kinetic energy
 
 Atoms interact with other atoms by various forces:

@@ -274,4 +274,6 @@ Prosecutor's fallacy - we reject an event's explanation even though our preferre
 
 Reactive devaluation - we assume information from an enemy has less value
 
+Technological bias/nature-technology dichotomy - we make sweeping distinctions between natural and [human-made](technology.md) things
+
 Unqualified source - we assume, for whatever reason, that something is a reliable source when it isn't
