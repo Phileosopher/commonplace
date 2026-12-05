@@ -3,7 +3,7 @@
 
 Essentially, cybersecurity is [security](safety-security.md), but applied to computers and their information, broadly called "assets". Since not all information in a computer is the same, some of that information is higher-priority than other information and needs more security.
 
-- It's worth noting that the idea of cybersecurity broadens to "information security" or "infosec" when it deals with the people involved, while cybersecurity is the maintenance of the systems themselves.
+- It's worth noting that the idea of cybersecurity broadens to "information security" or "infosec" when it deals with the people involved, while cybersecurity is the maintenance of the systems themselves, but "cyber" has some pretty cool implications from [hacking culture](mind-creativity-hacking.md) so it's likely going to be the industry term forever.
 
 Most aspiring information security professionals wil try to jump across many of the domain specializations necessary:
 
@@ -120,7 +120,7 @@ Keeping multiple redundant systems allows a safe solution in case anything is ta
 
 However, decentralization is *much* easier if the data doesn't change (such as with [torrenting](cs-distsys-p2p-torrent.md)).
 
-Further, the attack vectors are multiplied in relation to the number of decentralized nodes. If there's any sort of [exploit](cs-infosec-exploits.md) on one node, the entire system could be at risk.
+Further, the attack vectors are multiplied in relation to the number of decentralized nodes. If there's any sort of [exploit](cs-infosec-pentest-method.md) on one node, the entire system could be at risk.
 
 ## The cybersecurity community
 

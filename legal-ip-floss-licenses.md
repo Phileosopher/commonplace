@@ -23,7 +23,7 @@ There are many [licensing options](people-contracts.md) specifically for publish
   - LGPL versions run parallel to GPL.
 - The GNU Affero General Public License (AGPL) is almost the same as the GPL, but clarifies that licensed software running over a network will share its source code.
   - Since the AGPL also sends over identification information, the AGPL is *not* in the spirit of open-source because it doesn't respect privacy.
-- The GNU All-Permissive License is useful for small supporting files and [README files](language-writing-documentation.md) contained inside software.
+- The GNU All-Permissive License is useful for small supporting files and [README files](language-text-documentation.md) contained inside software.
 - The Perl Foundation's [Artistic License 2.0](https://www.perlfoundation.org/artistic-license-20.html) is completely GPL-compatible.
 - The [Apache License, version 2.0](https://www.apache.org/licenses/LICENSE-2.0) is almost the same as the GPL, but its relationship is complicated.
   - Apache-licensed software is compatible with GPLv3, but GPLv3 software does *not* work with Apachev2, mostly because Apache gives more legal constraint on warranties and indemnity.

@@ -95,7 +95,7 @@ The most effective place for meditation comes through how we can better [respond
 - Whenever feelings arise, learn to repeat the mantra, "I'm having an emotional reaction, and that's okay."
 - At the end of any meditation session, you should only be focused on what you can actually do.
 
-If you have any trouble, [write down](language-writing.md) "I fear...", then list those fears as they arise.
+If you have any trouble, [write down](language-text.md) "I fear...", then list those fears as they arise.
 
 - At the end, you should throw out or delete the list, which [symbolizes](symbols.md) that the fears don't really matter.
 - If you find anything that makes you angry, write down "I am angry at (a being or institution) because I fear..." and fill it in.

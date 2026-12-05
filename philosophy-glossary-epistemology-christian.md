@@ -26,7 +26,7 @@ Many domains of understanding can work well without any conflict:
   - We are held individually and uncompromisingly responsible for our innermost desires and beliefs, not just our actions (i.e., internalism).
 - **Linguistic determinism**, as well as **descriptivism**, can have a Christian basis.
   - However, **linguistic relativism** can't be complete, since that would make the Bible partly irrelevant.
-- **Logical atomism** can help us to [understand the primitives](https://trendless.tech/primitives/) that hold up what we believe.
+- **Logical atomism** can help us to [understand the primitives](https://gainedin.site/abstractions/) that hold up what we believe.
 - **Phenomenalism** gives some relativistic view on how we perceive, which can work up to a point.
 
 Both **externism** and **solipsism** (as well as **transcendental idealism** and **Hegelianism**) are possible, but difficult because we're not supposed to lean on our own understanding (Proverbs 3:5).

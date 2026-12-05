@@ -17,7 +17,7 @@ The easiest way to write mathematical language is with LaTeX code, which creates
 In the same way that language can be made infinitely complex, math can be made infinitely complex.
 
 - It is entirely possible to convert "1=1" into an abominable puzzle of many calculated steps. Some math majors intentionally submit term papers in this way.
-- Like with [writing well](language-writing.md), a mathematician's best formulas should be expressed as simply as possible.
+- Like with [writing well](language-text.md), a mathematician's best formulas should be expressed as simply as possible.
   - Unfortunately, most mathematicians are [technical idiots](https://gainedin.site/idiot/), so it's not likely to change anytime soon.
 
 ## Functions

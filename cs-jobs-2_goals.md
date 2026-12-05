@@ -32,7 +32,7 @@ To land a role beyond customer service or [technology] technician, you *must* kn
 
 Not all technologies give equal opportunities:
 
-- Using *ancient* languages (like Lisp or COBOL) is highly valuable for specific roles and "[soft understanding](https://trendless.tech/primitives/)", but there aren't many jobs for them.
+- Using *ancient* languages (like Lisp or COBOL) is highly valuable for specific roles and "[soft understanding](https://gainedin.site/abstractions/)", but there aren't many jobs for them.
 - Try to avoid dying stars (like Perl and Objective-C) unless you have something very specific in mind, since you'll have to learn new "syntax" later as it becomes more niche-focused over time.
 - Established old giants like Java and C++ won't go anywhere, but they're not as interesting as newer languages. They're best for job security, but they don't receive the [creative](mind-creativity.md) improvements other languages may receive.
 - Novel languages are *constantly* getting made (and you could even [make your own](cs-langs.md)), but you'll be learning a *lot* of them. Thankfully, there's [overlap](cs-langs.md).
@@ -110,7 +110,7 @@ One important "soft skill" specific to the tech world is detecting when certain 
 
 Each domain has its own general software and tools. While [tech trends](people-trends.md) keep moving around and [open-source equivalents](legal-ip-floss.md) slowly take over, the core abstractions stay the same.
 
-One looming reality of the tech industry is constantly feeling you're less qualified than everyone thinks you are ([Impostor Syndrome](https://en.wikipedia.org/wiki/Impostor_syndrome)). But, nearly *everyone* is clueless about most tech-related matters except what they work with, which [allows us to work on what we want instead of learning everything just to interface with it](https://trendless.tech/understanding/). Accept that you'll understand 1-5% of anything in that domain and move on.
+One looming reality of the tech industry is constantly feeling you're less qualified than everyone thinks you are ([Impostor Syndrome](https://en.wikipedia.org/wiki/Impostor_syndrome)). But, nearly *everyone* is clueless about most tech-related matters except what they work with, which [allows us to work on what we want instead of learning everything just to interface with it](https://gainedin.site/not-understanding/). Accept that you'll understand 1-5% of anything in that domain and move on.
 
 ---
 
@@ -178,7 +178,7 @@ And, naturally, remote work has downsides:
 - It's *much* easier to procrastinate and not get projects done on time.
 - When you have high-maintenance family and friends (e.g., [babies](parenting-babies.md) or [children](parenting-children.md)), it's harder to stay focused.
 - You'll have a harder time [making connections](people-friends.md) with your coworkers, which may deteriorate your [quality of life](mind-feelings-happiness-focus.md) if you're not proactively finding connections elsewhere.
-- Communicating with teammates is more about everyone maintaining high-quality [writing](language-writing.md) than [speaking](language-speaking.md), and much harder as a result.
+- Communicating with teammates is more about everyone maintaining high-quality [writing](language-text.md) than [speaking](language-speaking.md), and much harder as a result.
 
 In other words, search for remote if you want more freedom, but look for in-person if you prefer a sharp segregation between work and personal life.
 

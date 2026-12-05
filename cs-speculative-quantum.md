@@ -89,7 +89,7 @@ Since they're so expensive, many quantum computing systems will be [cloud-based]
 
 ## Not Useful Today
 
-Later, we may see [high-level languages](cs-langs.md), [compilers](cs-langs-compilers.md), [operating systems](cs-os.md), drivers, and peripherals that operate *strictly* on quantum computers. Currently, it's a [hyped trend](https://trendless.tech/trends/).
+Later, we may see [high-level languages](cs-langs.md), [compilers](cs-langs-compilers.md), [operating systems](cs-os.md), drivers, and peripherals that operate *strictly* on quantum computers. Currently, it's a [hyped trend](https://gainedin.site/trends-tech/).
 
 In fact, many quantum computer developers are already working on [programming](cs-langs.md) within the quantum computing field, even if there's not much hardware right now that can actually *run* the software. In effect, its abstraction is a very far extension of parallel processing.
 

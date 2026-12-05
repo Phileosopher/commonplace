@@ -30,7 +30,7 @@ The internet is toxic because it's very difficult to establish rapport:
 
 - On message boards and social media, almost nobody knows anyone else.
 - There's also no way to distinguish [cultural differences](people-rules.md).
-- Further, most people can't pick up implications that typically come from [speaking](language-speaking.md), but often aren't good [writers](language-writing.md).
+- Further, most people can't pick up implications that typically come from [speaking](language-speaking.md), but often aren't good [writers](language-text.md).
 
 Circumvent people you don't like:
 

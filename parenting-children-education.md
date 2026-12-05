@@ -75,7 +75,7 @@ They must learn a wide variety of life skills:
 - [Effectively communicating](language-speaking.md) their thoughts and feelings
   - They must learn [good manners](people-3_respect.md).
   - They must learn to properly handle [conflicts](people-conflicts.md), ideally through negotiating a "third option".
-- [Writing](language-writing.md) well
+- [Writing](language-text.md) well
   - The ability to write well in modern society by typing is *far* more powerful than speaking or handwriting well.
 - Home skills like [cooking](cooking.md) and [housekeeping](home-housekeeping.md)
 - Self-maintenance skills like [hygiene](people-image.md) and [weight management](body-diet.md)

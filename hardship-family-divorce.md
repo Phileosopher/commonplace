@@ -335,7 +335,7 @@ Be careful falling into major pitfalls during the divorce.
 - Speaking negatively about the other parent is perfectly natural, but it has to be based on facts, and your concerns should solely be for the child's best interests.
 - To the degree possible, stay actively involved in the child's school, routines, and healthcare.
 - Follow all court orders and parenting agreements to show respect and reliability.
-- Communicate clearly, especially [in writing](language-writing.md), but make sure you don't overload the court with irrelevant details.
+- Communicate clearly, especially [in writing](language-text.md), but make sure you don't overload the court with irrelevant details.
 - Openly address concerns and acknowledge issues, including considering the other parent's perspective and addressing perceived problems.
   - A high-conflict person is very good at looking great for a performance, while you likely aren't as much of a professional at performance, so you need facts to back what you're saying.
   - Avoid making vague statements or accusations, and instead give dates, times and documentation.

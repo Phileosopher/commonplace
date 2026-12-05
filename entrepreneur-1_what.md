@@ -127,7 +127,7 @@ They typically won't be inclined toward creature comforts and luxuries.
 Many disciplines parallel an entrepreneur's, and most of them typically visit at least some of them:
 
 - [Creative](mind-creativity.md) performance fields like musicians and actors.
-- Professional [writers](language-writing.md), especially fiction writers.
+- Professional [writers](language-text.md), especially fiction writers.
 - [Media](stories-storytellers.md) professionals and [public speakers](language-speaking.md).
 - [Leaders](mgmt-1_why.md) in nonprofit organizations or churches.
 - [Homeschooling](education-homeschool.md) [parents](parenting-children.md).

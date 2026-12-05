@@ -14,7 +14,7 @@ You need to find a niche for things people actually want.
 
 There are only several ways to distribute the information:
 
-1. [Write](language-writing.md) the information down.
+1. [Write](language-text.md) the information down.
 2. Record the information in audio or video.
 3. [Program](cs-langs.md) an interactive experience (e.g, a [game](fun-games-cs.md)).
 

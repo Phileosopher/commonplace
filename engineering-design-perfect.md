@@ -47,7 +47,7 @@ The IDs will increase by a predictable increment from product to product. There 
 
 People should be able to intuitively understand what and how to do things without needing instructions. Any instructions are optional for the people who want them, and it will be worded without any unclear language.
 
-If any [documentation](language-writing-documentation.md) *is* necessary, it must be clarified articulately and clearly enough for a child to understand it, without the use of any engineering or other trade-related jargon. There will be a publicly-accessible knowledge base online and included with the product that gives absolutely *every* component necessary to make the product, including all schematics for all components.
+If any [documentation](language-text-documentation.md) *is* necessary, it must be clarified articulately and clearly enough for a child to understand it, without the use of any engineering or other trade-related jargon. There will be a publicly-accessible knowledge base online and included with the product that gives absolutely *every* component necessary to make the product, including all schematics for all components.
 
 However, none of the documentation will give information that may violate user privacy or permit the user to violate others' privacy or commit immoral or unlawful acts.
 

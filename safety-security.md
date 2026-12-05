@@ -30,6 +30,14 @@ The entire mechanism of this concept is about balancing a limited amount of [tru
 - This is usually maintained through a known-good solution such as a passphrase, known person, or known device.
 - However, there is a severe risk from the *other* side, when there is nothing "safe" left to give permission anymore.
 
+The most important part of all security, beyond any system or [preparedness](hardship-disaster.md), is situational awareness, represented by the OODA loop:
+
+1. Observe: stay [heavily aware](mind-awareness.md) of what is going on around you.
+2. Orient: have a [clear understanding](mind-understanding.md) why things are happening.
+3. Decide: create a plan for what [you intend to do](purpose.md) before you need it.
+4. Act: Have a precise flow for how you will do something to avoid your [imagination](mind-imagination.md) or [fears](mind-feelings-fear.md) from interfering at a crucial moment.
+5. Repeat the loop to scan for new risks.
+
 It is safest to assume anyone asking for your information for any reason is guilty until proven innocent.
 
 - Don't release any identifying information through their channel (e.g., phone, message, email).

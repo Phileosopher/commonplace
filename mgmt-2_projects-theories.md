@@ -114,7 +114,7 @@ Scrum uses three classes of "artifacts":
   - Every item must be attainable within one sprint.
 - The Sprint Backlog is the collection of estimated tasks that can get done in a given sprint.
 - The Increment is the collection of tasks in the Sprint Backlog that actually got done.
-  - The Definition of Done (DoD) is a *very* specific demarcation with no room for uncertainty (e.g., unit tests, integration tests, [documentation](language-writing-documentation.md), deployed to production).
+  - The Definition of Done (DoD) is a *very* specific demarcation with no room for uncertainty (e.g., unit tests, integration tests, [documentation](language-text-documentation.md), deployed to production).
 
 Scrum goals are sprints, but set by the product owner and then adapted by the team to stay measurable and clear.
 

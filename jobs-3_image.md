@@ -7,7 +7,7 @@ A job search is you, a product, marketing yourself to potential employers:
   - You're trying to tell a convincing [story](stories-why.md) to a manager who needs someone for a job role.
 - You're a consultant filling a role, not simply a commodity.
 
-Besides [crafting a résumé](language-writing-resume.md), your [social network](cs-networks-social.md) presence is a critical portion of the job search:
+Besides [crafting a résumé](language-text-resume.md), your [social network](cs-networks-social.md) presence is a critical portion of the job search:
 
 - Even if you don't use social networks, a void in your online presence will make hiring managers wonder why.
 - Display great photos throughout your networks that enforce your "personal brand".
@@ -26,7 +26,7 @@ Many things you've done with corporations can also be available to hiring manage
 
 It's not about what you know, or *who* you know, but *how* you're remembered:
 
-- Learn to [write](language-writing.md) and [speak](language-speaking.md) effectively.
+- Learn to [write](language-text.md) and [speak](language-speaking.md) effectively.
 - Your *last* impression on people is the most important.
 
 If you're changing industries, note any differences between them:
@@ -62,7 +62,7 @@ Your [LinkedIn](https://www.linkedin.com/) profile is even more of a living docu
 
 To show the multiple dimensions of your talent, fill out your profile as thoroughly as you can.
 
-Since LinkedIn is a social network, frequently use the "I" pronoun and [write a story](language-writing.md) with a personable tone that potential employers may want to see.
+Since LinkedIn is a social network, frequently use the "I" pronoun and [write a story](language-text.md) with a personable tone that potential employers may want to see.
 
 ### Employers can sift through LinkedIn profiles
 
@@ -193,7 +193,7 @@ Consistently update your LinkedIn status with appropriate industry-related news:
 
 Only repost content if it has industry-relevant insights, new industry-relevant products and services, or your opinion.
 
-Write about a career-relevant passion [if you can communicate it well](language-writing.md).
+Write about a career-relevant passion [if you can communicate it well](language-text.md).
 
 Avoid over-posting:
 

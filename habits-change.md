@@ -8,7 +8,7 @@ If you grew up in a good home:
 - Learn how to [succeed](success-1_why.md) and [stay humble](success-6_humility.md).
 - Discover many [ways to save money](money-saving.md).
 - Develop [cooking](cooking.md) and basic [housekeeping](home-housekeeping.md) skills.
-- Improve your [speaking](language-speaking.md) and [writing](language-writing.md) skills.
+- Improve your [speaking](language-speaking.md) and [writing](language-text.md) skills.
 - Learn to manage [conflicts](people-conflicts.md) well and [detect liars](people-lying.md).
 - Learn how to [easily move](home-moving.md) as well as [decorate and improve](home-decorations.md) your house.
 - Develop good [party-throwing](fun-parties.md) skills.
@@ -32,7 +32,7 @@ If you're starting a family or building your career:
 
 - Learn [what happiness is](mind-feelings-happiness.md) and how to [maintain](mind-feelings-happiness-focus.md) it.
 - Learn [why managing money is critical](money-1_why.md), healthy [debt](money-2_debt.md) and [budgeting](money-3_budget.md), and [how to save money on everything](money-saving.md).
-- Work on your [image](people-image.md), learn [tact](people-boundaries.md), and build your [speaking](language-speaking.md) and [writing](language-writing.md) skills.
+- Work on your [image](people-image.md), learn [tact](people-boundaries.md), and build your [speaking](language-speaking.md) and [writing](language-text.md) skills.
 - Learn how to [find a career](jobs-1_why.md), [sell your career](jobs-4_hunt.md), and [interview](jobs-5_interview.md).
 - Learn [basic first aid](body-firstaid.md).
 - Learn how to get enough [sleep](sleep.md).
@@ -87,7 +87,7 @@ If you're coming out of [prison](hardship-incarceration.md) or grew up on the st
 - Make [goals](success-3_goals.md) and learn to [persevere](success-5_persevering.md) against hardship.
 - Learn [why managing money is important](money-1_why.md), especially with [debt](money-2_debt.md).
 - Learn [hygiene](people-image.md) on the outside, [good boundaries](people-boundaries.md), and [which friends to choose](people-friends.md).
-- Work heavily on your [speaking](language-speaking.md) and [writing](language-writing.md).
+- Work heavily on your [speaking](language-speaking.md) and [writing](language-text.md).
 - Understand [how computers work](cs.md).
 - Expand your [creativity](mind-creativity-how.md), especially about your [need for a legal job](jobs-1_why.md).
 - Learn basic [housekeeping](home-housekeeping.md) and [how to decorate](home-decorations.md) your home.

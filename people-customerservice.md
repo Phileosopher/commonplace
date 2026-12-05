@@ -43,7 +43,7 @@ The solution is to make sure everyone links the non-automatic information:
 - Most computer databases, by default, do *not* associate information across multiple database entries unless strictly told to do so.
 - In problem-focused, link any prior issues associated with the customer.
 - In customer-focused, link any associated people and entities with them.
-- No matter what, everyone must make sure they leave sufficient [documentation](language-writing-documentation.md) about what happened, with a focus on how the past events may influence future interactions.
+- No matter what, everyone must make sure they leave sufficient [documentation](language-text-documentation.md) about what happened, with a focus on how the past events may influence future interactions.
 
 Whenever possible, stay [legally safe](legal-safety.md) by keeping a record of everything said, promised, and performed.
 

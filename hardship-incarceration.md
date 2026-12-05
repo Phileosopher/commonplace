@@ -66,7 +66,7 @@ As much as you can, stay in touch with the outside:
 - If you have phone call privileges, stay in touch with everyone willing to speak with you.
   - Ask how *they* are doing, since your life is boring and awful compared to theirs and will eventually drag them down with the misery you're experiencing.
   - If you need emotional support, you need to find it with your friends on the inside.
-- Your letters and calls *will* be intercepted, but writing allows you to [exert your will](language-writing.md) upon the world.
+- Your letters and calls *will* be intercepted, but writing allows you to [exert your will](language-text.md) upon the world.
 
 Don't be afraid to complain to the guards about legitimate issues:
 

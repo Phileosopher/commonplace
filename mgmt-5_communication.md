@@ -8,7 +8,7 @@ Communication ensures a few things:
 3. Each person is informed about others' progress, which allows them to know when *they* must act.
 4. Everyone gets feedback over whether they're failing or doing well.
 
-It is vital that managers polish every [speaking](language-speaking.md) and [writing](language-writing.md) skill they have.
+It is vital that managers polish every [speaking](language-speaking.md) and [writing](language-text.md) skill they have.
 
 - Trouble with communication skills may create light friction among peers, but can make an *awful* manager.
 - With enough poor communication, even the most effective teams can become [dysfunctional](mgmt-badsystems.md).
@@ -16,7 +16,7 @@ It is vital that managers polish every [speaking](language-speaking.md) and [wri
 
 For every manager, communication is your priority.
 
-- Even if it's simply an affirmation of receiving the information, [clearly](language-writing.md) and [promptly](language-speaking.md) reply to *every* communication you receive.
+- Even if it's simply an affirmation of receiving the information, [clearly](language-text.md) and [promptly](language-speaking.md) reply to *every* communication you receive.
 - It may be your impulse to *do* something, but everyone *else* is supposed to act in direct response to what you say.
 - You're responsible to either delegate a task, or to clearly inform what you intend to do before doing it.
 
@@ -90,7 +90,7 @@ In particular, [meetings](mgmt-5_communication-meetings.md) require their own se
 
 ### Emails
 
-The [general rules for writing emails](language-writing.md) apply, but are magnified from how many emails managers have to send.
+The [general rules for writing emails](language-text.md) apply, but are magnified from how many emails managers have to send.
 
 - Typically, a 45-second phone call or voicemail message is *much* more effective at delivering any urgent information.
 - Email is *not* [secure](cs-infosec.md), so never send critical or sensitive information with it.
@@ -365,7 +365,7 @@ You won't typically need formalized procedures when the organization is small, b
 - Any efforts you make on building procedures as soon as you see *any* growth will save you the urgency of creating it later.
 - More time thinking on correct policy and procedure allows you to more clearly [understand](mind-understanding.md) the best way to frame the language in the documentation.
 
-Making procedures themselves is an ongoing process of [technical documentation](language-writing-documentation.md)
+Making procedures themselves is an ongoing process of [technical documentation](language-text-documentation.md)
 
 ### Communicating with technology
 

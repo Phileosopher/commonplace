@@ -385,6 +385,6 @@ After the wedding:
   3. Open the box after the first marital fight.
   4. Both sides read their letters in a corner, then enjoy wine together.
 - Change every public record to your new last name.
-- Send out [thank you cards](language-writing.md) for the wedding.
+- Send out [thank you cards](language-text.md) for the wedding.
 - Memorialize and archive the marriage ceremonies.
 - Combine both your possessions into one home.

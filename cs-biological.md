@@ -16,7 +16,7 @@ It's safe to say mindless activities track absolutely the same as a computer (e.
 
 However, once a conscious mind engages and [a soul](humanity.md) makes decisions, there's a clear divorce between a computer and a living being. The *only* way this could be completely overlapping is if we philosophically believe that [human beings' existence](humanity.md) is *nothing* but [information](information.md).
 
-This entire idea is *not* [fashionable](https://trendless.tech/trends/) among the tech industry, mostly because it expresses hard limits on [how far we can go](cs-ai.md). We are fully capable to re-engineer *components* of life like limbs and organs, but something will always evade us that sits almost squarely in the domain of [religion](religion.md).
+This entire idea is *not* [fashionable](https://gainedin.site/trends-tech/) among the tech industry, mostly because it expresses hard limits on [how far we can go](cs-ai.md). We are fully capable to re-engineer *components* of life like limbs and organs, but something will always evade us that sits almost squarely in the domain of [religion](religion.md).
 
 ## Possible
 

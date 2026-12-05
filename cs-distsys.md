@@ -23,6 +23,8 @@ In large implementations like industrial control systems (ICS), there are additi
 
 And, all of these things require redundancy, so double the systems just to be safe. Add some control systems to monitor the redundant systems as well.
 
+- Large-scale [enterprise-grade](cs-distsys-enterprise.md) software must also be maintained by [large-scale entities](groups-large.md), so their service is counter-intuitively *more* likely to fall apart. This is why [open-source](legal-ip-floss.md) is so important.
+
 Redundancy is a common necessity in all distributed systems, but it comes with extra things to keep in mind.
 
 - These redundancies implement in various ways:
@@ -35,6 +37,25 @@ Redundancy is a common necessity in all distributed systems, but it comes with e
     1. What happens if the resource times out?
     2. What happens if the resource disappears or moves without a proper redirect?
     3. What happens when the resource is being used by something else?
+
+By abstracting the resources, all sorts of strange combinations can arise that use computing resources:
+
+- The traditional model is to treat each device as its own separate thing:
+  - Computer 1 has Processor1, Storage1, Memory1, and Storage1
+  - Computer 2 has Processor2, Storage2, Memory2, and Storage2
+- But, you can also have a converged, [virtualized](cs-distsys-vm.md) system:
+  - Computer 1 has now created VM1, VM2, and VM3, all using the same infrastructure underneath.
+- Or, you can have a disaggregated model:
+  - Computer 1 and 2 use the same storage but have different processors, memory, and network, and they produce VM1, VM2, and VM3.
+- Lastly, you could have a hyperconverged model, where resources are then combined and then disaggregated.
+
+If the resources exist, they can be aggregated and then composed.
+
+- Since every system is abiding by similar-enough [protocols](cs-standards.md), this is far easier than it sounds to the outsider looking at it.
+- However, since everything becomes an abstracted black box, this requires plenty of technical understanding to know how things go wrong.
+- Even the language to *describe* the issues becomes difficult with all the abstraction layers, since everything has one or more physical interfaces, virtual interfaces, and representations.
+
+Traffic moves east/west inside converged and virtualized systems, and then moves north/south outside of those systems.
 
 ## More information
 

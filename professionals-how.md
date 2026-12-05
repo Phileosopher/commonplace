@@ -4,7 +4,7 @@
 High-quality professional work is built around several things:
 
 1. Legitimate skill above other people in a [specialization](jobs-specialization.md)
-2. Some degree of [speaking](language-speaking.md) and [writing](language-writing.md) skill where they can convey information
+2. Some degree of [speaking](language-speaking.md) and [writing](language-text.md) skill where they can convey information
 3. The ability to set and enforce reasonable [boundaries](people-boundaries.md)
 4. The ability to admit when they do *not* [understand](mind-understanding.md) something
 5. A specific type of wisdom with respect to [staying legally safe](legal-safety.md)

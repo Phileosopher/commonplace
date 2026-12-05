@@ -18,7 +18,7 @@ The job-seeking process is stressful, so continually [manage your anxiety](mind-
 
 You'll need multiple skills to land almost any job.
 
-1. [Hunting](jobs-4_hunt.md) is a combination of [writing](language-writing.md) focused on [self-marketing](jobs-3_image.md).
+1. [Hunting](jobs-4_hunt.md) is a combination of [writing](language-text.md) focused on [self-marketing](jobs-3_image.md).
 2. The [interview](jobs-5_interview.md) is a specialized form of [speaking skills](language-speaking.md) while under a type of pressure.
    - This is difficult proportionally to having an introverted [personality](people-personality.md).
 3. The [job offer](jobs-6_negotiating.md) is a form of low-pressure [negotiation](people-conflicts-negotiation.md).

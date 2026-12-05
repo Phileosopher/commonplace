@@ -42,7 +42,7 @@ The more time software developers work on features, the less they're working on 
 One of the most significant sources of slowdown and [cybersecurity risks](cs-infosec.md) comes from using an off-the-shelf [framework](cs-langs.md) for an application:
 
 - That framework will likely be sufficient (even to easily [scale](cs-distsys-enterprise.md)), but over time the developers of *that* framework can often add arbitrary features that will severely slow it down (and therefore the dependent project).
-- Even without a framework, a sufficiently complex framework-free application will have an ad-hoc, [informally-specified](language-writing-documentation-cs.md), [bug-ridden](cs-software-redesign.md), slow implementation of half of a framework.
+- Even without a framework, a sufficiently complex framework-free application will have an ad-hoc, [informally-specified](language-text-documentation-cs.md), [bug-ridden](cs-software-redesign.md), slow implementation of half of a framework.
 - With a sufficiently talented team, the half-framework will outperform the off-the-shelf framework, but only if they can keep things simple enough for new developers to get up-to-speed on it.
 
 In competing software in the same space, one software will be invariably faster, while another one will have many features, and a third one will have some features but won't be as robust as the second one. It can be amusing to see them borrow features off each other *many* years after it had been a "killer feature" of the other software.

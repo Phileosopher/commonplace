@@ -131,7 +131,7 @@ Sell things you never use, don't need, or can find affordably:
    - Auction - you have *zero* control over the final sales price except for a minimum bid, whether online or in-person.
    - Estate sale - the best approach when you have many high-value items.
 5. Add features to give more appeal to your product:
-   - Learn to [write](language-writing.md) [attention-grabbing](marketing.md) content to distinguish your product.
+   - Learn to [write](language-text.md) [attention-grabbing](marketing.md) content to distinguish your product.
    - Place the minimum bid on an auction as low as possible to draw more attention to it.
    - If you can, use a Vickrey auction, where the top bidder pays the second bidder's price.
 6. Only give things away when you either can't sell them or you know someone who legitimately needs them:

@@ -67,6 +67,9 @@ In the 19th century, Auguste Kerckhoffs created a cryptography principle that a 
 
 To that end, most cryptographic ciphers compensate for everything *but* the key being public through vastly elaborate and complicated methods.
 
+- This is counter-intuitive, since making the schematics for physical locks would make the lock *less* secure.
+- However, hiding code that encrypts data gives fewer security researchers access to it, meaning they can't find [exploits](cs-infosec-pentest.md) before a malign actor does.
+
 However, there is no such thing as a cipher that can't be cracked. All encryption is simply math, so if any computer can encode something, another computer with enough time and effort can theoretically decode it.
 
 Instead, encryption creates a mandatory tradeoff for the people who wish to decode information. It requires the interfering entity must make priorities on *what* they want to decode, and this keeps the majority of the world that isn't as important safe from invasion.

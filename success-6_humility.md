@@ -72,7 +72,7 @@ C. Write a clear, concise public message that communicates the following:
 5. The steps you've taken to fix what you failed at.
 6. The steps you plan to take to fix the damage or prevent it from happening again.
 7. Invite comments that give any additional [understanding](mind-understanding.md) you may have missed, especially if you've somehow missed the point or haven't addressed the problem.
-8. Proofread it to [express the precise tone or style](language-writing.md) you want to convey.
+8. Proofread it to [express the precise tone or style](language-text.md) you want to convey.
 
 D. Fix the problem so that it never happens again:
 

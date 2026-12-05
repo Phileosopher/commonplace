@@ -5,7 +5,7 @@ In some ways, the medium is not *that* important:
 
 - The medium will match what you feel most comfortable with, and each one has pros and cons.
   - Visual elements (e.g., paintings, drawings, diagrams) are easiest for people to consume.
-  - [Writing](language-writing.md) permits complete flexibility with imagination and ideas.
+  - [Writing](language-text.md) permits complete flexibility with imagination and ideas.
   - Audio connects closest to subconscious feelings and thoughts.
   Performance arts make the entire experience interactive with the audience.
   - [Software](cs-software.md) (especially [games](cs-software-gamedev.md)) is the fullest form of audience involvement possible.
@@ -69,7 +69,7 @@ Inflection: a form of oral or written expression
 Calligraphy: a form of visual expression
 
 - Expressing symbols on a surface
-- Can also be described as [creative writing](language-writing.md), but also includes artistic typography
+- Can also be described as [creative writing](language-text.md), but also includes artistic typography
 
 Performance: physical representation of an emotional state
 

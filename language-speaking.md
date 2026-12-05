@@ -17,7 +17,7 @@ Speaking has many inter-related dynamics, but comes mostly through body language
 The only way to become an effective speaker is through constant practice, in-person, with many varieties of people:
 
 - Broaden your channel of communication:
-  - Make a phone call instead of [text or email](language-writing.md).
+  - Make a phone call instead of [text or email](language-text.md).
   - Meet in a videoconference instead of a phone call.
   - Meet in-person instead of a videoconference.
 - Like [any other effort](success-1_why.md), practice makes perfect.
@@ -166,7 +166,7 @@ Consider the size of your ideas:
 
 - Because large ideas require lots of thought, they almost always require a diatribe or discourse to convey them.
 - Try to simplify the idea as much as possible to get the feeling across, preferably with humor or wit.
-- If you must provide more details, consider [adding supporting documentation](language-writing.md).
+- If you must provide more details, consider [adding supporting documentation](language-text.md).
 
 ## Adapt your style to the listener
 

@@ -331,8 +331,8 @@ Depending on your line of work, consider having a "memex" (memory expansion) phi
 - Throughout history, intelligent people have usually kept a "commonplace book" of useful snippets they found more [meaningful](meaning.md) than the rest.
 - With the introduction of easily linked documents (such as this one), anyone can represent their desired information in a format that is most convenient for their [learning style](education.md).
 - Since the [trend](people-trends.md) for information has transition to many cycling domains, make sure to capture a copy of *all* information you find valuable, then tag and reference every appropriate usage of that information.
-  - If you make it a publicly accessible set of documents, you also provide the advantage of [publishing](language-writing-stories-publishing.md) your content as well as you build for yourself.
-- Often, you can convert [messages to others](language-writing-web.md) into a personal knowledge base, which can rapidly speed up your [communication skills](language-writing.md) as well.
+  - If you make it a publicly accessible set of documents, you also provide the advantage of [publishing](language-text-stories-publishing.md) your content as well as you build for yourself.
+- Often, you can convert [messages to others](language-text-web.md) into a personal knowledge base, which can rapidly speed up your [communication skills](language-text.md) as well.
 - The one downside of the memex is that you double your [points of failure](https://adequate.life/fix/) because you lose your "second brain" when you're away from your computer or the power goes out.
 
 However, to [live the good life](people-goodlife.md), avoid the "quantified self".

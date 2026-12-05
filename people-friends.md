@@ -304,4 +304,4 @@ Even when they move or change lifestyles, stay in touch with them:
 
 Friendships are always worth the experience, even though they all eventually end.
 
-We must constantly learn how to improve our [writing](language-writing.md) and [speaking](language-speaking.md) skills if we want to make friends who match our maturity.
+We must constantly learn how to improve our [writing](language-text.md) and [speaking](language-speaking.md) skills if we want to make friends who match our maturity.

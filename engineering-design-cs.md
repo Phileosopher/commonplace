@@ -40,7 +40,7 @@ No design is *ever* perfect, but computers have taken bad design to a new level:
 - Make operations difficult to understand.
   - Use idiosyncratic language or abbreviation.
   - Use uninformative error messages or notifications.
-  - Make all the information available in [the manual](language-writing-documentation-cs.md), instead of in the interface.
+  - Make all the information available in [the manual](language-text-documentation-cs.md), instead of in the interface.
 - Be impolite.
   - Treat errors and near-errors as completely invalid.
   - Make errors seem or be very dangerous, as if they're [breaches of contract](people-contracts.md).
@@ -164,7 +164,7 @@ Some UI ideas are terrible, for various reasons:
 - Only having a "like" button for feedback, but without extra clarifications or using the numerical "likes" as a simple means of prioritization.
 - Requiring the user install extra software or accept extra [permissions](cs-infosec-authentication.md) that are convenient for the developer, but often involve [tracking data that the user may not want tracked](cs-bigtech.md).
 - Removing any features that the users had become familiar with.
-- Messages and prompts with excessive wording and explanation, instead of providing [documentation](language-writing-documentation-cs.md) for people who wish to read more.
+- Messages and prompts with excessive wording and explanation, instead of providing [documentation](language-text-documentation-cs.md) for people who wish to read more.
 
 Most tech designers are *way* more fickle than the average non-tech comparison, which makes tech design even *more* volatile:
 

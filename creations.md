@@ -75,7 +75,7 @@ Most other creations are a medium of communication. It may have a long-term purp
 
 - Spoken and nonverbal [language](language.md)
 - [Humor](humor.md)
-- [Written](language-writing.md) works like [stories](stories-why.md)
+- [Written](language-text.md) works like [stories](stories-why.md)
 - Visual works like paintings, sculptures, and film
 - Performances like plays, music dancing, and orchestras
 - Practical designs like a cell phone case or [automobile](autos.md)

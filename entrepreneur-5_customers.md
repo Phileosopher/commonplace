@@ -12,7 +12,7 @@ In entrepreneurship, you are responsible for everything.
 
 ## Plan ahead for conflict
 
-Your ability to clearly and articulately clarify the [terms of the contract](people-contracts.md), preferably [in writing](language-writing.md), gives you room to push back [in a conflict](people-conflicts.md).
+Your ability to clearly and articulately clarify the [terms of the contract](people-contracts.md), preferably [in writing](language-text.md), gives you room to push back [in a conflict](people-conflicts.md).
 
 Every business owner will end up developing an intuition over whether a client may become a problem later on.
 

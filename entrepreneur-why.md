@@ -58,7 +58,7 @@ People often attribute this entire experience to [entrepreneurship](entrepreneur
 
 - [Job-seeking](jobs-1_why.md)
 - [Investing](money-investing.md) and venture capitalists
-- Professional artists like [writing](language-writing.md), music, and visual arts
+- Professional artists like [writing](language-text.md), music, and visual arts
 - Performance arts, including [public speaking](language-speaking.md) and acting
 - Inventing things
 - Colonizing unoccupied territory (though it's not as common anymore now that the planet has been largely settled)

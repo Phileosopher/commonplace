@@ -5,7 +5,7 @@ Each design has to go through a *lot* of testing to make sure it works correctly
 
 - Using "personas" of various types of people to rapidly define what [purposes](purpose.md) that user can use the interface for.
 - Creating an "information architecture" to visually inform users of their location relative to the rest of the interface.
-- People feel supported throughout the experience, often where they can summon [extra documentation](language-writing-documentation-cs.md) or contact a person.
+- People feel supported throughout the experience, often where they can summon [extra documentation](language-text-documentation-cs.md) or contact a person.
 - Each person's task is an "iteration", which they will expect to repeat with the same results each time, to create a reproducible "user journey".
 
 Generally, combining elements and grouping them with optical illusions creates simplicity (at least until the user has to *use* it with too many controls), and most expert designers tend to find [creative](mind-creativity.md) ways to merge multiple seemingly unrelated elements.
@@ -92,7 +92,7 @@ Set simple typography and color on complex backgrounds, and complex typography a
 
 ## Typography
 
-Pay close attention to [font](language-writing-typography.md) choice. Text details like text placement, font, heading size, and spacing will evoke *many* [feelings](mind-feelings.md), often [by saying *much* more than the designer may be aware of](engineering-design-font.png).
+Pay close attention to [font](language-text-typography.md) choice. Text details like text placement, font, heading size, and spacing will evoke *many* [feelings](mind-feelings.md), often [by saying *much* more than the designer may be aware of](engineering-design-font.png).
 
 The typography should fit the [emotional association](mind-feelings.md) the designer wants the user to experience.
 

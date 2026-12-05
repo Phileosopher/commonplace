@@ -2,12 +2,7 @@
 
 This is a repository of my public [commonplacing](https://en.wikipedia.org/wiki/Commonplace_book). I keep my gathered notes here that matter against the noise surrounding us all in the Over-Information Age.
 
-This repository also serves as supporting documentation for the following essays:
-
-- [adequate.life](https://adequate.life/)
-- [gainedin.site](https://gainedin.site/)
-- [theologos.site](https://theologos.site/)
-- [trendless.tech](https://trendless.tech/)
+This repository also serves as supporting documentation for the following essays at [adequate.life](https://adequate.life/), [gainedin.site](https://gainedin.site/), and [theologos.site](https://theologos.site/).
 
 Mirror [at my website here](https://stucky.tech/notes/).
 

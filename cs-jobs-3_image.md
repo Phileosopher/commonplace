@@ -9,7 +9,7 @@ All the [image-crafting rules](jobs-3_image.md) apply, but CS has a few specific
 
 When it comes to discrimination, the tech industry has a few distinct differences than many other industries:
 
-- Age is a *much* more pronounced bigotry than in most other places in the world. The [obsession with new trends](https://trendless.tech/trends/) and the general reality that older people are more resistant to trendiness foster a cultural bias that slants toward younger people. It helps that younger people are also generally cheaper and don't tend to know [their rights](people-boundaries-why.md).
+- Age is a *much* more pronounced bigotry than in most other places in the world. The [obsession with new trends](https://gainedin.site/trends-tech/) and the general reality that older people are more resistant to trendiness foster a cultural bias that slants toward younger people. It helps that younger people are also generally cheaper and don't tend to know [their rights](people-boundaries-why.md).
 - Many jobs are project/contract-based, and the constant turnover creates a widely shifting [culture](people-culture.md) relative to companies with longer-term roles.
 - Depending on the [political angle](politics-leftism.md) of the company, you'll likely face discrimination if you are heterosexual, male, and white. You can usually sidestep this by labeling yourself trans/nonbinary/asexual or intentionally mixing up your pronouns.
 
@@ -20,7 +20,7 @@ As a bare minimum, make sure you have the following:
 - Portfolio website as a central hub for all your projects
 - LinkedIn account that points to your work
 
-For [front-end work](cs-sofware-webdev.md), you may have a more nuanced public image, but maintaining a public image *really* doesn't take much work or [creativity](mind-creativity.md). All you need is to publish what you're already building or have built, and it's typically an [impressive story](stories-why.md) if you practice [expressing it correctly](language-writing.md). 1-2 blog posts or a public code repository can go a *long* way.
+For [front-end work](cs-sofware-webdev.md), you may have a more nuanced public image, but maintaining a public image *really* doesn't take much work or [creativity](mind-creativity.md). All you need is to publish what you're already building or have built, and it's typically an [impressive story](stories-why.md) if you practice [expressing it correctly](language-text.md). 1-2 blog posts or a public code repository can go a *long* way.
 
 Hiring managers want to see you actually did something, *not* that you completed many tutorials, so focus more on making interesting projects than on official certifications. Often, you can get more mileage by adding a [creative flair](mind-creativity-how.md) to an *existing* project you've already completed (e.g., a boring calculator you made now says exclamations like "cool!" or "not today!" about the results) over slogging through a course on React Native.
 

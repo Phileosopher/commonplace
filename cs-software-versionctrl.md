@@ -52,7 +52,7 @@ The flow of activity in a normal IDE is pretty straightforward with Git:
 
 1. Modify code, with the IDE of your choice tracking the changes.
 2. "Staging" the information to be ready for the final code. This way, people can review it to make sure it's error-free. Make any more changes, and those can be staged as well.
-3. "Commit" the code, which makes it populate the changes to all the "repositories" of that code. The developer usually leaves [notes](language-writing-documentation-cs.md) about what changed as well.
+3. "Commit" the code, which makes it populate the changes to all the "repositories" of that code. The developer usually leaves [notes](language-text-documentation-cs.md) about what changed as well.
 
 If the source code is maintained by someone else, then a programmer can submit a "pull request", which requires the maintainer to approve the change before submitting it.
 

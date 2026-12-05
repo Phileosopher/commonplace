@@ -109,4 +109,4 @@ The research for collating the information into a usable end requires several st
 2. Omit the unimportant or boring information.
 3. Edit the entire thing to give a clear flow, with some type of tangible call to action at the end.
 
-The domains of this articulate into the corresponding domains of [writing well](language-writing.md) or [show business](business-show.md), depending on your medium.
+The domains of this articulate into the corresponding domains of [writing well](language-text.md) or [show business](business-show.md), depending on your medium.

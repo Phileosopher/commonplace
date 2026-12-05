@@ -29,7 +29,7 @@ All computers have three main parts:
 Everyone who operates a computer is "programming" it:
 
 - Most people connect advanced [video game design](cs-software-gamedev.md), [web design](cs-sofware-webdev.md), or [database development](database.md) to the concept of programming.
-- However, you're also programming if you use a spreadsheet, [write](language-writing.md) an email, or browse the internet, but with an *extremely* specific and user-friendly scope.
+- However, you're also programming if you use a spreadsheet, [write](language-text.md) an email, or browse the internet, but with an *extremely* specific and user-friendly scope.
 
 Computers do *precisely* what you tell them to do:
 
@@ -164,7 +164,7 @@ You can usually detect phishing from certain specific details:
   - Name of pet
   - First girlfriend or boyfriend
   - Your address
-- Many times, they're not very good at [speaking](language-speaking.md) or [writing](language-writing.md).
+- Many times, they're not very good at [speaking](language-speaking.md) or [writing](language-text.md).
 - Just because they *say* they're from the FBI or threaten you doesn't mean anything in itself, especially if you've been [legally safe](legal-safety.md).
 
 Avoid opening alerts you're not familiar with:

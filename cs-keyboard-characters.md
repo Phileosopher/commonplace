@@ -1,7 +1,7 @@
 
 # Coded keyboard characters
 
-Once the standardized keyboard signal enters the computer, it needs to be converted to represented text. It may pass to the [operating system](cs-os.md), but there's a very high likelihood the user will want to visually see they just typed something, which presents another set of challenges. Text must [display in some user-friendly fashion](engineering-graphics.md), with many forms of [typography](language-writing-typography.md) available.
+Once the standardized keyboard signal enters the computer, it needs to be converted to represented text. It may pass to the [operating system](cs-os.md), but there's a very high likelihood the user will want to visually see they just typed something, which presents another set of challenges. Text must [display in some user-friendly fashion](engineering-graphics.md), with many forms of [typography](language-text-typography.md) available.
 
 ## ASCII
 

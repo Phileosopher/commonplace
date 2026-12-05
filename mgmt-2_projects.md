@@ -83,7 +83,7 @@ Consider the project's necessary inputs and outputs:
 - If it's a [creative](mind-creativity.md) project, the story points, outlines, and key ideas
 - If it's [marketing](marketing.md)-based, sales strategies and closed leads
 - If it's working with many people, required plans of action for specific events
-- If it uses technology, whether it needs tech management, [existing code](cs-software-versionctrl.md) or [documentation](language-writing-documentation.md)
+- If it uses technology, whether it needs tech management, [existing code](cs-software-versionctrl.md) or [documentation](language-text-documentation.md)
 
 Make a thorough list of *all* the software, equipment, tools, and supplies everyone will possibly need for the work.
 

@@ -321,7 +321,7 @@ Getting to a place of "perpetual present-ness" requires self-disciplining oursel
 
 - While it's absolutely a worthwhile endeavor to find [God](theology-god.md) in the darkest places of our lives, many people have released control without any religious components.
   - It's worth noting that legitimate spiritual experiences are more likely to happen while under severe hardship, so that's the best time to discover God.
-- If anything keeps floating into your consciousness, [write it out](language-writing.md) plainly and thoroughly to get a [grasp](mind-understanding.md) of what that thing is.
+- If anything keeps floating into your consciousness, [write it out](language-text.md) plainly and thoroughly to get a [grasp](mind-understanding.md) of what that thing is.
 - Even when things are terrible, you can find [meaning](meaning.md) in suffering through focusing strictly on what you're responsible for.
 
 ## Beyond now, focus on hope

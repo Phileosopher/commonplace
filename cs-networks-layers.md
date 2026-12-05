@@ -206,7 +206,7 @@ ICMP is a simple protocol that requests specific state information, often about 
 - It also sends notification about a packet dropped because it's too large or the TTL reached 0.
 - The too large notification is particularly helpful for other protocols to determine the MTU.
 
-IP addresses have an amusing story behind them:
+IP addresses have a story behind them:
 
 1. IPv4 was the standard for a long time (e.g., 192.168.0.1). It used 32 [bits](cs-alu.md): four octets of binary information (0-255, 4 times).
 2. Once they started running out of IP addresses (4,294,967,296 possible, with 588,514,304 reserved for special things), they started getting creative by using contrasting public/private IP addresses by using "subnets" (e.g., your private IP is 192.168.0.3, but your public IP is 165.25.1.65). This entire process is called "Network Address Translation" (NAT) and requires some [two-based math](logic-cs.md), as well as configuring a "gateway" that has 2 IP addresses.
@@ -215,7 +215,7 @@ IP addresses have an amusing story behind them:
    - 64 bits are the network ID on the front, and the other 64 bits are the interface ID, which makes the information obvious at a glance.
 4. Selling companies on transitioning from IPv4 to IPv6 has been *very* difficult, so it creates strange bottlenecks and technical issues throughout the internet as the scarcity of IPv4 addresses keeps growing.
 5. Marketers developed the "Internet of Things" (IoT) to sell IPv6 to consumers. This meant simply that all sorts of devices, from fridges to cars to slow cookers, got an IP address.
-6. While there are tremendous opportunities of having special-use devices that operate as independent network assets, it created tremendous [cybersecurity risks](cs-infosec.md) as well.
+6. While there are tremendous opportunities of having special-use devices that operate as independent network assets, it dramatically expanded the [cybersecurity risks](cs-infosec.md) inherent to all internet-facing devices as well.
 
 While it hasn't been really implemented, IPv6 has the power to deliver up to 65,535 octets, or a 4 GB MTU limit. This is called a jumbogram, but rarely exists in reality because that's a very large amount of data to send without issues.
 
@@ -315,7 +315,7 @@ Issues on the Transport layer can come from the firewall blocking certain ports 
 
 At this point, the perspective changes a bit. The first 4 layers deal with network nodes and connections, but that's not necessary on the last 3 layers. Instead, it's looking at the relationships between applications (e.g., the text message app on one phone with the text message app on another).
 
-Computers are sending information over a block of time, which is called a "session". The session layer deals with starting, maintaining, and ending sessions. Sessions can be for a few milliseconds or months, context-depending.
+Computers are sending information over a block of time, which is called a "session". The session layer deals with starting, maintaining, and ending sessions. Sessions can be for a few milliseconds or months, context-depending, and are represented as sockets.
 
 There are two methods for how a computer establishes a session:
 
@@ -338,7 +338,7 @@ Most of the failures on the Session layer are dealing with application settings 
 
 The Presentation layer packages the data for transfer, then unpacks it on the other side.
 
-This mostly has to do with [character encoding](cs-keyboard.md) along with [encryption](encryption.md).
+This mostly has to do with [character encoding](cs-keyboard.md) along with [encryption](encryption.md). Most of this is through Secure/Multipurpose Internet Mail Extensions (S/MIME) and Secure Socket Layer with Transport Layer Security (SSL/TLS).
 
 The PDU at the Presentation layer is the data formatted for delivery (if outgoing) or presentation (if incoming).
 
@@ -430,7 +430,7 @@ There is also an older layer system used by the Department of Defense (DoD):
 
 The OSI model makes more sense to be specific, but the DoD model is more widely used.
 
-Amusingly, a later version of the DoD model ended up having seven layers like the OSI network model, but with different variations.
+Amusingly, a later version of the DoD model ended up having seven layers like the OSI network model with different variations.
 
 ## Layer weirdness
 

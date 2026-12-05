@@ -57,7 +57,7 @@ Nobody knows how to increase IQ, though [education](education.md) can increase [
 
 One aspect of intelligence that magnifies society's [inequality](jobs-specialization.md) comes through [technology](technology.md). Intelligent people naturally understand technology more, meaning they have more [power](power.md) proportionally to the power of that technology.
 
-APPLICATION: Intelligent people who use computers are *insanely* quick compared to unintelligent people who don't use them. More technology creates more inequality, but its [morality](morality.md) comes strictly from how ethically those intelligent people [use that power](https://trendless.tech/trends/).
+APPLICATION: Intelligent people who use computers are *insanely* quick compared to unintelligent people who don't use them. More technology creates more inequality, but its [morality](morality.md) comes strictly from how ethically those intelligent people [use that power](https://gainedin.site/trends-tech/).
 
 ## Conscientiousness
 

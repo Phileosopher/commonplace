@@ -121,7 +121,7 @@ If things become *awful*, we may need help attaining mere awareness through outs
 - acupuncture/acupressure/EFT tapping
 - Cognitive behavioral therapy ([CBT](https://en.wikipedia.org/wiki/Cognitive_behavioral_therapy))
 - Guided yoga/[meditation](mind-awareness-meditation.md)
-- Various forms of [writing](language-writing.md)
+- Various forms of [writing](language-text.md)
 
 Further, we must pace ourselves, since too much truth at once may overwhelm us.
 

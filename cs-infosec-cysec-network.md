@@ -1,10 +1,32 @@
 
-# How network hardening works
+# How network security and hardening works
 
 For the most part, network hardening revolves around removing features and adding layers of obfuscation.
 
 - The removed features generally remove attack vectors.
 - The obfuscation is to enhance privacy through anonymity.
+
+Broadly, there are many forms of protection used in a viable network security arrangement:
+
+- General telemetry
+  - Indicates top talkers (who may be malign actors)
+  - Gives information on the most common source/destination pairs
+  - Finds unusual spikes in network usage
+- Standard packet filters
+  - Checks to see if a user is generally authorized to access the network
+  - Blocks basic packet flows
+  - Limits the rate that hosts outside the network can access data
+- Stateful packet filters and access controls
+  - Stateful packets will only allow traffic on some ports if there is already an existing connection
+  - [Access controls](cs-infosec-authentication.md) ensure only specific users or devices can access individual resources
+- Route validation
+  - Prevents access from hijacked address locations
+- Exfiltration monitoring
+  - Raises an alert on specific access patterns (e.g., large amouts of data transferred outside the network from a database with sensitive information)
+- Intrusion detection/intrusion prevention systems (IDS/IPS)
+  - A combination of the above, which either alerts (IDS) or blocks (IPS) flagged traffic
+
+While "no security by obscurity" works in [encryption](encryption.md), hiding network information and infrastructure is actually important in many contexts.
 
 ## Signed certificates
 

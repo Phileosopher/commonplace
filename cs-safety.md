@@ -57,7 +57,7 @@ If you don't use software on your computer, uninstall it. Keep the installation 
 
 Only give permissions to things that the app/plugin *needs*. Often, permissions in mobile devices are permanently on, so make it a habit to manually deactivate them in your settings after you're done using that app.
 
-If there's a legitimate system update, install it immediately. If you're worried about it, read the [changelog](language-writing-documentation-cs.md) to see what they changed.
+If there's a legitimate system update, install it immediately. If you're worried about it, read the [changelog](language-text-documentation-cs.md) to see what they changed.
 
 ### Browsing
 

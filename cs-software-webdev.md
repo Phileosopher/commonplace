@@ -23,6 +23,11 @@ Most network [protocols](cs-standards.md) work over the internet. Since it's a w
 
 To add to the above complexity, there are also [cybersecurity](cs-infosec.md) concerns from literally the entire planet. Every website essentially needs a [signed certificate](cs-infosec-authentication.md) to be trustworthy. Even then, it's absolutely crucial to develop [healthy web browsing habits](cs-infosec.md).
 
+Further, the [data language](database.md) has gone through several iterations:
+
+- XML supplements HTML for storing, transmitting and reconstructing data.
+- [JSON](cs-langs-specific-js.md), YAML, and S-Expressions have tried to improve on this, though as of right now in the mid-2020s XML and JSON run most of the internet.
+
 ## Hardware
 
 The hardware of the internet is a worldwide [network](cs-networks.md), mostly connected through various cables and [wireless signals](engineering-radio.md), along with some [satellite connections](logistics-navigation.md).

@@ -22,7 +22,7 @@ When two people speak with each other, they need to have an agreement on [langua
 
 Ideally, most standards wouldn't be necessary, since the [design](engineering-design.md) would incorporate it. However, this isn't always possible:
 
-- Engineers often are so practical that they don't always indicate how the mechanism fits together without a wall of [documentation](language-writing-documentation-cs.md).
+- Engineers often are so practical that they don't always indicate how the mechanism fits together without a wall of [documentation](language-text-documentation-cs.md).
 - Some things are so complex that there's no way *whatsoever* to clearly and simply communicate it.
 
 Standards do make life easier, but they take training to memorize and understand the [jargon](language.md), and engineering has an endless wall of [specializations](jobs-specialization.md) with a vast codex to draw from:

@@ -338,7 +338,7 @@ Each letter should be a separate personal communication tailored to that specifi
 
 Write politely and directly:
 
-- [Writing](language-writing.md) reveals authenticity, so be honest and genuine.
+- [Writing](language-text.md) reveals authenticity, so be honest and genuine.
 - Condense a cover letter to 2-3 short paragraphs.
 - Only express your interests which apply to the company.
 

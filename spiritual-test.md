@@ -70,7 +70,7 @@ Preaching
 
 Speaking in tongues
 
-- Ask to record what they're saying, then [translate it in your own time](https://github.com/Phileosopher/toolbox/blob/master/language-writing-receive.md).
+- Ask to record what they're saying, then [translate it in your own time](https://github.com/Phileosopher/toolbox/blob/master/language-text-receive.md).
 
 Healing gift
 

@@ -37,7 +37,7 @@ Since that person is in front a computer all day, practically every day, they wi
 
 Beyond direct efficiency, the less-than-obvious reason for this "yak shaving" is because they are trying to avoid any technical debt.
 
-- Badly written [documentation](language-writing-documentation-cs.md), terribly commented code, and arbitrary constraints in code that "works" are all time-consuming traps waiting to be sprung later on.
+- Badly written [documentation](language-text-documentation-cs.md), terribly commented code, and arbitrary constraints in code that "works" are all time-consuming traps waiting to be sprung later on.
 
 One of the ways to optimize code is to use a Huffman code, which is an algorithm built around the following to speed up availability:
 

@@ -222,7 +222,7 @@ Use flash cards to build up your memory:
 
 Write out the language, but stay focused on speaking:
 
-- In some ways, [writing](language-writing.md) was our first foreign language because it requires seeing versus hearing.
+- In some ways, [writing](language-text.md) was our first foreign language because it requires seeing versus hearing.
 - By writing, you can understand the structure of the language and clearly capture ideas, but it won't let you feel it out (which is critical for speaking).
 - Use translation software (like Google Translate) to get a gist of what you're trying to write.
 

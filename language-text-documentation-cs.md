@@ -1,7 +1,7 @@
 
 # Technical documentation for computers
 
-All the [general rules of technical documentation](language-writing-documentation.md) apply, but there are some extra quirks inside the tech industry.
+All the [general rules of technical documentation](language-text-documentation.md) apply, but there are some extra quirks inside the tech industry.
 
 Since all computer code in the first place is a set of instructions for a computer, the documentation can be easily derived by copying the things that make the software:
 
@@ -33,7 +33,7 @@ There are a few important ways to write good Git commits:
 
 - Explain what you changed, why you changed it, and what it affects. Assume the reader has no clue what you're addressing.
 - Capitalize the first word and don't end with punctuation, though [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0-beta.2/) are all lowercase.
-- Use a direct, to-the-point tone of [writing](language-writing.md) (avoid kinda, I think, maybe, et al.).
+- Use a direct, to-the-point tone of [writing](language-text.md) (avoid kinda, I think, maybe, et al.).
 - Specify what commit type you're making:
   - feat - new feature comes with the changes
   - fix - fixed a [bug](cs-software-redesign.md)

@@ -7,7 +7,7 @@ To anyone who notices, these are *not* mutually exclusive roles, and they freque
 
 Completely [marketing](marketing.md)/design-based (for non-tech people who still like working with tech people):
 
-- Content Managers: [write and proofread](language-writing.md) content all day
+- Content Managers: [write and proofread](language-text.md) content all day
   - Social Media Manager: monitor and create [social media](cs-networks-social.md) content all day
   - SEO: obsesses about [keyword optimization](marketing-seo.md)
 - Growth Hackers: runs reports on marketing numbers and finds ways to [make companies scale](mgmt-7_changes.md)
@@ -50,7 +50,7 @@ Both-end development (for experienced developers):
   - Game Developer: designs [games](cs-software-gamedev.md)
 - AR/VR Engineer: designs [VR-based implementations](cs-xr.md)
 - Web Developer: does a bit of everything related to [the internet](cs-sofware-webdev.md), and their work specializes into either Front-End or Back-End
-- Technical Writer: describes [technical information](language-writing-documentation-cs.md) a user or developer would need to know
+- Technical Writer: describes [technical information](language-text-documentation-cs.md) a user or developer would need to know
 
 [System planning](cs-distsys-enterprise.md) (for people who understand [distributed systems](cs-distsys.md)):
 

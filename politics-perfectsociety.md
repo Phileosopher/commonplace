@@ -144,7 +144,7 @@ While some people may not believe that [groups under 150](groups-small.md) can a
 
 Inventors will also lovingly consider the people who repair things as much as the people who consume them. This will create a few technological standards:
 
-- There will *always* be easy-to-read diagrams and [documentation](language-writing-documentation.md) inside every mass-produced mechanism.
+- There will *always* be easy-to-read diagrams and [documentation](language-text-documentation.md) inside every mass-produced mechanism.
 - Most elements like pipe fittings and wall panels will be easily attachable and quick-release, meaning that changing it will be comparable to swapping a light bulb.
 - Interchangeable parts like bolts and latches will fit in *many* places, meaning most people with a junk drawer can find what they need.
 - There's no planned obsolescence to mandate people to get more of something, so some technologies can stay reliable for decades.

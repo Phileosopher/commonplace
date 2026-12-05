@@ -171,7 +171,7 @@ Keep icons consistent across the medium or page:
 
 ## Typography
 
-The dynamic nature of screens give *much* more control for designers over [fonts](language-writing-typography.md):
+The dynamic nature of screens give *much* more control for designers over [fonts](language-text-typography.md):
 
 - Proportional font scaling that distinguishes headings, subheadings, and body text from each other.
 - Because of the varying sizes of screens, most interfaces incorporate "liquid layouts", where the size of the interface is defined by a percentage in a box rather than pixel size.

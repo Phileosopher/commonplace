@@ -263,7 +263,7 @@ No matter what, make sure that *any* electrical assembly you create is safe:
 - *Never* leave wires exposed: cap them off or make sure they're in no way part of a potentially live circuit (e.g., unplug from the fuse box).
 - *Always* ground your assembly with at least a few ground wires. Otherwise, the wires will maintain a charge even when the power has been turned off.
 - To keep things simple and avoid draining power, always leave unused electrical objects unplugged.
-- Thoroughly label everything, with [clear documentation](language-writing-documentation-cs.md) on where everything leads. Unlike plumbing, it's *impossible* to discern electrical work by intuition alone, especially if you're not color-coding what you do.
+- Thoroughly label everything, with [clear documentation](language-text-documentation-cs.md) on where everything leads. Unlike plumbing, it's *impossible* to discern electrical work by intuition alone, especially if you're not color-coding what you do.
 
 You can cut down on most electricity needs by using alternative energy sources (e.g., wood stove) or making lifestyle adaptations.
 

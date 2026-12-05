@@ -3,7 +3,7 @@
 
 Anytime we build something as a condition-based cause-and-effect, we've made a "computer", though using household items usually never represents more than a few "bits" of memory, and it can't be used for a broad range of purposes.
 
-If someone can physically observe or measure something, they can use a computer to magnify their [purposes](purpose.md). Technologists tend to [go too far](https://trendless.tech/trends/) and veer into making computers a [religion](religion.md), but it's irrefutably true that computers have and can improve any aspect of daily living that can [distilled into math](data.md).
+If someone can physically observe or measure something, they can use a computer to magnify their [purposes](purpose.md). Technologists tend to [go too far](https://gainedin.site/trends-tech/) and veer into making computers a [religion](religion.md), but it's irrefutably true that computers have and can improve any aspect of daily living that can [distilled into math](data.md).
 
 All computers are simply electronic math machines, built up from [logic](logic.md) using two-based numbering and various forms of [programming](cs-langs.md) to accomplish specific purposes.
 

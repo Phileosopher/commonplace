@@ -108,6 +108,6 @@ Avoiding chronic anger requires adopting mental habits that creates a healthier 
 4. Expand the language to describe the [feelings](mind-feelings-beliefs.md) behind the anger.
 5. Avoid adding [stories](stories.md) that expand the anger into something more severe.
 6. Focus on managing aggression, but letting anger run its course.
-7. Direct the anger to something constructive, such as [writing](language-writing.md) or physical labor.
+7. Direct the anger to something constructive, such as [writing](language-text.md) or physical labor.
 
 In that sense, "anger management" is a misrepresented idea, since it's more accurately "aggression management".

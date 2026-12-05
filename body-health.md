@@ -28,6 +28,8 @@ In a way, the body is a self-regulating machine that auto-corrects for everythin
 Most of our body's capacity to heal comes through our exposure to resistance, though it can be difficult to remember in [modern society](people-image-modern.md) when we're surrounded by [immaterial engineered objects](engineering.md).
 
 - In Western society, about 1 in 10 people have autoimmune disorders, where their immune system somehow attacks its body.
+- While [exercise](body-exercise.md) for calorie burn is twice the expenditure for rigorous versus light, it's 4 times the effectiveness of preventing cancer.
+  - This effectively means that you'd have to spend 4 hours walking or [housekeeping](home-housekeeping.md) to match 1 hour of strong exercise (e.g., swimming, tennis).
 
 Extreme medical procedures (e.g., stomach stapling, liposuction) you won't fix [habits](habits.md) that gained that weight, so you'll likely regress back.
 

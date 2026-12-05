@@ -29,7 +29,7 @@ This requires running anything you would like to say through 9 specific filters:
    - This gives them a slight nudge to respond to the statement.
    - e.g., "Your favorite grown-ups can tell you where it is safe to play. It is good to listen to them."
 8. Rephrase your new statement with the filters again.
-   - This is a form of realistic [editing](language-writing.md), since the message changed with the added statement.
+   - This is a form of realistic [editing](language-text.md), since the message changed with the added statement.
    - e.g., "Your favorite grown-ups can tell you where it is safe to play. It is important to try to listen to them."
 9. Relate it to some phase of development a preschooler can understand.
    - This brings it more closely into their context.

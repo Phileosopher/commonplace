@@ -80,7 +80,7 @@ Tech companies that create [computer hardware](cs-hardware.md) will often releas
 
 ## Open-source projects
 
-Building a personal or closed-source company project into an open-source one doesn't take *too* much [documentation](language-writing-documentation-cs.md):
+Building a personal or closed-source company project into an open-source one doesn't take *too* much [documentation](language-text-documentation-cs.md):
 
 1. Scan the entire codebase for any "[secrets](cs-infosec-authentication.md)".
 2. If a company, replace internal names and emails with public ones.
@@ -99,7 +99,7 @@ Human nature mixed with freely distributed software means it's constantly tweake
    - Even when a developer's project gains widespread acceptance, there's always an "edge case" where someone will make a variant.
    - Sometimes, that variant becomes more reliable or feature-rich than the original, and can sometimes compete with the original version or become the new Definitive [Version](cs-software-versionctrl.md).
 3. There's rarely a final, polished look to open-source.
-   - As a general rule, [geeks aren't specialized in the same domain](https://trendless.tech/understanding/), so great back-end design often uses a boring interface.
+   - As a general rule, [geeks aren't specialized in the same domain](https://gainedin.site/not-understanding/), so great back-end design often uses a boring interface.
    - While [good UX design](engineering-design.md) is important, it doesn't mean it has to have much aesthetic.
    - Lousy UX can sometimes turn off average users who are accustomed to high-grade [marketing](marketing.md) built into the software, but the open-source subculture (such as [GNU/Linux](cs-os-unix.md) fans) often won't care if the software does their work better.
 4. Some of the most talented software developers in the world build open-source.

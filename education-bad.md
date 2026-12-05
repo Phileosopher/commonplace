@@ -17,10 +17,10 @@ For this reason, many formal teaching institutions run the same risks of any oth
 - Many teachers have plenty of [unresolved trauma](hardship-ptsd.md) that provokes them to insist heavily on [order](unknown.md) in their educational system, which insulates their [culture](people-culture.md) from the rest of the world. Without a reliable amount of [social risk](entrepreneur-why.md), they'll end up covering [trends](people-trends.md) that already passed and will impede a student's ability to apply the information they've learned more than if the student learned it themselves.
 - If school standards start failing, school systems will often start drilling and training their students harder to compete with other schools.
 
-[Writing](language-writing.md) formed by intelligent people can be complex, but bad teachers weaponize academic writing to make it inaccessible.
+[Writing](language-text.md) formed by intelligent people can be complex, but bad teachers weaponize academic writing to make it inaccessible.
 
 - Healthy intelligent writing slowly unveils truths, often with a consideration for [artistic conveyance](art.md) or to allow even unintelligent readers to slowly grasp a concept.
-- Without an intent to [communicate](language-writing-messages.md), the information will be difficult to read, even for [very smart people](mind-neurodivergence.md).
+- Without an intent to [communicate](language-text-messages.md), the information will be difficult to read, even for [very smart people](mind-neurodivergence.md).
 
 APPLICATION: As a student struggling with a curriculum, it's very difficult to figure out which of the three non-exclusive conditions apply:
 

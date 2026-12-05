@@ -159,7 +159,7 @@ By living together, conflicts intensify:
   - Paperwork, bill paying, [insurance](money-insurance.md), and [budgeting](money-3_budget.md)
   - [Shopping](money-4_spending.md)
   - [Chores (especially dishes and trash)](home-housekeeping.md), yard work, and [organization](organization.md)
-  - Buying gifts, [sending letters](language-writing.md), arranging social activities
+  - Buying gifts, [sending letters](language-text.md), arranging social activities
   - [Automotive maintenance and repairs](autos.md) and [home renovations](home-decorations.md)
 - Designate specific household tasks to the one who finds it least unpleasant.
   - Traditional [gender roles](people-gender.md) are useful for assigning the many tasks for running a household, then reassigning based on each person's [personality](people-personality.md).

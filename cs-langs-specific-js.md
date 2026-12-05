@@ -29,3 +29,10 @@ Within the domain of visual development, two major libraries have arisen to crea
 - React relies on JSX, which is HTML-like markup *within* JS files.
 - They both use "state management", which diredts how the interface changes.
 - Svelte was designed for a specific problem in web optimization. Since React has a runtime virtual DOM, it ships with ~42KB, so Svelte compiles the components to direct DOM updates at build time, which makes bundles that are 2-5KB with almost no DOM overhead.
+
+## JSON
+
+One of the most prevalent aspects of the web is JavaScript Object Notation (JSON), which is a [data standard](database.md) designed for storing and transmitting [data](data.md).
+
+- It frequently stores and transfers between servers and web applications, so it's critical to understand for most [web development](cs-software-webdev.md).
+- There is also a human-readable derivation [standard](cs-standards.md) called YAML Ain't Markup Language (YAML), which tries to remove the computer-readable syntax from JSON.

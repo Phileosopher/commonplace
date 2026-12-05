@@ -9,7 +9,7 @@ A public speech is simply a broad-reaching discourse with a clearly defined time
 
 - You're trying to convey 1 big philosophically driven point with up to 2-5 major points that create a relatable story that supports it.
 - People never get bored if they're at the center of the experience, so pay very close attention to them: who they are, what they believe, and what they want.
-- Since a speech will *never* compare to [writing](language-writing.md) (which people can gloss over), limit your speech to only the most critical information.
+- Since a speech will *never* compare to [writing](language-text.md) (which people can gloss over), limit your speech to only the most critical information.
   - If you *must* share more information, simplify it with a reference to your writing.
 - Estimate your word count when you write it out, since the average speaker uses 2-3 words a second, which means a 10-minute speech will need about 1,500 words (600 seconds x 2.5 words).
 - Your [feelings](mind-feelings.md) will bleed into your speech, so your emotional state is as important as what you say.
@@ -338,5 +338,5 @@ Try to get feedback afterward:
   - How likeable did you find the speaker?
   - How substantive did you find the speaker's material?
 - Contrary to intuition, you've given a great presentation when people want you to have spoken longer.
-  - If you want to get your ideas even more fleshed out, [write and publish them](language-writing.md).
+  - If you want to get your ideas even more fleshed out, [write and publish them](language-text.md).
   

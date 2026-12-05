@@ -17,7 +17,7 @@ The great misconception about creativity is that it comes effortlessly:
 
 - The most important component of creativity is having the [memory](mind-memory.md) to hold onto information for a prolonged period of time.
 - True creativity needs clear frustration about a problem, which takes lots of emotional energy to maintain that frustration.
-- You need lots of patient [note-taking and writing skills](language-writing.md) to hold onto good ideas and connect them with other ideas.
+- You need lots of patient [note-taking and writing skills](language-text.md) to hold onto good ideas and connect them with other ideas.
 - While we don't consciously create ideas, our subconscious mind is fueled by conscious actions that foster unconventional thought.
 - The more you link concepts, the more accessible and quickly your "a-ha!" moment will come, but it still takes patience to wait for it.
 
@@ -113,7 +113,7 @@ Pull together tons of raw information from everywhere:
 - Go to a web search or video site and enter a word about something you don't know anything about.
 - Browse a wide variety of sources (at least 2-3 at a time) and range them from general topics down to specific subjects.
 - Absolutely *everything* might be related, so pull from absolutely every source about every place you can think of.
-- [Write](language-writing.md) constantly and frequently about whatever comes to mind.
+- [Write](language-text.md) constantly and frequently about whatever comes to mind.
 - Always include things that are different from your standard material.
 
 Brainstorm to build more information:
@@ -134,7 +134,7 @@ If it's at all possible, *don't* focus on the problem for a while:
 
 - As soon as you see a problem, your mind will focus directly onto it, meaning you won't see what it's like to not have that problem.
 - The best time to learn about the problem is when your mind is racing with plenty of ideas, but without anything to direct it toward.
-- [Writing out](language-writing.md) information helps our [memory](mind-memory.md), meaning it can enhance our ability to retain many unrelated ideas at once.
+- [Writing out](language-text.md) information helps our [memory](mind-memory.md), meaning it can enhance our ability to retain many unrelated ideas at once.
 
 ### B. Gather everything together
 
@@ -349,7 +349,7 @@ Since you have *no* idea when it'll happen, *always* keep a notebook with you.
 
 Learn patience and try to postpone any deadlines.
 
-Talk out your problem, whether by [writing](language-writing.md), to a [friend](people-friends.md), or to an inanimate object.
+Talk out your problem, whether by [writing](language-text.md), to a [friend](people-friends.md), or to an inanimate object.
 
 If all else fails, you might have to begin without a good idea:
 

@@ -199,7 +199,7 @@ Learn [effective communication](language-speaking.md).
 - Your messages must share *both* God's love and His hatred of sin.
 - Loving people starts with [respecting them](people-boundaries.md) and [their decisions](mind-decisions.md).
 - Most ministers must use [public speaking](language-speaking.md) and [conflict management](people-conflicts.md) skills multiple times every week.
-- Expect *lots* of [written correspondence](language-writing.md).
+- Expect *lots* of [written correspondence](language-text.md).
 
 Any spiritual leadership role conveys the power of Scripture, so [keep reading it](bible-study.md).
 

@@ -110,6 +110,37 @@ Other:
 
 [Many networking standards](https://en.wikipedia.org/wiki/Lists_of_network_protocols) are thoroughly fixed as protocols. Many of them operate specifically on a port number, but some don't use specific ports.
 
+- Networking standards for automation and management require 14 points within [RFC 3535](https://www.rfc-editor.org/info/rfc3535/):
+  1. From the operator's perspective, it must be easy to use.
+  2. There's a clear separation between the configuration and status data.
+  3. It must separately fetch data for configuration, operational state, and [statistics](math-stat.md), as well as able to compare between them.
+  4. Operators should be able to focus on the network's configuration as a whole more than individual devices.
+  5. While not required, it's a very good idea to support the configuration transferring across devices.
+  6. As much as possible, changing from one configuration to another should minimally change the state of networks and systems.
+  7. There should be a way for operators to dump and restore configurations, preferably with standards for pulling and pushing configurations.
+  8. Consistency checks of configurations over time should be easy, even between ends of a link.
+  9. Typically, configurations for entire networks are centralized in master databases, then pushed to devices, so there shold be extractable, standardized, documented database schemas.
+  10. While not required, it's a good idea to allow text processing on configs (e.g., diff, [version control](cs-software-versionctrl.md)).
+  11. [Access control](cs-infosec-authentication.md) granularity should match operational needs, which is typically role-based and least privilege principle.
+  12. Consistency checks of access control lists across devices should be easy.
+  13. Clearly distinguish between distributing and activating configurations, meaning devices should be able to hold multiple configurations.
+  14. SNMP access control is data-oriented while [CLI](cs-cli.md) access is usually task/command-oriented, and the management function determines which one makes more sense, so there must be support for both.
+
+In response to this, NETCONF and RESTCONF were created to address RFC 3535:
+
+- NETCONF uses a client/server model, with a management station that uses a GUI/CLI to automate deploying the entire network from one node.
+  - It holds itself together in layers:
+    - Secure Transport: the bottom layer that usually uses SSH over TCP to ensure reliable transport
+    - Messages: encodes RPCs
+    - Operations: gives Create, Read, Update, and Delete (CRUD) actions: get, get-config, edit-config, copy-config, delete-config, lock, unlock, close-session, kill-session
+    - Content: the formatted data, either configuration or notification, and often suggests the YANG data modeling language (RFC 6020+7950)
+      - IETF and OpenConfig maintain two different sets of data models that largely overlap.
+- RESTCONF has also emerged more recently over HTTPS
+  - It also uses YANG, but uses HTTP methods like POST, PUT, and DELETE.
+  - It uses Representational State Transfer (REST), which was originally a paradigm for the HTTP protocol, so RESTful APIs are a huge aspect of [web development](cs-software-webdev.md).
+  - While [C](cs-langs-specific-c.md), [Java](cs-langs-specific-java.md), and [Python](cs-langs-specific-python.md) are all support, the networking standard has become Pytohn because it's the easiest to use.
+  - The on-box automation of network devices means they may use Cisco's Embedded Event Manager (EEM), Python, or [bash scripts](cs-cli-specific-bash.md).
+
 Very often, the [spirit of freedom](legal-ip-floss.md) comes through protocols. Platforms are proprietary, but protocols allow a broader interoperability between various computers, programs, and tasks.
 
 There are multiple ways to move from one protocol to another, more up-to-date one. This also applies to [programming languages](cs-langs.md) as well:

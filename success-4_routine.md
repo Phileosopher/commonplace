@@ -212,7 +212,7 @@ Develop "soft skills" that apply to many tasks:
 
 - Touch typing
 - Speed reading
-- [Computer use](https://trendless.tech/fast/)
+- [Computer use](https://adequate.life/fast-computers/)
 - Hand-eye coordination
 
 ### Use music appropriately

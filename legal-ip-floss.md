@@ -18,7 +18,7 @@ When you're writing, that information [is automatically copyrighted as you write
 
 Computer code is complicated is *technically* written language, so it's technically bound by copyright law. Copyright is implicit (i.e., you don't have to opt into it), but it's an [arcane mess](legal-ip.md), especially with the complexities of how software code is legally interpreted.
 
-There are several non-copyright ways to release non-code text (including [technical documentation](language-writing-documentation.md)) with a more free license:
+There are several non-copyright ways to release non-code text (including [technical documentation](language-text-documentation.md)) with a more free license:
 
 - [Creative Commons](https://creativecommons.org/) is the standard license that most non-computer people may be familiar with, with [Creative Commons' CC0](https://creativecommons.org/share-your-work/public-domain/cc0/) being the most liberal way to release it to the public domain and keep it there.
 - Alongside CC, the [GNU Free Documentation License](https://www.gnu.org/licenses/fdl-1.3.html) (FDL) is also a safe way to publicly release documentation.
@@ -108,7 +108,7 @@ The extra complexity of larger projects means developers can mix-and-match licen
 
 Getting funding to be an open-source developer is *not* easy.
 
-- They typically are paid *far* less than standard [Big Tech workers](https://trendless.tech/your-job-sucks/), with some of them even at risk of [homelessness](hardship-homeless.md).
+- They typically are paid *far* less than standard [Big Tech workers](cs-jobs-suck.md), with some of them even at risk of [homelessness](hardship-homeless.md).
 - Most of them must either [work an unrelated job](cs-jobs-2_goals.md) or use [clever](mind-creativity.md) financing solutions (such as charging to [operate servers](cs-distsys.md) with their software) to pay the bills.
 - Eventually, if the project continues to grow, they *will* need a more direct source of funding, and should consider ways to either turn their project into an [entrepreneurial product](entrepreneur-1_what-cs.md) or give it up for others to maintain.
 
@@ -140,7 +140,7 @@ Most people outside the tech industry don't realize it, but *how* a back-end dev
 
 While it doesn't draw all the attention of front-end software, back-end software has more power. A closed-source back-end is essentially [how Big Tech maintains its control](cs-bigtech.md), and is the basis for most political bluster.
 
-But, this back-end/front-end dichotomy [travels backward several degrees](https://trendless.tech/understanding/), and one of the most significant ways this shows itself is through the implementation of open [protocols](cs-standards.md).
+But, this back-end/front-end dichotomy [travels backward several degrees](https://gainedin.site/not-understanding/), and one of the most significant ways this shows itself is through the implementation of open [protocols](cs-standards.md).
 
 - Even when there are plenty of closed-source frameworks or front-end software, protocols are the farthest possible upstream system before getting to [computer hardware](cs-hardware.md).
 - The presence of an open protocol allows ambitious developers to circumvent any frameworks which may be closed off to them.

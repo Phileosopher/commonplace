@@ -68,7 +68,7 @@ Frequently apologizing:
 Excessively explaining things:
 
 - Can be an attempt to prove worthiness of being listened to or from fear of being misunderstood.
-- Very common among some cultures (e.g., [STEM](https://trendless.tech/))
+- Very common among some cultures (e.g., STEM)
 
 Overthinking things:
 

@@ -13,9 +13,7 @@ Blogger: <http://{USERNAME}.blogspot.com/rss.xml>
 
 Tumblr: <https://{USERNAME}.tumblr.com/rss>
 
-Mastodon: <{WEBSITE}/@{HANDLE}.rss>
-
-- works for any username on any instance
+Mastodon: <{WEBSITE}/@{HANDLE}.rss> (works for any username on any instance)
 
 ## Content Sites
 

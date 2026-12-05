@@ -37,3 +37,7 @@ about:support brings up troubleshooting information.
    - Locales/[every .pak file besides your language]
 6. (On Windows) navigate to C:/Program Files (x86)/Google and delete the Updates folder.
 7. Empty the recycle bin.
+
+## Google/YouTube search optimization
+
+To improve search results, use the search prefix "intitle:".

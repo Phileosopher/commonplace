@@ -147,7 +147,7 @@ Creating
 [Educate](education.md) people
 
 - [Bible studies](bible-study.md)
-- [Write articles](language-writing.md) for others
+- [Write articles](language-text.md) for others
 - [Homeschooling](education-homeschool.md)
 - [Spiritual discipleship](spiritual-discipleship.md)
 - Read to others

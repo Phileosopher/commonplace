@@ -188,7 +188,7 @@ Physically, components typically connect with "ports" to other peripherals (e.g.
 - However, bad design can sometimes mean multiple types of devices can create conflicts by using the exact same form factor (e.g., most USB cables). This defies the IETF principle to be precise in what you send, and flexible in what you receive.
 - Further, it doesn't mean it's not possible to use alternative cabling. By separating out the wires and carefully attaching them to a different form factor plug, anything can technically plug into anything else, and may only need some [programming](cs-langs.md) (or software) to fix any information transfer problems.
 
-This limited information transfer is a huge reason why [operating systems](cs-os.md) are elaborate while also allowing many unrelated people to work with them at once. Each person can [focus exclusively on what they understand](https://trendless.tech/understanding/).
+This limited information transfer is a huge reason why [operating systems](cs-os.md) are elaborate while also allowing many unrelated people to work with them at once. Each person can [focus exclusively on what they understand](https://gainedin.site/abstractions/).
 
 We can also create some fascinating combinations by stapling the input and output together onto the same object.
 

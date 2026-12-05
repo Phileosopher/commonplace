@@ -50,7 +50,7 @@ Whenever God wants, He can stop *everything* the Satan can try to do:
 - He can speak directly to believers' hearts to inspire or encourage.
 - A simple walk outside or genuine [intellectual discovery](mind-understanding.md) can undo *decades* of the devil's work, merely through our [soul's connections with ourselves and each other](theology-godandman-humanity.md). It's why he so desperately wants us to do things we hate and avoid things we [like](purpose.md).
 - Very often, he'll try to push us against what we really [want to do](theology-godandman.md) (e.g., stamp collecting, playing basketball) out of a [fear](mind-feelings-fear.md) that it's not the "[right](people-image-why.md)" or "best" or "[important](purpose.md)" thing to do.
-- Self-discovery can be *very* profound, so anytime we run across a genuine thought, he'll try to scramble it before we can [write it down](language-writing.md) or [say it](language-speaking.md) (especially to [those close to us](people-friends.md) or on [social media](technology.md)).
+- Self-discovery can be *very* profound, so anytime we run across a genuine thought, he'll try to scramble it before we can [write it down](language-text.md) or [say it](language-speaking.md) (especially to [those close to us](people-friends.md) or on [social media](technology.md)).
 - Of course, if we avoid publishing it, he can foster a sense of self-righteous superiority that we're "above all that". Taken far enough, it can become the cause of tremendous intellectual [pride](theology-sins.md).
 
 One of the Satan's biggest lies is that he won't let up on tempting us until we relent:

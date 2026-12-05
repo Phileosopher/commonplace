@@ -1,7 +1,7 @@
 
 # How to tell when your tech job sucks
 
-[The tech industry's culture](https://trendless.tech/trends/) means more tech managers are comparably young compared to other industries, which means [managerial](mgmt-1_why.md) dysfunction is far more normative than other industries:
+[The tech industry's culture](https://gainedin.site/trends-tech/) means more tech managers are comparably young compared to other industries, which means [managerial](mgmt-1_why.md) dysfunction is far more normative than other industries:
 
 - Young, inexperienced managers won't as easily detect a candidate [lying](people-lying.md), especially since most tech people are *not* [street-smart](legal-safety.md).
 - Between their inexperience and the finicky nature of [development cycles](mgmt-2_projects-cs.md), most tech managers will *grossly* underestimate how long things take to get done.
@@ -57,7 +57,7 @@ And then, of course, are the *tech*-specific ways management can fail spectacula
   - A [fix](https://adequate.life/fix/) usually creates more work for managers, and they don't want to think about the "technical debt" they've already incurred.
   - When you propose any improvements or potential issues in the code or methods (and [no code is exempt from needing improvement](cs-software-maintenance.md)), the response is that it's not broken, so not worth fixing.
   - The more egregious version of this is that a (junior role) can't question the (senior role) code, or that they're misguided about the problem.
-- Someone is the expert in [specific information](https://trendless.tech/understanding/), and they're not sharing it with the rest of the team.
+- Someone is the expert in [specific information](https://gainedin.site/not-understanding/), and they're not sharing it with the rest of the team.
   - This is often a senior engineer worried about job security, so by default not sharing how things work with anyone else will make them the expert in the matter.
   - To hide what they're doing, they'll also frequently create arbitrarily complex code or arcane systems that make it difficult to follow what they did.
 - The "key performance indicators" (KPI) are something arbitrary that doesn't really add value, such as how many [Linux kernel patches](cs-os-unix.md), [pull requests submitted](cs-software-versionctrl.md), or [patents made](legal-ip.md).
@@ -70,7 +70,7 @@ And then, of course, are the *tech*-specific ways management can fail spectacula
 
 The culture of large tech companies typically abuses the intelligence and work ethic of young tech people who haven't learned self-respect yet. Many of them can endure *tremendous* misuse of their time, energy, and [intellectual property](legal-ip.md) before they realize they're worth more than a company is paying them.
 
-Large organizations don't like [change](mgmt-7_changes.md) *nearly* as much as smaller organizations, mostly because there's no reason to reconfigure a system that adequately works. For [young tech people](https://trendless.tech/trends/), this can be unusually traumatic since all their ambitions are unheard, or any attempts they make toward contributions are unrecognized.
+Large organizations don't like [change](mgmt-7_changes.md) *nearly* as much as smaller organizations, mostly because there's no reason to reconfigure a system that adequately works. For [young tech people](https://gainedin.site/trends-tech/), this can be unusually traumatic since all their ambitions are unheard, or any attempts they make toward contributions are unrecognized.
 
 In *gigantic* organizations (such as [Big Tech](cs-bigtech.md)), the management hierarchy is absurd, with some developers having upwards of 6-12 layers of managers. A Big Tech organization, specifically, is less of a [large, monolithic entity](groups-large.md) and more of a shared label, with each team having a separate [subculture](people-culture.md) and effectiveness. This somewhat functioning environment *does* get work done, but it's debatable how much.
 
@@ -88,10 +88,10 @@ You might *think* you're doing something [meaningful](meaning.md) on a team, but
 
 Other times, you may be working on something that nobody *wants*, often because an executive threw lots of money at a new tech concept they knew nothing about. [Cloud storage](cs-distsys-cloud.md) and [machine learning](cs-ai-ml.md) are great examples of this kind of work.
 
-Generally, when the industry is hot with [a new trend](https://trendless.tech/trends/), the collective amount of useless work is prolific, and less when the economy is hurting.
+Generally, when the industry is hot with [a new trend](https://gainedin.site/trends-tech/), the collective amount of useless work is prolific, and less when the economy is hurting.
 
 - Ironically, it means the most [meaningful](meaning.md) work arises when times are tough, meaning every manager is closely scrutinizing how pay directs to results and only developers who have skills in the craft are working in that domain.
-- The work's usefulness is also dependent on the [designated purpose](purpose.md) of the organization's leadership. Since that may move around, job security isn't usually as strong as many workers are led to believe, *especially* [when the tech is trending](https://trendless.tech/trends/).
+- The work's usefulness is also dependent on the [designated purpose](purpose.md) of the organization's leadership. Since that may move around, job security isn't usually as strong as many workers are led to believe, *especially* [when the tech is trending](https://gainedin.site/trends-tech/).
 
 ## What to do
 
@@ -166,7 +166,7 @@ Many, *many* veterans of the tech industry have the same general attitude:
 
 Of course, if you don't like working with tech, there are *many* in-demand trades elsewhere, and [it's worth exploring](jobs-1_why.md) if you're curious.
 
-- The tech industry's [youthful nature](https://trendless.tech/trends/) means the positivity people have for working on their role is *vastly* [inflated](people-image-distortion.md).
+- The tech industry's [youthful nature](https://gainedin.site/trends-tech/) means the positivity people have for working on their role is *vastly* [inflated](people-image-distortion.md).
 - If you enjoy the work, even if it doesn't pay that well, you're [living a better life](people-goodlife.md) than someone enduring an awful job.
 
 ## More information

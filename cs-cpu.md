@@ -198,7 +198,7 @@ The new hardware is guaranteed to replace the old hardware when it's overall sup
 
 - Silicon microcomputers were painfully slower than vacuum tube implementations for a long time, until the technology became mature enough, and now almost nobody outside of [radio enthusiasts](engineering-radio.md) use vacuum tubes anymore for processing information.
 
-However, the disadvantage of all new hardware [trend](https://trendless.tech/trends/) is that it takes time for the hardware to catch up relative to any software development.
+However, the disadvantage of all new hardware [trend](https://gainedin.site/trends-tech/) is that it takes time for the hardware to catch up relative to any software development.
 
 - *Designing* the objects is now relatively trivial compared to *making* them, which takes lots of money and time to fabricate and then scale it.
 - Further, as fabbing becomes far more intricate, it becomes far more expensive to make them.

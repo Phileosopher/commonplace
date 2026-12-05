@@ -108,7 +108,7 @@ Since humor draws from something familiar, it usually includes truths about real
 
 Many comedians [influence crowds](influence.md) toward their [reasoning](logic.md) by softening harsh, painful ideas with humor. The easiest method is to blow reality *way* out of proportion until it's surreal, then add silly things to it. Most of the best comedy will mix in other [feelings](mind-feelings.md) (e.g., sadness, [fear](mind-feelings-fear.md)) because it will subversively confront aspects of the [good life](people-goodlife.md) and [bad systems](mgmt-badsystems.md) while people are laughing.
 
-The simplest expression of humor comes through a formalized [public speech](language-speaking.md) called "standup comedy". It's comparatively easy to perform, so all other forms of humor [trend](people-trends.md) from standup, with the possible exception of [written](language-writing.md) humor. There are a few broad, non-mutually-exclusive classes of standup comedy:
+The simplest expression of humor comes through a formalized [public speech](language-speaking.md) called "standup comedy". It's comparatively easy to perform, so all other forms of humor [trend](people-trends.md) from standup, with the possible exception of [written](language-text.md) humor. There are a few broad, non-mutually-exclusive classes of standup comedy:
 
 - A string of relatively unrelated one-line quips, often by talking very fast or speaking [offensively](morality-taboo.md) (e.g., Rodney Dangerfield).
 - Offense humor, often aimed at shocking the audience or directly offending at least some of them (e.g., Sacha Baron Cohen).

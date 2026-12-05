@@ -10,7 +10,7 @@ Animation is an advancement of [visual art](art-media-visual.md) by combining it
 The pipeline for a 2D animated production is the simplest.
 
 0. The visual development is at the very beginning, before actual production.
-1. [Write](language-writing-fiction.md) a script.
+1. [Write](language-text-fiction.md) a script.
 2. Make initial character and prop designs along with key location points.
 3. Make storyboards, which are still images of what happens every 5-10 seconds.
 4. Start recording the voice actors.

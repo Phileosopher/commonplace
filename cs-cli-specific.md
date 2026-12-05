@@ -1,7 +1,13 @@
 
 # CLI shortcuts
 
-These are general command-line interface shortcuts, useful for most things. ⊞ for Windows, □ for Linux/Mac (⌘ if Mac is different).
+These are general command-line interface shortcuts that are built into the [operating system](cs-os.md), useful for most things.
+
+- ⊞ for [Windows](cs-os-windows.md)
+- □ for [Linux](cs-os-unix.md)/Mac
+- ⌘ if [Mac](cs-os-apple.md) is different than Linux
+
+These are *not* hard-and-fast rules, and can be aliased over with a specific syntax extension or another command entirely.
 
 ## Parameters/commands
 
@@ -17,7 +23,7 @@ Most of the commands have special elements that modify the command's scope:
 
 The options are often syntactic sugar, and there is a full-text version of it as well (e.g., "-a" vs. "--all").
 
-To find all the parameters/options, consult the [documentation](language-writing-documentation-cs.md):
+To find all the parameters/options, consult the [documentation](language-text-documentation-cs.md):
 
 - man (command)
 - info (command)
@@ -271,32 +277,58 @@ Manage wireless networks:
 - □: iwlist
 - □: iwconfig
 
-Show network statistics:
+Show network statistics and port information:
 
 - netstat
 
 Measure how long network connections take:
 
 - ping (IP address)
-  - without specifying a limit, persists until you kill the terminal or press CTRL+C
+  - without specifying a limit, Linux persists until you kill the terminal or press CTRL+C
 
 Show where packets are dropping:
 
-- tracert (IP address)
+- ⊞: tracert (IP address)
+- ⊞: pathping (IP address)
+  - works only in specific unobstructed conditions, but great if you need something that's not on an SNMP server
+- □: traceroute (IP address)
+
+View IP to MAC mapping:
+
+- arp
 
 Display IP routing tables:
 
-- show ip route
+- ⊞: show ip route
+- □: route
+  - -n handle prevents IP addressing to hostnames
 
 Check which IP protocols are enabled:
 
 - show ip protocols
+
+Show DNS associations:
+
+- nslookup (IP or domain)
+
+Query DNS information directly:
+
+- dig (domain)
+
+View firewall rules:
+
+- □: iptables
+  - Has many configurable options: [iptables.io](https://iptables.io/)
 
 Securely copy (SSH+copy):
 
 - □: scp (file1) (destinationdirectory)
   - It's very versatile and can route with hosts and specify ports.
   - [example syntax](https://hypexr.org/linux_scp_help.html)
+
+Basic packet sniffer:
+
+- □: tcpdump
 
 ## Inter-OS
 

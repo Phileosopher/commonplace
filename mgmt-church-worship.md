@@ -28,6 +28,8 @@ You can draw from a wide variety of creeds and catechisms for inspiration.
 
 The [sacraments and rituals](mgmt-church-worship-rituals.md) directly flow from the creeds and catechisms you choose to adopt.
 
+- And, centrally to these sacraments are [how you spiritually educate and guide the congregation](education-how-spiritual.md)
+
 ## Implicit meaning
 
 All Christian tradition older than 20 years is simply how the Church had adopted their culture of origin from the *past*.

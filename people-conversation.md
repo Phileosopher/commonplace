@@ -12,7 +12,7 @@ The expression of [language](language.md) for that particular purpose implies th
 We're [habituated](habits.md) to conversations, so we treat them as a relatively simple process, but it's a rather elaborate mechanism:
 
 1. Person A makes [decisions](mind-decisions.md) to use [language](language.md), considering all the [symbolic](symbols.md) contexts they're [trying to express](purpose.md) they expect Person B to interpret, and typically [imagining](mind-imagination.md) what Person B is likely perceiving.
-2. Person A sends those [sounds](language-speaking.md) or [symbols](language-writing.md) across a [medium](creations.md), closely [considering](logic.md) whether Person B [received them](people-image-why.md) and [understood](mind-understanding.md) them as they send it.
+2. Person A sends those [sounds](language-speaking.md) or [symbols](language-text.md) across a [medium](creations.md), closely [considering](logic.md) whether Person B [received them](people-image-why.md) and [understood](mind-understanding.md) them as they send it.
 3. Person B processes each sentence they heard into a set of [values](values.md) that create a small [story](stories-why.md), which assembles into an aggregate story across the message and, in the case of any [cultural context](people-culture.md), across the [surrounding environment](reality.md).
 4. Person B [decides](mind-decisions.md) how to respond to Person A, then the role is reversed.
 5. As the conversation persists, Person A and Person B maintain partial [memory](mind-memory.md) of *all* the past information they recorded, and will draw on it at *any* time in the future, even decades later.
@@ -32,7 +32,7 @@ Our [creative](mind-creativity.md) [decisions](mind-decisions.md) are essentiall
 
 - At the very least, if they don't trust us, they see our image of reality as the viewpoint we hold and make a [judgment](people-image-why.md) from that.
 
-We're always constrained by our [medium](creations.md), whether it's through [writing](language-writing.md), [speaking](language-speaking.md), or [body language](people-boundaries.md).
+We're always constrained by our [medium](creations.md), whether it's through [writing](language-text.md), [speaking](language-speaking.md), or [body language](people-boundaries.md).
 
 ## Background information
 

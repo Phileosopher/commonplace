@@ -13,7 +13,7 @@ We gain *much* more [understanding](mind-understanding.md) through direct, inter
 
 One of the most rapid ways we can learn is through the distilled experience of great teachers *after* we've attempted performing the tasks ourselves. We need them to offset the [uncertainty](unknown.md) we'd normally confront when trying something [new](unknown.md), but only *after* we've tried something ourselves to [feel](mind-feelings.md) what the experience is like.
 
-Everyone in a modern society must learn the basics of [reading](language.md), [writing](language-writing.md), and [math](math.md) (which should also naturally cover some [logic](logic.md)). However, gaining the full range of wisdom and [understanding](mind-understanding.md) requires a far broader range of "soft understanding". While different societies have grouped it differently, a few general classifications always apply:
+Everyone in a modern society must learn the basics of [reading](language.md), [writing](language-text.md), and [math](math.md) (which should also naturally cover some [logic](logic.md)). However, gaining the full range of wisdom and [understanding](mind-understanding.md) requires a far broader range of "soft understanding". While different societies have grouped it differently, a few general classifications always apply:
 
 1. Consuming real-life [stories](stories-why.md) from the learner's favorite past era (i.e., [History](stories-storytellers.md))
 2. The learner's preferred tactile form of [creation](mind-creativity.md) such as [computer programming](cs-software.md), sculpting, writing or fine art (i.e., "the Arts")
@@ -47,14 +47,14 @@ APPLICATION: We learn when we need to or want to, but not because others told us
 
 FURTHER APPLICATION: Good teachers start with a passion for the subject, which they then [influence](power-influence.md) into their students. You're only around a good teacher if you learn something new with them every time you have a conversation with them and find new joy in the subjects they're covering.
 
-If the knowledge is worthwhile, it's difficult for it to go away. Any [meaningful](meaning.md) knowledge, however, will persist across societies. Even when [war](people-conflicts-war-why.md) destroys the knowledge itself, people can reconstruct it rather quickly in another form or media. This only works in proportion to that society's [literacy](language-writing.md), though (which is why we may likely have had 3 [Bronze Ages](history-eras.md))
+If the knowledge is worthwhile, it's difficult for it to go away. Any [meaningful](meaning.md) knowledge, however, will persist across societies. Even when [war](people-conflicts-war-why.md) destroys the knowledge itself, people can reconstruct it rather quickly in another form or media. This only works in proportion to that society's [literacy](language-text.md), though (which is why we may likely have had 3 [Bronze Ages](history-eras.md))
 
 ## Measuring an education
 
 Education is [understanding](mind-understanding.md), which means it's difficult to measure. However, most [cultures](people-culture.md) must demarcate between educated and uneducated people for [specialized tasks](jobs-specialization.md), so they use [measurable](math.md) criteria to judge others' worth:
 
 - A test bank of multiple-choice questions. This is the easiest way to test because it can be automated by [technology](technology.md), but [it can be easily gamed](mind-memory.md). However, providing feedback on wrong answers (and, more importantly, why) can *dramatically* improve learning.
-- [Writing](language-writing.md) or [spoken](language-speaking.md) explanations about the subject. Usually, this is as far as most mass-population educators ever care about. Like multiple-choice, it can be gamed, especially by matching the [language](language.md) and [opinions](mind-understanding-certainty.md) of the educator.
+- [Writing](language-text.md) or [spoken](language-speaking.md) explanations about the subject. Usually, this is as far as most mass-population educators ever care about. Like multiple-choice, it can be gamed, especially by matching the [language](language.md) and [opinions](mind-understanding-certainty.md) of the educator.
 - Performance-based review by requiring the student to [create something](creations.md) with what they learned. This is by *far* the most effective indicator of competence, but requires the educator (and any administrators) to legitimately [care](purpose.md) about the quality of the students' work, and it's difficult to delegate to [technology](technology.md) at scale.
 
 APPLICATION: IQ tests, SAT, and school grades are measurements by intelligent people who want to call each other intelligent. They're no more [useful](purpose.md) than joining MENSA.
@@ -79,7 +79,7 @@ One blind spot with any teacher, by the nature of who they are, is that they hav
 
 APPLICATION: Those who are most afraid of things will teach about them. While ineptitude may instigate that fear, over-thinking is just as sufficient.
 
-Beyond decent-enough [speaking](language-speaking.md) and [writing](language-writing.md) skills, a good teacher has a profoundly accurate [impression](people-image-why.md) of the student's [understanding](mind-understanding.md) that approximates what the student is thinking. This means they can communicate the information exactly to that person, while also being able to anticipate and answer the rational questions the student was going to ask next. To keep it interesting, they'll appeal to [novelty](unknown.md) over [repetition](habits.md).
+Beyond decent-enough [speaking](language-speaking.md) and [writing](language-text.md) skills, a good teacher has a profoundly accurate [impression](people-image-why.md) of the student's [understanding](mind-understanding.md) that approximates what the student is thinking. This means they can communicate the information exactly to that person, while also being able to anticipate and answer the rational questions the student was going to ask next. To keep it interesting, they'll appeal to [novelty](unknown.md) over [repetition](habits.md).
 
 The limits of our abilities to [understand](mind-understanding.md) and teach have an inverted relationship. If we become *extremely* specialized into a domain, we often can't articulate it to others. On the other hand, if we're preoccupied with teaching well, we'll often disregard our continued studies further into the subject.
 

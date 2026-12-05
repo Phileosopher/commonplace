@@ -11,7 +11,7 @@ All the focus of the work is centered on the focal point.
 
 - Whether it's a photograph or a painting, that center will be what everyone notices as their eyes take in the experience.
 
-Compared to other media such as [writing](language-writing.md), visual presentation is particularly dramatic because the information arrives very quickly to the audience, and then they have a delay to process what they saw.
+Compared to other media such as [writing](language-text.md), visual presentation is particularly dramatic because the information arrives very quickly to the audience, and then they have a delay to process what they saw.
 
 ## Visual design software
 

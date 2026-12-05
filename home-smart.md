@@ -3,7 +3,7 @@
 
 This is a list of legitimately worthwhile smart home upgrades.
 
-- Many of the smart home features are utterly worthless [to anyone who isn't enamored with tech for tech's sake](https://trendless.tech/trends/).
+- Many of the smart home features are utterly worthless [to anyone who isn't enamored with tech for tech's sake](https://gainedin.site/trends-tech/).
 
 As a general set of rules:
 

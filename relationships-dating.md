@@ -79,7 +79,7 @@ Current relationship skills:
 
 - How well do you/they verbalize thoughts and feelings, ask questions, and compare/contrast?
   - How interested are you/they in communicating?
-  - How capable are you/they of [writing](language-writing.md) and [speaking](language-speaking.md)?
+  - How capable are you/they of [writing](language-text.md) and [speaking](language-speaking.md)?
 - How capable are you/they at reducing damage from anger?
 - How capable are you/they in honestly and constructively expressing all emotions?
 - How well can you/they control mood and feelings?

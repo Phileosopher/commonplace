@@ -27,6 +27,27 @@ Consumer computers tend to have prettier-looking cases, but are less efficient a
 
 While it's technically *possible* to run everything in a business on a distributed [Raspberry Pi array](cs-embedded.md), it's typically more labor-intensive for the technicians, so it's not likely saving money in most cases.
 
+To scale upwards, upgrades often require a severe upgrade or complete overhaul of the system (a forklift upgrade).
+
+- The forklift upgrade term came from a period of large mainframe computers, where the only way to upgrade was to use a forklift to remove the old machine and bring a new one in.
+
+To measure failures, there are some industry-standard metrics:
+
+- Mean Time Between Failures (MTBF): how long on average until a system fails
+- Mean Time To Repair (MTTR): how long to bring a system back online from the time it fails
+- Mean Time to Restore Services (MTRS): how long to actually bring a system back online
+- Mean Time Between Mistakes (MTBM): an informal measure of how long until someone breaks something due to complexity
+- Mean Time To Innocence (MTTI): an informal measure of how long to prove something didn't cause the issue due to complexities
+
+Further, to keep things running, system updates are more complicated than simply applying the update and rebooting.
+
+- If the computer is serving something critical, you only have two options:
+  1. Tell everyone when the system will be down with a conservative estimate that overstates the likely time, then run the update at that time.
+  2. Hand off the service to another server, then do what you want with the first system.
+- Granted, there are also ways to sidestep rebooting entirely:
+  - In-service software updates (ISSU), or hitless restarts, will restart the network without affecting packet forwarding whatsoever.
+  - Graceful restarts mean each device maintains its state and resynchronizes after the processes restarted.
+
 ## Large Computer Cases
 
 Server-grade computers are often meant to be more reliable, and are therefore often far pricier.
@@ -92,7 +113,15 @@ For pre-rendered work (such as Pixar movies), the graphics rendering is run thro
 
 ## Networks
 
-While [networking concepts](cs-networks.md) apply the same in both consumer and enterprise, there are some additional hurdles:
+While [networking concepts](cs-networks.md) apply the same in both consumer and enterprise, there are some additional hurdles due to scale:
+
+- New network systems are cobbled-together combinations of old ones, which make them difficult to diagnose or replace when something goes wrong.
+- Networks keep expanding to meet the requirements of their applications, but the old application support is usually not removed, so there are many undocumented features that shouldn't exist.
+- The network architectures are often built with the competing interests of vendors' designs and products, [management decisions](cs-mgmt.md), and tangible business needs. This overall creates a combined mess driven by [inter-group conflicts](people-conflicts.md), [trends](people-trends.md), and [engineering constraints](engineering.md).
+- Networks of computers need specific details, which form into various complex topologies (e.g., hierarchies, hubs).
+  - Further, these topologies recurse (e.g., a hierarchy that has a star topology at the end).
+
+Further, there are specific network system enhancements that automatically create more work:
 
 - IP addresses on a network can get complicated, so networks often need "IP address management" (IPAM) software to track them.
 - Most of the updates and management of the computers will be "out-of-band" to make life easier for the people running the updates. This will require an "intelligent platform management interface" (IPMI) that tracks everything across a [distributed system](cs-distsys.md).
@@ -100,6 +129,27 @@ While [networking concepts](cs-networks.md) apply the same in both consumer and 
 - [Cybersecurity](cs-infosec-compliance.md) becomes an extremely complicated [design](engineering-design.md) issue, since there are *far* more users, both malicious and innocent. Nothing is ever *entirely* [hack-proof](mind-creativity-hacking.md), but hiding that fact will become a full-time job in a mid-sized company. At one time, cybersecurity could make-or-break [a startup](entrepreneur-1_what.md), since software development used to require *very* [creative](mind-creativity.md) solutions.
 
 The room with the servers is often known as the "main distribution frame", while the telecommunications room (with the network switches) may often be in *another* room called the "intermediate distribution frame".
+
+The ownership of a network becomes more complex at scale as well.
+
+- Vendor-Driven: you buy everything to build the network and use vendor-proprietary extensions to the control plane
+  - Vendor: hardware, network OS, routing stack, control plane
+  - You: nothing
+  - It's the most financially expensive, but also convenient because it's someone else's problem.
+- Open Standards: you buy everything to build the network, but instead opt for open-standards-based protocols
+  - Vendor: hardware, network OS, routing stack
+  - You: control plane
+  - This means you have to constantly stay educated and up-to-date with new standards.
+  - However, you may not be *really* independent, since it depends on which vendor and [how they do it](mgmt-badsystems.md).
+- Disaggregated: you purchase vendor hardware, but then use open-source implementations
+  - Vendor: hardware, network OS
+  - You: routing stack, control plane
+  - This means you must stay on top of almost every protocol change.
+- Roll Your Own: you buy hardware from a vendor
+  - Vendor: hardware
+  - You: network OS, routing stack, control plane
+  - Unless you're particularly paranoid or price-sensitive, this is the hardest way to do it.
+- In practice, most network design is as-needed, so everything usually stays the same until something breaks.
 
 To improve network connection across long distances, most large companies use "content delivery networks" (CDNs), which save a "cached" copy of the content for easy access for the user near the "network edge". These are particularly necessary because there's an inherent latency from long-distance that comes from the speed of light.
 
@@ -135,11 +185,14 @@ Ideally, they *should* be using the same "environment", since different environm
 
 The [contracts](people-contracts.md) for a service provider go both ways.
 
-To accommodate all the changes, and the need to make sure everything runs correctly, the service provider agrees to a "service level agreement" (SLA) that conforms to a "service level objective" (SLO).
+- To accommodate all the changes, and the need to make sure everything runs correctly, the service provider agrees to a "service level agreement" (SLA) that conforms to a "service level objective" (SLO).
+  - Often, the SLA includes the Rule of Nine, which gives a percentage of X% uptime, with X being the number of nines to add to the service (e.g., Four Nine's is 99.99% uptime).
+- At the same time, the client consents to an "acceptable use policy" (AUP) that indicates what they can and can't do with the system.
 
-- Often, the SLA includes the Rule of Nine, which gives a percentage of X% uptime, with X being the number of nines to add to the service (e.g., Four Nine's is 99.99% uptime).
+Business [accounting](money-accounting.md) needs often define how organizations define their criteria.
 
-At the same time, the client consents to an "acceptable use policy" (AUP) that indicates what they can and can't do with the system.
+- Capital expenditure (CAPEX) involves the hardware and equipment, while operational expenditure (OPEX) are the ongoing costs such as hiring people or services.
+- The short-term benefit is usually more OPEX (and therefore paying a comparatively smaller service for it), and the long-term benefit is often more CAPEX (initial costs, but with less service to pay elsewhere)
 
 ## Failing/Complexities
 
@@ -207,7 +260,7 @@ In particular, software services (usually SaaS) come in several standardized var
 - Enterprise Resource Planning (ERP): unifying everything together and supporting [project management](mgmt-2_projects.md)
   - e.g., Oracle, SAP
   - Business Intelligence (BI): makes [predictions](mind-imagination.md) through [analysis](logic.md)
-  - Document Management System (DMS): maintains [documents](language-writing-documentation.md)
+  - Document Management System (DMS): maintains [documents](language-text-documentation.md)
 - Human Resources Management (HRM): automating [hiring and employee support](mgmt-3_teams.md)
 - Financial Management System (FMS): [accounting](money-accounting.md)
   - e.g., QuickBooks/Intuit

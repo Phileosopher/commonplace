@@ -187,7 +187,7 @@ Don't use cliché responses:
 - If you want to sound profound, use the unexpected opposite word for a predictable situation (e.g., "It's a great day to go for a sit!")
 - When people ask [what you do for a living](jobs-1_why.md) or where you live, give interesting facts about it instead of simply what it is.
 - For anything about yourself, have an interesting story prepared for them.
-- The best way to stay interesting is to keep consuming funny stories and interesting ideas, then constantly [create](mind-creativity-how.md) and [write](language-writing.md) in your spare time.
+- The best way to stay interesting is to keep consuming funny stories and interesting ideas, then constantly [create](mind-creativity-how.md) and [write](language-text.md) in your spare time.
 
 Repeat what they said to show you're listening:
 

@@ -20,7 +20,7 @@ To avoid the in-the-weeds over *how* something works, most organizations impleme
 
 Whenever the [design of the interface/hardware](engineering-design.md) doesn't communicate the concept explicitly (which is *extremely* common), the user needs the software engineer to communicate exactly what the user can do and precisely how to do it.
 
-- For this reason, technical people need to understand [how to write well](language-writing.md) or get assistance from others who are skilled at it.
+- For this reason, technical people need to understand [how to write well](language-text.md) or get assistance from others who are skilled at it.
 
 The absence of good technical writing sabotages the entire community around the product:
 
@@ -79,7 +79,7 @@ If procedure is created without a clear [purpose](purpose.md), it risks contribu
 Making procedures involves parsing already-known things into language.
 
 1. Divide out individual activities each worker does into discrete, clear tasks.
-2. Sequentially, for each task, explicitly clarify its exact requirements in [writing](language-writing.md).
+2. Sequentially, for each task, explicitly clarify its exact requirements in [writing](language-text.md).
    - You don't understand it unless you can tell a completely inexperienced teenager *exactly* how to do it.
    - Sometimes, the tasks are different when different roles do them, so clarify those as well.
 3. Abstract away all the idiosyncratic details.

@@ -12,7 +12,7 @@ Music is repetitive, which makes it [appeal to our bias](mind-bias.md) and devel
 
 ## Notation versus concept
 
-In the same way that [programming](cs-software.md) and [math](math-symbols.md) have many arcane symbols that average people can't understand, learning the syntax of music notation is a form of [communication](language-writing.md) of prior information.
+In the same way that [programming](cs-software.md) and [math](math-symbols.md) have many arcane symbols that average people can't understand, learning the syntax of music notation is a form of [communication](language-text.md) of prior information.
 
 The concepts, however, are far more universal and intuitive than the music notation.
 

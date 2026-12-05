@@ -52,7 +52,7 @@ To combat the extra complexity, there are a few major ways to improve interface 
 3. Put together a shared set of components the entire organization is supposed to use.
 4. Constantly communicate as things change, using one system for all discussions.
 5. Keep designers and [engineers](engineering.md) constantly discussing with each other about any changes.
-6. Constantly [document](language-writing-documentation-cs.md) as things change, and keep it integrated with the style guide.
+6. Constantly [document](language-text-documentation-cs.md) as things change, and keep it integrated with the style guide.
 7. No matter what, *always* maintain constraints on what designers can do (e.g., time limits, space limits).
 
 If the product is particularly complex, divide out the rate of the design's change into "layers":

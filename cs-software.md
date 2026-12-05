@@ -37,11 +37,12 @@ When designing code, there are several levels of thought that a programmer has t
 2. "Idiom" - an [algorithmic](cs-langs-algorithms.md) structure that the code builds into for most tasks.
 3. Design pattern - large-scale time-tested solutions to common code problems.
 4. Architecture - the large-scale structure of the software system, including how all the subsystems and "modules" connect.
+   - [AI](cs-ai-ml.md) can assist with syntax, idioms and known design patterns, but can't directly help with architecture.
 
 All of this takes *way* more time than any non-developer could realize.
 
 - It takes time to plan and think through things, and most of that planning is part of a [creative process](mind-creativity-how.md) with a [logic-based](logic.md) implementation.
-- Frequently, the implementation isn't always easy to put in place. This is especially true in [large](groups-large.md) or [badly managed](https://trendless.tech/your-job-sucks/) organizations, for a wide variety of reasons.
+- Frequently, the implementation isn't always easy to put in place. This is especially true in [large](groups-large.md) or [badly managed](cs-jobs-suck.md) organizations, for a wide variety of reasons.
 - The layers of complexity involved across various systems can often create a productivity approach of "yak shaving", or performing seemingly unrelated tasks that all contribute to the long-term goal of a functioning software package.
 
 ## Tools
@@ -83,7 +84,7 @@ For each function, a programmer should design it first:
 5. Function template - translate the data definitions into an outline of the function.
 6. Function definition - fill in the gaps in the function template by using the purpose definition and sample data.
 7. Testing - use the examples as tests and make sure the function passes all of them, which helps find all [errors](cs-software-redesign.md).
-8. Document - after making the function, create [documentation](language-writing-documentation-cs.md) to clarify how to use the function, using sample data to give examples.
+8. Document - after making the function, create [documentation](language-text-documentation-cs.md) to clarify how to use the function, using sample data to give examples.
 
 ## Building
 
@@ -97,8 +98,8 @@ There is a Software Development Life Cycle (SDLC) that every developer goes thro
    - This is where [coding](cs-langs.md) happens, including the [IDE](cs-software-ide.md) and [VCS](cs-software-versionctrl.md).
    - Incidentally, it's also the greatest value-added place for code-based [machine learning models](cs-ai-ml.md).
 4. Testing: checking for [bugs, issues, and performance problems](cs-software-redesign.md).
-   - Like [editing](language-writing.md), the least exciting part of the job, but also arguably the most important to create outstanding [results](results.md).
-   - At this point, it is *absolutely critical* to [document everything](language-writing-documentation-cs.md) for the user.
+   - Like [editing](language-text.md), the least exciting part of the job, but also arguably the most important to create outstanding [results](results.md).
+   - At this point, it is *absolutely critical* to [document everything](language-text-documentation-cs.md) for the user.
 
 Usually, computer code has already been built, at least partially. Most developers consult [Stack Overflow](https://stackoverflow.com/) for 98% of their questions and copy-paste code, or search an online "repository", then "refactor" the code for their purposes. It's often not perfect, but works well-enough.
 

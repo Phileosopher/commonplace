@@ -298,7 +298,7 @@ Double and triple check for errors:
 
 - *Any* writing with typographical errors or lousy formatting looks unprofessional.
 - Observe present and past tense throughout the document.
-- Ask people for feedback on your [writing style](language-writing.md).
+- Ask people for feedback on your [writing style](language-text.md).
 
 Save your finished résumé in three file formats:
 

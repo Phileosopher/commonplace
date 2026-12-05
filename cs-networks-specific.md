@@ -3,12 +3,59 @@
 
 ## Network debugging
 
-1. Ping a known local IP address: ping 192.168.100.1
-2. Test telnet access to that local IP (failure is secure): telnet 192.168.100.1
+1. Ping a known local IP address: e.g., ping 192.168.100.1
+2. Test telnet access to that local IP (failure is secure): e.g., telnet 192.168.100.1
    - On Windows, enable "Telnet Client" under Programs and Features before using.
-3. Nmap the LAN side of the modem: nmap -v -A -p 1-65535 192.168.100.1
+3. Nmap the LAN side of the modem: e.g., nmap -v -A -p 1-65535 192.168.100.1
 4. Check DNS settings, manually override with a known DNS provider.
-5. Repeat for a known internet IP (e.g., 1.1.1.1).
+5. Repeat 1-4 for another known IP (e.g., 192.168.100.10, 1.1.1.1).
+
+## Nmap handles
+
+nmap 192.168.1.1 192.168.1.10 : scans specific IPs
+nmap 192.168.1.1-254 OR nmap 192.168.1.* : scans a range
+nmap domain.com : scans a domain
+nmap 192.168.1.0/24 : scans with CIDR notation
+
+Common switches:
+
+- -v: make it verbose
+- -sn (CIDR): discover what's alive on the network
+- -F (IP/domain): scan the most common 100 ports
+- -sC (IP/domain): detects default scripts
+- -sV (IP/domain): detects running services
+- -exclude (IP/domain): exclude listed hosts
+- -iL (textfile): scans targets from a file
+- -T#: give timing on the scan that avoids triggering IDS/IPS
+  - T0: paranoid
+  - T1: sneaky
+  - T2: polite (max speed to avoid triggering anything)
+  - T3: normal
+  - T4: aggressive
+  - T5: insane (never use except in a lab)
+
+Popular switch combinations:
+
+nmap -sS (IP/domain)
+nmap -sV -sC (IP/domain): identify what's actually running on the target
+nmap -v -A -p 1-65535 (IP/domain): verbose scan, with OS/version/script detection and traceroute, on all ports
+
+[Nmap's official reference guide](https://nmap.org/book/man.html) for much, much more.
+
+To avoid getting blocked by systems:
+
+- Slow down with "-T2" or "--scan-delay 1s".
+- Target specific ports such as a range or "--top-ports".
+- Instead of full TCP scans (-sT), use SYN scans (-sS).
+  - If ICMP is blocked, skip host discovery with "-Pn".
+- Send decoy packets with "-D RND:10" to cover your tracks.
+- Use "-g (common port like 80)" to bypass simple firewall filters.
+
+To avoid *being* scanned by nmap:
+
+- Set the firewall via iptables or pfSense to drop/reject incoming traffic from unknown sources.
+- Rate limit (e.g., Snort, Suricata) with signatures to detect and auto-block nmap scans.
+- Use port knocking to hide specific services until receiving a specific sequence of connection attempts.
 
 ## IP Addresses
 

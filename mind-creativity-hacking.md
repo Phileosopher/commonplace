@@ -70,6 +70,10 @@ Exploiting reputation:
 
 - [GitHub profile cheat: faking out the GitHub profile page chart](https://github.com/will/githubprofilecheat)
 
+Exploiting technical constraints:  
+
+- [HyperFace adds faces to clothing to confuse facial recognition technology](https://adam.harvey.studio/hyperface/#adam-harvey-x-hyphen-labs)
+
 Exploiting trust:
 
 - [The curious case of the Raspberry Pi in the network closet](https://blog.haschek.at/2019/the-curious-case-of-the-RasPi-in-our-network.html)

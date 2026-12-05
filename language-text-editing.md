@@ -69,7 +69,7 @@ If you're writing publicly, focus on facts more than experiences or feelings.
 
 Show the audience; don't tell or give an editorial.
 
-Change the length of your sentences to stay interesting, even if you're writing [technical documentation](language-writing-documentation.md).
+Change the length of your sentences to stay interesting, even if you're writing [technical documentation](language-text-documentation.md).
 
 Avoid fanciful or empty statements:
 

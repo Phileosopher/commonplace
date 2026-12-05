@@ -116,7 +116,7 @@ When your close friend or family member has died, it's impossible to describe in
 
 - The support of your closest friends will be your greatest consolation.
 - That person is now experiencing [whatever comes after this life](religion-answers.md), and there's a void shaped like that person still *in* your life.
-- If it's worth your time, [write a book](language-writing.md) about their life.
+- If it's worth your time, [write a book](language-text.md) about their life.
 
 Give yourself as much time as necessary to grieve:
 
@@ -215,7 +215,7 @@ After the initial work, plan for the future:
 
 ## Your death
 
-The most infuriating probate issues come from when the deceased had verbally promised a beneficiary something, but didn't [write it down clearly](language-writing.md).
+The most infuriating probate issues come from when the deceased had verbally promised a beneficiary something, but didn't [write it down clearly](language-text.md).
 
 To avoid anything going into probate, have a few documents finalized and available to your next of kin:
 
@@ -232,7 +232,7 @@ To avoid anything going into probate, have a few documents finalized and availab
 
 Draft the documents with an attorney, and keep it current as your situation changes:
 
-- You don't necessarily need a lawyer to make a good will, but use [language](language-writing.md) that makes it entirely certain to *anyone* reading it:
+- You don't necessarily need a lawyer to make a good will, but use [language](language-text.md) that makes it entirely certain to *anyone* reading it:
   - *Exactly* who should get your possessions and what should happen.
   - What should happen in the possibility that those things can't happen.
   - Your desire for why you wish for the assets to be allocated in the way you want them distributed.
@@ -280,4 +280,4 @@ Don't obsess too much about opportunities you've missed:
 
 - You did what you thought was best at the time.
 - Beyond your [reconciling the afterlife](religion-answers.md), there's no reason to dwell on it.
-- If you have time to share your life experiences, and others may want to hear it, [tell other people](language-speaking.md) and consider [writing](language-writing.md) about it.
+- If you have time to share your life experiences, and others may want to hear it, [tell other people](language-speaking.md) and consider [writing](language-text.md) about it.

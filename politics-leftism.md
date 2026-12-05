@@ -90,7 +90,7 @@ APPLICATION: Attacking someone because they attacked you is two wrong actions, o
 
 APPLICATION: Larger cities tend to create more leftward thinking. This isn't because of intelligence, but because city-dwellers are so [specialized](jobs-specialization.md) that they've normalized trusting large institutions like governments and corporations for everything they need.
 
-APPLICATION: The religious nature of neo-Marxism slowly shifts it to a form of neo-paganism. With [futurism](https://trendless.tech/trends/) involved, it may include [AI](cs-ai.md) worship.
+APPLICATION: The religious nature of neo-Marxism slowly shifts it to a form of neo-paganism. With [futurism](https://gainedin.site/trends-tech/) involved, it may include [AI](cs-ai.md) worship.
 
 ## The system's failure
 
@@ -229,7 +229,7 @@ Categorically, the doctrine flows through a set of clear assertions:
 9. In this lens, liberalism and foundations of liberal order are bad (e.g., that all people are equal, [everyone has rights](people-boundaries-liberties.md)).
 10. Further, any majority existence is a form a property (e.g., whiteness, maleness, heterosexuality).
 11. Thus, intersectionality is the only sensible mindset (more on that below).
-12. To combat this latent discrimination, people must employ "anti-racism", "anti-sexism", and other forms of political change that puts the theory into practice ("antiracism as praxis").
+12. To combat this latent discrimination, people must employ "anti-racism", "anti-sexism", and other forms of political change that puts the theory into practice ("praxis").
 13. Among these beliefs and ideals, people must learn and consume critical studies that help them develop a mindset conforming to critical theory.
 
 One major result of the indoctrination is that it creates a hypersensitivity toward *everything* about the various distinctions people have.

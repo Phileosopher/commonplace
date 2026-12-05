@@ -155,7 +155,7 @@ Beyond directly trading, there are many clever ways to maximize returns on the m
 
 Of course, like any new trend, people often buy what they don't understand. In that sense, the unregulated nature of cryptocurrency opens up a world of scams in the form of new blockchain implementations. This is only heightened now that investors, business people, criminals, and law enforcement are as interested as the computer geeks.
 
-In a lot of ways, the promotional angle for many blockchain implementations rings of an [MLM](marketing-mlm.md) pitch: get rich quickly by getting in early, and pay someone else to figure everything out for you. It attracts the types of people willing to gamble while thinking they're making an investment, and adds in [the allure of technology](https://trendless.tech/trends/) to its offering.
+In a lot of ways, the promotional angle for many blockchain implementations rings of an [MLM](marketing-mlm.md) pitch: get rich quickly by getting in early, and pay someone else to figure everything out for you. It attracts the types of people willing to gamble while thinking they're making an investment, and adds in [the allure of technology](https://gainedin.site/trends-tech/) to its offering.
 
 One of the largest sources of technically-probably-legal behavior comes through how crypto is brokered. Very often, brokers will hold onto records of crypto transactions, then move them later on, with no mandatory timing to when they need to be processed or reserve to hold onto for 'just in case'. It ends up being like the over-leveraged banks that caused the bank runs that started the Great Depression.
 

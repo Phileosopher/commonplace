@@ -66,7 +66,7 @@ These groups are mostly for books, but they also distribute other media like vid
 
 ### Evangelism focused on [apologetics](spiritual-exercises-evangelism-apologetics.md)
 
-[GotQuestions Ministries](https://www.gotquestions.org/) - a vast [knowledge base](language-writing-documentation.md) of hundreds of thousands of responses to questions about Christianity
+[GotQuestions Ministries](https://www.gotquestions.org/) - a vast [knowledge base](language-text-documentation.md) of hundreds of thousands of responses to questions about Christianity
 
 [The Christian Apologetics & Research Ministry](https://carm.org/) - one of the oldest apologetics sites on the internet
 

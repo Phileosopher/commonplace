@@ -198,7 +198,7 @@ NOTE: the availability is the privilege/blessing, *not* necessarily the consumpt
 15. Able to [analyze](logic.md) what is going on
 16. Have something to do
 17. Have something to look forward to
-18. Able to [write](language-writing.md)
+18. Able to [write](language-text.md)
 19. Intelligent enough to [operate a computer](cs.md)
 20. Able to use computers to improve your life (e.g., [better habits](habits.md))
 21. Able to understand [philosophy](philosophy.md)

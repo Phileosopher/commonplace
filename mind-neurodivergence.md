@@ -111,7 +111,7 @@ These come from extreme psychological problems that come from four different sys
 An inability or difficulty with procedurally processing [logical](logic.md) information throught a specific medium:
 
 - Dyslexia: [reading](language.md)
-- Dysgraphia: [writing](language-writing.md)
+- Dysgraphia: [writing](language-text.md)
 - Dyscalculia: [math](math.md)
 - Dyspraxia/Apraxia: body movements
 
@@ -133,7 +133,7 @@ The social impact of IQ differences mean that approximately 20 IQ points (1.3 [s
 
 - Low-IQ people will think about the next day or two, make [small talk](language-speaking-smalltalk.md), and find deep stimulation in things like [cooking](cooking.md).
   - 70-85 is called borderline intellectual functioning (~14% of the population), which isn't formally mental disability, but means a person will be unable to think coherently about the next day.
-  - In modern society, they can talk like most people but struggle with ordinary [reading](language-writing.md).
+  - In modern society, they can talk like most people but struggle with ordinary [reading](language-text.md).
 - Typical-IQ people will think about the coming weeks, discuss plans and deeper ideas, and find deep stimulation in things like [long-term life plans](maturity.md).
 - High-IQ people will think about the rest of their life, discuss *very* in-depth topics, and find deep stimulation in things like [political theories](politics-systems.md) and [philosophy](philosophy.md).
   - At about 130, the person becomes utterly bored, but will also express frustration with others who don't see how obvious something appears to be.

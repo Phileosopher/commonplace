@@ -3,7 +3,7 @@
 
 Language is, broadly, a set of base [symbols](symbols.md) that create [meaning](meaning.md) when assembled. Speaking uses mouth sounds, while writing uses characters. [Math](math.md) itself is a *highly* logical language.
 
-We use language when we're trying to communicate [ideas](values.md). While we often think of [speaking](language-speaking.md) and [writing](language-writing.md) as language, body expressions are often language as well.
+We use language when we're trying to communicate [ideas](values.md). While we often think of [speaking](language-speaking.md) and [writing](language-text.md) as language, body expressions are often language as well.
 
 APPLICATION: Language isn't for thought, but for communication. When we self-talk, we are communicating with ourselves.
 
@@ -43,7 +43,7 @@ Further, punctuation (e.g., exclamation point, question mark) can be used to alt
 
 The ideas of a word are *not* simple. Each word often contains *dozens* of associations that form into a [story](stories-why.md). These stories include [ideas](values.md), [feelings](mind-feelings.md), many [implications](people-image-why.md), and even *more* of the same from other words' relationship to those ideas.
 
-Until we reach [adulthood](maturity.md), every letter and word is passed on to us from our [culture](people-culture.md) and imbued with [implications](mind-feelings.md). When we get older, we predominantly use [logic](logic.md) to [understand](mind-understanding.md) secondary languages (including [writing](language-writing.md)) instead of [intuition](mind-feelings.md).
+Until we reach [adulthood](maturity.md), every letter and word is passed on to us from our [culture](people-culture.md) and imbued with [implications](mind-feelings.md). When we get older, we predominantly use [logic](logic.md) to [understand](mind-understanding.md) secondary languages (including [writing](language-text.md)) instead of [intuition](mind-feelings.md).
 
 ## Complexities
 

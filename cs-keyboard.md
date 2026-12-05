@@ -1,7 +1,7 @@
 
 # What the computer keyboard is
 
-Converting the keyboard used for [typewriting](language-writing.md) into a useful computer input may probably be the most convenient thing that has ever happened to computers.
+Converting the keyboard used for [typewriting](language-text.md) into a useful computer input may probably be the most convenient thing that has ever happened to computers.
 
 Before keyboards, people had to send information to a computer with holes in punch cards or paper tape. If you've ever taken a standardized test where you fill in the numbers with a pencil (sometimes called a scantron), imagine having to [code](cs-langs.md) a computer that way.
 
@@ -96,7 +96,7 @@ This, of course, doesn't address the fact that sending the characters accurately
 
 ## The future
 
-While [some futurists](https://trendless.tech/trends/) imagine that we may migrate away from text (such as a society that exclusively communicates via voice or videoconferencing), this has proven itself false. Text is *very* low-data to [transfer](cs-networks.md) compared to audio or video, and is easy to [search and index](cs-langs-algorithms.md). For that reason, text (and by association, keyboards) will always be around in some fashion.
+While [some futurists](https://gainedin.site/trends-tech/) imagine that we may migrate away from text (such as a society that exclusively communicates via voice or videoconferencing), this has proven itself false. Text is *very* low-data to [transfer](cs-networks.md) compared to audio or video, and is easy to [search and index](cs-langs-algorithms.md). For that reason, text (and by association, keyboards) will always be around in some fashion.
 
 Keyboard interfaces migrated naturally from hardware to software, mostly because [habits and rituals](habits.md) are difficult to change. The future of keyboards will be much of the same.
 

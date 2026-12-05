@@ -36,7 +36,7 @@ Always write in the first-person or second-person:
 
 ## Building a nonfiction story
 
-While [most story-writing applies to fiction](language-writing-fiction.md), nonfiction also has some clear rules.
+While [most story-writing applies to fiction](language-text-fiction.md), nonfiction also has some clear rules.
 
 Focus less on what the thing is and more on how the subject will help people:
 

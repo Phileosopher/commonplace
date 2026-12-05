@@ -86,7 +86,7 @@ Creators are always designing for a target audience, and their most important au
 
 - Cleaners must use the things they clean.
 - Builders must live and work in their buildings.
-- [Writers](language-writing.md) must read their work out loud.
+- [Writers](language-text.md) must read their work out loud.
 - [Computer programmers](cs-langs.md) must use their programs.
 - [Teachers](education.md) must follow the [logic](logic.md) of their curriculum.
 
@@ -123,7 +123,7 @@ APPLICATION: The easiest way to create magnificent creations is to rapidly get a
 - Get [feedback](people-conversation.md).
 - Ask [friends](people-friends-why.md) and [family](people-family.md).
 - Release version 1.0 or 0.8, depending on what you're making.
-- [Publish](language-writing.md) immediately.
+- [Publish](language-text.md) immediately.
 
 At this point, we're trying to honor all the [rules](people-rules.md) we [understand](mind-understanding.md) about the thing. Often, what we make looks a *lot* like a bad imitation of someone else's work.
 

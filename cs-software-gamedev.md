@@ -105,7 +105,7 @@ Most of the time, game developers will [scale up](mgmt-7_changes.md) by having *
 
 The electronic games industry has gone through many [trends](people-trends.md) that no longer exist, though they tend to pop up in weird places.
 
-To change difficulty or configurations in the early 1980s, Atari games had simple toggle switches before starting a game that required [documentation](language-writing-documentation-cs.md) to decipher. By the 1990s, this difficulty switch eventually dissolved to an Easy/Medium/Hard selection when starting a game, and became an obscure feature hidden in the settings by the 2010s or simply nonexistent.
+To change difficulty or configurations in the early 1980s, Atari games had simple toggle switches before starting a game that required [documentation](language-text-documentation-cs.md) to decipher. By the 1990s, this difficulty switch eventually dissolved to an Easy/Medium/Hard selection when starting a game, and became an obscure feature hidden in the settings by the 2010s or simply nonexistent.
 
 For some time in the mid-1990s, game installers took advantage of multimedia graphics, and started the [UX](engineering-design.md) into the game as soon as someone inserted a disc. The Command & Conquer: Red Alert game may have been the most interesting one, with [full animations of a rocket going through stages of loading for getting fired as the installation progressed](https://www.youtube.com/watch?v=Ri-VlJVxc-g).
 
@@ -115,7 +115,7 @@ As [networks](cs-networks.md) developed more bandwidth capacity, many gamers wou
 
 [Memory](cs-memory.md) constraints limited most games in the early and mid 1980s, so they all had some relatively similar features. Later games (especially after the 2010s) would imitate them for nostalgic/artistic effect:
 
-- No discernible plot, or it was in the supplied [manual](language-writing-documentation-cs.md). Often, the goal of the game was a recorded high score, and maxing out the score (which was a feat of extreme skill or [exploitation](mind-creativity-hacking.md)) would make the game crash.
+- No discernible plot, or it was in the supplied [manual](language-text-documentation-cs.md). Often, the goal of the game was a recorded high score, and maxing out the score (which was a feat of extreme skill or [exploitation](mind-creativity-hacking.md)) would make the game crash.
 - To pad out play time, the game was absurdly and unfairly difficult, even on the easiest setting.
 - To help with [play-testing](cs-software-redesign.md), certain button combinations could give the player more lives, invincibility, swap out the sprites with other sprites, or skip ahead levels. These stayed in the game afterward and became known as cheat codes.
 

@@ -120,7 +120,7 @@ Pay close attention to the reader's perception throughout the work:
   - Give extra attention to things people frequently overlook and presume they [understand](mind-understanding.md).
 - Rearrange giant chunks to conform to the chronological order that's easiest for them to understand.
 
-After you've written out a first draft, keep that audience in mind while [editing](language-writing-editing.md) the second time around.
+After you've written out a first draft, keep that audience in mind while [editing](language-text-editing.md) the second time around.
 
 ### All writing sends a message
 
@@ -147,9 +147,9 @@ Get to the point or start as close to the end as possible:
 All writing is either explaining or exploring:
 
 - Explanations are transmitting information and ideas: making things [clearly known](mind-understanding.md).
-  - This can be [technical documentation](language-writing-documentation.md) or any form of [nonfiction](language-witing-nonfiction.md)
+  - This can be [technical documentation](language-text-documentation.md) or any form of [nonfiction](language-witing-nonfiction.md)
 - Explorations are developing hard-to-grasp concepts: making [the unknown](unknown.md) partially known.
-  - This can be in the form of [stories](language-writing-stories.md), poetry, or [philosophy](philosophy.md).
+  - This can be in the form of [stories](language-text-stories.md), poetry, or [philosophy](philosophy.md).
 
 Understate the topic when it's the most serious, and overstate when it's not.
 
@@ -187,7 +187,7 @@ To [persuade](power-influence-how.md), write practical "what if...?" questions:
 
 Like any [art](art.md), writing has rules, exceptions to rules, specific cases for everything, and requires constant criticism.
 
-- Even the calligraphy or [typography](language-writing-typography.md) needs extreme scrutiny!
+- Even the calligraphy or [typography](language-text-typography.md) needs extreme scrutiny!
 
 As the situation demands, you can (and will) break most writing rules, so don't obsess about honoring all of them:
 
@@ -215,7 +215,7 @@ You'll only see major themes in your work forming *after* you're reviewing your 
   - While nonfiction is easier because you're stating it explicitly, themes only work in stories from how characters change.
 - To make the heaviest impact, leave them with 1 theme, and no more.
 
-Whether it's a [website](language-writing-web.md) or a [text message](language-writing-messages.md), your most meaningful feedback comes from others' review of your work:
+Whether it's a [website](language-text-web.md) or a [text message](language-text-messages.md), your most meaningful feedback comes from others' review of your work:
 
 - Writing itself is solitary, but your easiest success in editing comes from other people.
   - If you must self-edit, read your final draft after enough time has passed that the text is no longer familiar.

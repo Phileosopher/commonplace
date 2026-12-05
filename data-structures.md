@@ -7,6 +7,23 @@ At its base, there are [data primitives](data.md). They are combined to create m
 
 There are *many* elaborate ways to store data. Each one has its "use cases".
 
+## Lists
+
+The primitive of all data structures is essentially the list.
+
+- Every data structure can be distilled and represented as an elaborate list.
+
+A list doesn't need to have the same data types in it, so it can be difficult to work with.
+
+- If you use an [algorithm](cs-langs-algorithms.md), you can make the list "sorted", which makes it workable. Otherwise, it's simply an "unsorted list".
+- If you put the list with references at the end to other locations (instead of setting it in the same place in memory), you can create a "linked list".
+
+Lists aren't ideal for data processing, since working with various types of data can create issues.
+
+- A list of words and numbers, for example, would return errors on the words, or would treat the numbers as if they were text.
+
+One specific type of list is called a "tuple", which is a finitely ordered list of elements that can't be changed. An n-tuple has n elements in it.
+
 ## Composite data types
 
 These primitives can work into more elaborate "composite data types", which are almost a secondary "primitive" to even further uses.
@@ -55,13 +72,20 @@ By grouping arrays into a homogenous system, you can create a "record" that cons
 
 A record will often contain a key at the beginning, then a set of organized data values based on the information you're trying to hold (e.g., [1, "John Smith", 32], [2, "Mark Jones", 25]).
 
+### Trees
+
+A tree is essentially a nested list.
+
+- In effect, every list can sub-divide into further lists.
+- Another word for this is an S-expression (symbolic expression).
+
 ### Unions
 
 Though it's not as common and a little more elaborate, software engineers can store more than one data value in a memory register. This only works well when you need an object to be one of many things, but can only be one thing at a time.
 
 ## Abstract Data Types
 
-There are a variety of broad "abstractions" on how to structure data.
+There are a variety of broad "abstractions" on how to structure data that expand on the composite types.
 
 ### Sets
 
@@ -70,18 +94,6 @@ A set can store unique data values, of any type, without any particular order.
 While sets are the broadest way to store data, they're also the least useful. The importance of data comes from its relationship with other data, which is why there are [a *lot* of data structures](https://en.wikipedia.org/wiki/List_of_data_structures).
 
 A "multiset" is a set that can store multiple values of the same thing. They can either store the same value and simply count how many there are, or can store the same value in different locations and treat them as distinct.
-
-### Lists
-
-A list doesn't need to have the same data types in it.
-
-Lists aren't ideal for data processing, since working with various types of data can create issues. A list of words and numbers, for example, would return errors on the words, or would treat the numbers as if they were text.
-
-If you use an [algorithm](cs-langs-algorithms.md), you can make the list "sorted", which makes it workable. Otherwise, it's simply an "unsorted list".
-
-If you put the list with references at the end to other locations (instead of setting it in the same place in memory), you can create a "linked list".
-
-One specific type of list is called a "tuple", which is a finitely ordered list of elements that can't be changed. An n-tuple has n elements in it.
 
 ### Associative arrays
 

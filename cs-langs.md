@@ -141,7 +141,7 @@ As of 2019, the top languages on WakaTime were:
 
 ## Types
 
-There are *many* languages, and they can be broadly classified by how they're used, but also the pathway between how written code converts to machine code (generally, [compiled](cs-langs-compilers.md) versus interpreted) and how [primitives](https://trendless.tech/primitives/) are constructed into more advanced components.
+There are *many* languages, and they can be broadly classified by how they're used, but also the pathway between how written code converts to machine code (generally, [compiled](cs-langs-compilers.md) versus interpreted) and how [primitives](https://gainedin.site/abstractions/) are constructed into more advanced components.
 
 ### Assembly code
 

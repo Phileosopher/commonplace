@@ -132,7 +132,7 @@ Read more:
 
 - Reading increases the ability to think of words, as well as our vocabulary.
 - Readers experience mental connections that mimic physical activities.
-- Try [writing](language-writing.md) about what you read to get even more involved in the brain's language management.
+- Try [writing](language-text.md) about what you read to get even more involved in the brain's language management.
 
 ## Encoding better
 

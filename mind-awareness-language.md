@@ -21,7 +21,7 @@ Make comparisons for your feelings:
 
 Write a journal:
 
-- Even when nobody reads it, [writing](language-writing.md) forces you to clarify exactly what you're thinking.
+- Even when nobody reads it, [writing](language-text.md) forces you to clarify exactly what you're thinking.
 - Venting in a journal articulates the experience and helps to differentiate fact from fiction.
 - It doesn't have to make sense, follow a pattern, or capture your feelings.
 

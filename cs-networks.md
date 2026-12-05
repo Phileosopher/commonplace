@@ -7,7 +7,7 @@ There is a vast body of network [standards](cs-standards.md) published and maint
 
 The entire concept of network design is strapped together with absurdly over-defined standards, each one creating so much order that they interfere with other standards, arranged in a stack of functional-but-imperfect implementations that are mostly reliable but an absolute pain to decipher.
 
-[Cybersecurity](cs-infosec.md) is the general set of practices of what computers should *not* take as input, since other computers and people aren't always worth trusting.
+[Cybersecurity](cs-infosec.md) is the general set of practices of what computers should *not* take as input, since other computers and people aren't always worth trusting, so the most important cybersecurity in the internet age is about [network security](cs-infosec-cysec-network.md).
 
 ## History
 
@@ -80,6 +80,12 @@ The reason OSPF is so powerful and used constantly, though, is that it's physica
 - In practice, finding that shortest path comes through maintaining Minimum Spanning Tree (MST) and Shortest Path Tree (SPT) topologies. MST visits each node and examines their overall cost, while SPT counts the hops.
 
 ## Signal transmission
+
+Broadly, a network fabric is a repeating topological framework that scales, with designs for specific types of performance.
+
+- This is a difficult word because it has been a [marketing](marketing.md) term to imprecisely upsell otherwise-standard products.
+- They are essentially a specific structure that scales outward more than upward (i.e., can be added to, but stays at a certain [network layer](cs-networks-layers.md)).
+- Fabrics have the advantage of using completely replicable hardware, software, and configurations.
 
 Sometimes the sender is simply sending data too fast for the receiver to get it, creating a buffer overflow. To avoid this, the signaling to express non-receipt must be implicit or explicit.
 
@@ -177,6 +183,9 @@ An "IP address" is a unique identifier designed specifically for that computer. 
 
 - In a sense, the largest [cybersecurity](cs-infosec.md) risk comes through the excessive [marketing](marketing.md) that has brought out many [home automation](home-smart.md) options.
 - Further, IoT can generate *tons* of useless data, which requires correctly managing.
+- The [security](cs-infosec-cysec-network.md) risks come from any of those devices facing the internet publicly.
+  - This is essentially the procedure of shutting down tons of services in those [near-Turing-complete computers](cs.md).
+  - It's also why [Big Tech](cs-bigtech.md) can *never* be as secure as [self-hosting](cs-selfhost.md).
 
 In a simplified sense, IoT has four phases that work just like almost every other computer:
 
@@ -255,6 +264,15 @@ Packets can be delayed in a buffer, and this sounds great. However, full buffers
 
 Before the internet, a WAN used to be an expensive enterprise option for corporations. Now, most of the internet is WANs through an interconnected grid of cellular networks, satellite networks, and cable/phone internet.
 
+To accommodate IoT, lare regions need low-power, long-range networks (LPWAN).
+
+- One of the most popular protocols is Long Range Wide Area Network (LoRaWAN), which operates in an [unlicensed spectrum](engineering-radio.md) below 1 GHz that delivers ~0.3-50 Kbps over ~2-15 km.
+  - Class A devices sleep unless they must send data, then stay awake for two receive windows to receive data, then send more data again after that if needed. They're the most power-efficient.
+  - Class B devices are Class A devices, but with scheduled receive windows, so they're less power-efficient.
+  - Class C devices listen all the time except when transmitting. This means the radio is constantly drawing power and therefore needs a power supply.
+- The broad concept is that IoT sensors will send back data to a gateway, which is a bridge between the LPWAN and standard networks.
+  - Due to scale, many of the devices being mobile, and the lack of network address translation (NAT), it needs IPv6.
+
 There are sometimes multiple ways for a signal to travel across long distances. There are two ways to decide the best option:
 
 - Link-state routing protocol - build a map of switches connected to each other and picks the route with the fewest jumps between switches. This typically uses the "open shortest path first" (OSPF) protocol to send "link state advertisements" to find open IP addresses.
@@ -276,7 +294,7 @@ A less familiar concept with equal validity is anycasting: drawing information f
 
 ## Documentation
 
-Broadly, a *huge* part of network management involves [documenting](language-writing-documentation.md) *everything* that might help later:
+Broadly, a *huge* part of network management involves [documenting](language-text-documentation.md) *everything* that might help later:
 
 - A physical cable map, with a floor plan if possible
 - A mapping of the ports on the network switches and where they're supposed to go
@@ -300,6 +318,10 @@ There are only 3 ways to keep carriers accountable to prevent abuse:
 1. [Use end-to-end encryption](encryption.md), which is a matter of [each person responsibly making those decisions](cs-infosec.md).
 2. [Enact laws to prevent their misuse](people-rules.md), which requires [government intervention](groups-large.md).
 3. [Maintain a competitive free market](money-economics.md), which requires government *non*-intervention.
+
+## Security
+
+Networks are the basis for most [security](cs-infosec-cysec-network.md) concerns.
 
 ## More information
 

@@ -17,7 +17,7 @@ There are [many ways to track whether the team is effective at what they do](mgm
 
 - Unless the tasks are repetitive (e.g., prefabricated houses, factory work), each action will have its own adaptations from the previous task.
 - People tend to learn as they go and work faster when they're near completion, so the last 10% will often take as much time as the first 20%.
-- If there are [technological implementations](https://trendless.tech/mgmt/) or required research, there will be *no* progress for a while, then it'll finish very rapidly.
+- If there are [technological implementations](cs-mgmt.md) or required research, there will be *no* progress for a while, then it'll finish very rapidly.
 - Some logistical factors are literally impossible to [plan ahead for](https://notageni.us/risk-mgmt/) (e.g., natural disasters).
 
 Very often, a team will require at least 2-4 models to gain any useful analysis on what to do next.

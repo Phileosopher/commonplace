@@ -97,7 +97,7 @@ First, ask what the simplest likely thing would be that could have failed. It's 
 To avoid reference issues, don't let a CPU run updates or install *anything* while it's multitasking something else:
 
 1. The code on the computer is instructed to write information to Point A.
-2. While it's been designated, but before it was written, a tech-savvy user made Point A become Point B because they were trying to be [efficient](https://trendless.tech/fast/) with something else.
+2. While it's been designated, but before it was written, a tech-savvy user made Point A become Point B because they were trying to be [efficient](https://adequate.life/fast-computers/) with something else.
 3. Computer writes to Point A.
 4. Computer later glitches out because everything that *was* relative to Point A is now only accurate relative to Point B.
 5. Worst-case scenario is that the tech-savvy user must do something far more dramatic, like reinstall the OS or extract data from a hard drive.
@@ -123,7 +123,7 @@ The easiest preventative measure is to always keep multiple backups.
 
 For the most part, software fixes simply require having the software pre-downloaded for quick transfer, but it's worth keeping some hardware available, just in case:
 
-- USB drive loaded with a plethora of diagnostic apps, preferably *two* of them (one for [Windows](https://trendless.tech/windows/), and the other with a lightweight [Linux distro](https://trendless.tech/unix/) on the drive)
+- USB drive loaded with a plethora of diagnostic apps, preferably *two* of them (one for [Windows](cs-os-windows.md), and the other with a lightweight [Linux distro](cs-os-unix.md) on the drive)
 - A wired USB keyboard, which is less trouble to set up
 - A Bluetooth keyboard for mobile devices
 - Non-magnetized screwdriver set with Torx, flat, and cross-point drivers
@@ -135,7 +135,7 @@ For the most part, software fixes simply require having the software pre-downloa
 - Power supply tester
 - Soldering iron with solder wire
 
-*Any* laziness whatsoever in fixing bugs or [documenting it](language-writing-documentation-cs.md), no matter how minor, will magnify the problem if it resurfaces:
+*Any* laziness whatsoever in fixing bugs or [documenting it](language-text-documentation-cs.md), no matter how minor, will magnify the problem if it resurfaces:
 
 - If it re-emerges in 3 months, you'll likely have forgotten about it in the interim.
 - When someone else encounters it, they'll go through approximately the same journey of frustration you did.
@@ -189,7 +189,7 @@ If a [training model](ai-ml.md) has been poisoned, you have several options:
 
 ## Postmortem
 
-After [fixing anything](https://trendless.tech/fix/), *always* [document](language-writing-documentation.md) the new rules and what happened. Otherwise, you've made life worse for someone else (including Future You).
+After [fixing anything](cs-fix.md), *always* [document](language-text-documentation.md) the new rules and what happened. Otherwise, you've made life worse for someone else (including Future You).
 
 The industry tends to not respect the people who repair the computers, so keep an eye on the people you help, how much, and how much they pay you for the service relative to your investment.
 

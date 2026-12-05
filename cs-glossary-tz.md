@@ -259,7 +259,7 @@ Wireframe - a line-based form of something, can be a visual guide of how somethi
 
 Word - the size of a memory register, typically a base-2 representation (2, 4, 8, 16, 32, 64, etc.)
 
-Word processor - software that helps with [writing](language-writing.md)
+Word processor - software that helps with [writing](language-text.md)
 
 Worm - malware that self-replicates onto other networked computers
 

@@ -35,11 +35,11 @@ During the interview, think out loud. It demonstrates that you actually *are* th
 
 System design interviews are another unique aspect of the tech industry, though they're not as ubiquitous as coding challenges.
 
-They'll test your skills at understanding [how programs and systems are designed](cs-software.md), and there's really no way to prepare directly for them. All you can do is [understand the core mechanics of how a computer system works](https://trendless.tech/primitives/), and then answer the questions they give.
+They'll test your skills at understanding [how programs and systems are designed](cs-software.md), and there's really no way to prepare directly for them. All you can do is [understand the core mechanics of how a computer system works](https://gainedin.site/abstractions/), and then answer the questions they give.
 
 Even when you have *tons* of experience designing systems, the interview is testing your ability to articulate how those systems work in [plain language](language.md). It helps to watch videos and read books on those subjects, even with tons of hands-on experience.
 
-Ask questions about things you don't understand. You do *not* fully understand their system, and it shows you have [humility to accept that fact](https://trendless.tech/understanding/).
+Ask questions about things you don't understand. You do *not* fully understand their system, and it shows you have [humility to accept that fact](https://gainedin.site/not-understanding/).
 
 Try to stay on-topic with high-level concepts, then drill into the details as needed.
 

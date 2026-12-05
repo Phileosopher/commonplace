@@ -5,7 +5,7 @@
 
 Game development is all effective aspects of [software development](cs-software.md), but requires *many* [specialized](jobs-specialization.md) roles that would otherwise be optional or unnecessary in most other software domains:
 
-- Direct game designers, which can branch out into gameplay, levels, monetization, [usability/UI](engineering-design.md), cinematic cutscenes, [narrative](stories-why.md), [writing](language-writing.md), and [missions/quests](purpose.md).
+- Direct game designers, which can branch out into gameplay, levels, monetization, [usability/UI](engineering-design.md), cinematic cutscenes, [narrative](stories-why.md), [writing](language-text.md), and [missions/quests](purpose.md).
 - Programming roles that branch out into all standard software development, including [graphics](engineering-graphics.md), [animation](art.md), [AI](cs-ai.md), [servers](cs-distsys.md), physics, pipeline engineers, build engineers, testing, visual effects, databases, [language-specific](cs-langs.md) roles, and roles specific to game engines.
 - A wide variety of [art](art.md) roles including 2D and 3D versions of environments, animation, rigging, motion capture, textures, lighting, 2D characters, 2D concept art, 3D camera, storyboarding, and both UI *and* UX.
 - [Quality assurance](cs-software-redesign.md) roles, especially play testing.
