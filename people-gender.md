@@ -52,6 +52,10 @@ Those differences in understanding make the [power dynamics](power.md) different
   - Women naturally want men who are dominant, decisive, ruthless, and do whatever it takes to accomplish their goals.
   - However, women don't want other women to know their weakness for this desire, so they hide this fact to everyone including other women.
   - Therefore, many groups (e.g., [leftism](politics-leftism.md)) will often advocate that women want "nice guys", even though women don't actually want them.
+- Part of the issue with "respect" is that men and women intrinsically [feel](mind-feelings.md) different definitions of the concept.
+  - Men define respect as an appreciation of status (e.g., [success](success-1_why.md)).
+  - Women define respect as giving a type of consideration.
+  - In this frame, this means that men see respect as earned, while women see respect as intrinsic.
 
 And, finally, this means males and females possess *many* inherent differences between each other when implemented into their environment:
 

@@ -266,6 +266,8 @@ Change ownership:
 
 ## Networking
 
+NOTE: the modularity of Unix systems means many of these are installed with "net-tools".
+
 Display general network config:
 
 - □: ip a

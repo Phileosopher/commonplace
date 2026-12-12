@@ -24,7 +24,7 @@ Before driving, make sure the vehicle is [maintained](autos-maintenance.md).
 - You *can* drive with bad suspension, thin brakes, bald tires, no taillights, and no windshield wipers, but each failed component adds to the likelihood or severity of an accident or [fix-it ticket](legal-crimes.md)
 - If you have a motorcycle, inspect your helmet for spiders before driving on the highway.
 
-Routinely perform a trip inspection:
+Routinely perform a trip inspection, *especially* before a long trip:
 
 - Windows and mirrors are clear of debris, and mirrors are calibrated correctly
 - Seat is comfortably set and protective features (seatbelts, airbags, etc.) are functional
@@ -32,7 +32,8 @@ Routinely perform a trip inspection:
 - The tires' air pressure is set to its recommended level
 - All the lights work, including the reverse signal
 - Windshield wipers work
-- Emergency equipment (e.g., first aid kit, road triangle, extra fluids) is stocked
+- Emergency equipment (e.g., first aid kit, road triangle, extra fluids) are stocked
+- The brakes, battery, tires, and wheels function well
 
 Further, since so much of your life connects to your automobile, add extra [safety precautions](safety.md):
 

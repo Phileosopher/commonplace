@@ -110,7 +110,7 @@ If you don't want your license plate to be tracked, spray reflective finish spra
 
 Any security system, of any type, can't 100% stop things.
 
-The principle of deterrence is to provide enough risks against bad actors (e.g., automatically notifies the police) that they would reconsider acting.
+The [principle of deterrence](people-rules-methods.md) is to provide enough risks against bad actors (e.g., automatically notifies the police) that they would reconsider acting.
 
 - A sufficiently [motivated](purpose.md), [creative](mind-creativity.md), and [talented](humanity.md) person can break through anything made by another person.
 - The objective, therefore, is not to be *completely* secure, since that can't happen.

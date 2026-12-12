@@ -250,6 +250,8 @@ Denomination effect - we tend to spend smaller amounts of money (e.g., coins) mo
 
 Distinction bias - we find more differences between two things when we examine them together versus separately
 
+Doorman fallacy - we assume that complex things are actually simple
+
 Fallacy argument/fallacy appeal/Mister Spock fallacy - we assume a faulty premise automatically means a faulty conclusion
 
 False dichotomy/false dilemma fallacy - we assume an either/or extreme and ignore other possibilities

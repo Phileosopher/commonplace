@@ -48,6 +48,8 @@ Placement bias - we misjudge ourselves compared to others
 
 Pluralistic ignorance - we assume we're the only person thinking something, even when everyone else is
 
+Psychic staring effect/scopaesthesia - we believe we can sense when other people are staring at us
+
 Social proof - we assume that lots of people doing something is for a good reason
 
 Transparency illusion - we believe other people know what we're thinking when they don't
@@ -147,6 +149,8 @@ Explanatory depth illusion - we think we can do difficult things more than we ca
 False uniqueness bias - we believe we and our [creations](creations.md) are more unique than they really are
 
 Moral credential effect - we feel we can do immoral things if we've done moral things before it
+
+Snob effect - higher-priced items are sometimes more expensive because people find it scarce, even when it has zero other redeeming qualities
 
 Social comparison bias - we dislike and compete with others we imagine are better than us
 

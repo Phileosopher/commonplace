@@ -178,6 +178,7 @@ Cleaning spray:
 
 Heavy cleaner:
 
+- Acetone or any other petroleum-based product (e.g., paint thinner, gasoline) is extremely powerful.
 - Mix a teaspoon of vinegar, 1/2 cup of water, and 1/2 cup of borax in a container.
 
 Cleaning paste:

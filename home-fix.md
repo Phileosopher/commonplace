@@ -7,6 +7,9 @@ Tools simplify [repairs](https://adequate.life/fix/) and improvements, and every
 
 Unless you plan to use the tool *once*, only buy high-quality tools.
 
+- Preferably, aim for any tools with a lifetime warranty (which will last the lifetime of the company).
+  - some examples include Craftsman (through Lowe's or Ace Hardware) and ICON (from Harbor Freight).
+
 You won't need *every* tool:
 
 - Get niche tools as required and as your skill improves.
