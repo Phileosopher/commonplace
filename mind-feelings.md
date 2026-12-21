@@ -19,6 +19,10 @@ With respect to these beliefs, feelings are the product of a [perceived](people-
 
 APPLICATION: Below everything else that we perceive, we feel. Those feelings define the components we can [logically](logic.md) assemble into our [perceptions](people-image-why.md). They're the raw information we must synthesize, but also must never forget where we got them.
 
+One key detail about feelings is that everyone's perception and experience are different. This, therefore, means that people feel uniquely different feelings over the same experiences.
+
+APPLICATION: It's entirely possible that the "standard" feelings of our modern [culture](people-culture.md) like [love](people-love.md), [anger](mind-feelings-anger.md), [fear](mind-feelings-fear.md), and [sorrow](mind-feelings-sadness.md) are in fact vastly different than our ancestors had felt.
+
 All feelings can be categorized by their pleasurability and energy.
 
 - They sit along 2 spectra:

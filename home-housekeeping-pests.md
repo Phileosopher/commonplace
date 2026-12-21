@@ -52,6 +52,7 @@ Fruit flies:
 Mice:
 
 - Sprinkle cinnamon and cayenne pepper on the bottom of trash cans.
+- Spray peppermint oil in enclosed areas like attics, your car, and under the floorboards.
 
 Mosquitoes:
 

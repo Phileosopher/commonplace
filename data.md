@@ -1,18 +1,19 @@
 
 # What data is
 
-Data is information. It's the plural of datum, which can easily be defined as a "known fact". In other words, data are known facts.
+Data is information. It's the plural of datum, which can easily be defined as a "known fact". In other words, data are known facts, at least in a way a computer understands it.
 
 While computers are always too dumb to understand the essence of truth, all computer data is some form of absolute. Even when it's vaguely expressed or is intended to have an intuitive component (e.g., [AI](cs-ai.md)), it *must* have a concrete aspect to it for the information to be encoded.
 
-This is a bit foreign to our minds, since we're able to *not* [understand](mind-understanding.md) something while at the same time [believe it](mind-understanding-certainty.md), which is a *massive* component of what drives our [creativity](mind-creativity.md).
+This is a bit foreign to our minds, since we're able to *not* [understand](mind-understanding.md) something while at the same time [believe it](mind-understanding-certainty.md). Human sensory experiences process first with [emotions](mind-feelings.md) that branch outward into reasoning and [logic](logic.md) that then form into [decisions](mind-decisions.md), and this is a *massive* component of what drives our [creativity](mind-creativity.md).
 
-Human sensory experiences process first with [emotions](mind-feelings.md) that branch outward into reasoning and [logic](logic.md) that then form into [decisions](mind-decisions.md), but computers work through information differently:
+By contrast, every aspect of a computer we interpret is simply an illusion of many rules.
 
 1. Computers start with [logic](logic-cs.md), represented as simple 0s and 1s.
-2. Those 0s and 1s then build into [math](cs-math.md).
-3. That math can capture a *lot*, including [text](cs-ocr.md) and [visual information](engineering-camera.md), using a vast variety of standards and procedures.
+2. Those 0s and 1s then build into [two-based math](cs-math.md).
+3. That math can capture a *lot*, including [text](cs-ocr.md) and [visual information](engineering-camera.md), using a vast variety of standards and procedures to codify specific numbers to specific meanings.
 4. The numerical values can be manipulated, expressed, transferred, and whatever else that the computer is [programmed](cs-langs.md) to do.
+5. Even when it imitates perfectly simulated reality, it's still just a bad reproduction, and it *will* deviate from that simulation.
 
 Computers are dumb, so they need clarification on what sort of data they have before working with it.
 

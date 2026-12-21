@@ -95,9 +95,15 @@ The extra work requires multiple [specializations](jobs-specialization.md) to ke
 
 - Chief Executive Officer (CEO): centralized [autocrat](politics-systems.md)
 - Chief Financial Officer (CFO): [accounting](money-accounting.md), [budget](money-3_budget.md), and [investing](money-investing.md) specialist
+  - This is an elevation of the Head of Finance role
 - Chief Marketing Officer (CMO): [marketing](marketing.md) specialist
   - This is an elevation of the Product Manager role
-- [Tech leadership](cs-mgmt.md) including CIO and CTO
+- Chief Security Officer (CSO): [security](safety-security.md) specialist
+  - This is an elevation of the Head of Security role
+- [Tech leadership](cs-mgmt.md)
+  - Chief Information Officer (CIO): managing existing [computers](cs.md)
+  - Chief Technology Officer (CTO): working with new computers and [technology](technology.md)
+  - Chief Information Security Officer (CISO): [information security](cs-infosec.md) and [compliance](cs-infosec-compliance.md) specialist
 
 It is critical to understand each leader's span of control.
 

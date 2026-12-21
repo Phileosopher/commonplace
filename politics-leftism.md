@@ -163,6 +163,8 @@ The ideal domain is a diversity of thought, which requires constant organization
 
 APPLICATION: DEI (diversity, equity, and inclusion) and ESG (environmental, sustainability, and governance) are [managerial-class](groups-large.md) implementations of leftist ideologies. Many of them involve keeping a score that defines how leftward a person is inclined to act, and rewarding people toward that end.
 
+APPLICATION: Leftist doctrines within [criminal justice reform](people-rules-methods.md) (e.g., Duluth Model) sidestep the possibility that physical abuse can be in direct response to psychological abuse on the basis of [gender](people-gender.md) alone.
+
 ## The climate cult
 
 Another topic the left has adopted is the [story](stories-why.md) that humanity is destroying nature ("ecocide"). The claim has moved around, but the general idea is that human-produced carbon emissions cause [instability](politics-leftism-sustainability.md) in the climate, which can cause extreme weather conditions.

@@ -19,6 +19,8 @@ One noteworthy reality is that there's no hard "box" around any of the languages
 
 Strings are particularly tricky. To accommodate the fact that any [Unicode character](cs-keyboard.md) can be outputted, there are specific lines to text to preserve that output within a line of code that would otherwise express that text (e.g., "35%" becomes "35\%"). The input text is called a "string literal", which creates the "string value".
 
+One issue about any feature or implementation is that the very essence of that thing means that it *will* be opinionated to someone. This is why [the Lisp family](cs-langs-specific-lisp.md) will never go away entirely.
+
 ## Interpreted vs compiled
 
 To understand this, [it requires understanding how compilers work](cs-langs-compilers.md).
@@ -31,9 +33,10 @@ Not all languages automatically do this, though, so it is a very important, *ver
 
 ## Dynamic typing
 
-All data comes in [various types](data.md). This may need to change. Some languages like JS automatically infer the change and can be forgiving, but others like [C#](cs-langs-specific-c#.md) and [C++](cs-langs-specific-cpp.md) need explicit retyping of data (static typing).
+All data comes in [various types](data.md). This may need to change. Some languages like JS and Python automatically infer the change and can be forgiving, but others like [C#](cs-langs-specific-c#.md) and [C++](cs-langs-specific-cpp.md) need explicit retyping of data (static typing).
 
-- Dynamic typing really isn't as much a *feature* as it is a tradeoff of convenience, since misidentified data types create headaches that are difficult for a software engineer to identify.
+- Dynamic typing really isn't as much a *feature* as it is a tradeoff of convenience during programming, since misidentified data types create headaches that are difficult for a software engineer to identify later on.
+- In particular, [AI-generated](cs-ai.md) code can seem fine, but can often produce weird results because the data type was implemented for a different purpose in the training data.
 
 ## Libraries
 

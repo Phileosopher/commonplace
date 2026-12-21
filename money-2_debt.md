@@ -114,6 +114,8 @@ Online purchases don't need credit cards:
 - Bank debit cards are as fraud-protected and accepted as credit cards, and typically have the same payment processors.
 - Many third-party payment processors (e.g., Square) work just as well as debt vehicles.
 
+Using a credit card is [risk exposure](safety-riskmgmt.md) that is a fraction of the returns from absolutely *any* legal [investing](money-investing.md) activity.
+
 ### C. Credit scores aren't necessary for investment
 
 Credit reports pull data from your past 7-10 years:

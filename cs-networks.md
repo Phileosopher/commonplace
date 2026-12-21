@@ -286,6 +286,11 @@ An emerging model is called the Software-Defined Wide Area Network (SD-WAN), whi
 
 ## Multiple sources and destinations
 
+One of the most frustrating aspects of networking is that each node can have multiple interfaces. This means things go by multiple references that go to the same thing.
+
+- This isn't as uncommon as everything else. "Charles", "Charlie", "Chuck", "Chucky" and other nicknames may reference someone named Charles.
+- The trouble is that it's numerically-based, and sometimes represents a range. Therefore, a router may have an IP of 10.10.100.3, 10.10.90.0/24(meaning 10.10.90.0 through 10.10.90.255), and 192.168.0.1 at the same time.
+
 Multicasting is a relatively common concept: broadcast information to many destinations at once from one source.
 
 A less familiar concept with equal validity is anycasting: drawing information from one of multiple sources.

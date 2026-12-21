@@ -89,7 +89,7 @@ There are a variety of broad "abstractions" on how to structure data that expand
 
 ### Sets
 
-A set can store unique data values, of any type, without any particular order.
+A set can store unique data values, of any type, without any particular order. They're essentially a list without duplicates.
 
 While sets are the broadest way to store data, they're also the least useful. The importance of data comes from its relationship with other data, which is why there are [a *lot* of data structures](https://en.wikipedia.org/wiki/List_of_data_structures).
 
@@ -97,7 +97,7 @@ A "multiset" is a set that can store multiple values of the same thing. They can
 
 ### Associative arrays
 
-An associative array, or "dictionary", is a variation of an array, but uses a "key" instead of an index. This gets rid of the linear nature of arrays. So, you'll have to know what "key" you want instead of the number it corresponds to ("key/value pair"). Most [databases](database.md) use dictionaries.
+An associative array, or "dictionary", is a variation of an array, but uses a "key" instead of an index. This gets rid of the linear nature of arrays. So, you'll have to know what key you want instead of the number it corresponds to ("key/value pair"). Most [databases](database.md) use dictionaries.
 
 While the values can be the same, each key must be unique or the database will spit out an error. Thus, `bobjohnson@yahoo.com` is taken right now, but `bobjohnson_2015@yahoo.com` or `bobjohnsondestroyerof17worldsofwarcraft@yahoo.com` might still be open.
 

@@ -9,7 +9,18 @@ Python can be *either* interpreted or compiled, which is part of its versatility
 
 Beyond simpler things like [web development](cs-software-webdev.md) it's very, very powerful, and the language of choice for heavy-math implementations like [machine learning](cs-ai-ml.md).
 
-However, Python doesn't scale well:
+One key detail about Python is that it is relatively sparse on the punctuation, but it *does* require indentation.
+
+## Features
+
+One convenient feature within Python is the formatted string literal, or f-string. It allows a convenient syntax to interpolate strings from various other [data types](data.md):
+
+- fstring = f'This represents {number} examples of the concept for {name} to understand.'
+- fstring = f'This {specific_number:.3f} always presents 3 decimal points even if the number is an integer.'
+
+## Scaling
+
+For all its benefits, Python doesn't scale well:
 
 - The packaging is bad when there are lots of cross-cutting dependencies.
 - There's no concurrency designed into the language.
@@ -18,3 +29,5 @@ However, Python doesn't scale well:
 This is barely noticeable in a small project, but becomes incredibly painful in a [large production system](cs-distsys-enterprise.md). People working on small projects love it, but not the ones who have to manage millions of lines of code.
 
 In practice, Python is great for [creating an MVP](entrepreneur-4_freelancing.md) as fast as possible, but bogs down and traps developers later.
+
+- However, since most [entrepreneurship](entrepreneur-1_what.md) is built by impatient people, nobody really cares about [long-term technical debt](cs-habits.md) until it's too late.

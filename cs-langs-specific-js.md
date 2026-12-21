@@ -11,6 +11,8 @@ JavaScript's only connection to Java is that it was a marketing move. Java was h
 
 JavaScript itself functions very simply as a .js [file](cs-files.md).
 
+One key detail about JavaScript is that it does *not* require indentation, which can make some code an absolute nightmare to be human-readable.
+
 ## Specific commands
 
 Var is global, while let is far more specific. For this reason, use let unless you have a good reason not to.

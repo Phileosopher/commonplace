@@ -1,9 +1,19 @@
 
 # How managers maintain morale
 
+A manager's capacity for [empathy](mind-feelings.md) is severely understated in most management culture.
+
+- Great management requires understanding how somebody would feel with an organizational decision.
+- The overarching question every manager should ask, for any decision, is "how would I feel if that were implemented for myself?"
+
 The one thing that must maintain culture, more than anything else, is establishing and maintaining [standards](people-rules.md).
 
 - Weak managers will cave in [crucial conflicts](people-conflicts-crucial.md), which will destroy everyone's motivation to keep going.
+
+Therefore, above everything else from management, people need to know the manager will effectively [say "no"](people-conflicts-no.md) when the time calls for it.
+
+- Many managers are afraid of delivering criticism, [creating conflicts](people-conflicts-bad.md), and disciplining and firing people.
+- When a manager is weak, the bad actors learn this quickly, and the rest of the people feel [unsafe](safety.md) or become bad actors themselves.
 
 Unless you're aware of the likely consequences of your decision or the situation is legitimately unpleasant, absolutely *any* [changes](people-changes.md) will change the standards.
 
@@ -95,24 +105,36 @@ While money is always a great incentive (especially in comparison to their peers
 
 - Great workers will *never* feel their well-paid enough when working under a bad manager.
 - They need a balance between achievement and challenge, where they both feel they've succeeded but also see more room to grow.
+- Always give credit when things go well, and take blame as much as you can when things don't.
 
 Many motivations depend heavily on [personality](people-personality.md):
 
-- Openness to Experience
-  - High - the novelty of the work, free time to explore and learn new things
-  - Low - the steadiness of the work
-- Conscientiousness
-  - High - the achievement of the work itself, exclusive responsibilities over tasks, well-ordered systems
-  - Low - the opportunity to be done with the work and relax, a lack of structure
-- Extraversion
-  - High - the opportunity to be with people, opportunities for advancement or promotion
-  - Low - the opportunity to be alone
-- Agreeableness
-  - High - social recognition for completing tasks, social experience in making plans, freedom to fail
-  - Low - the chance to engage in a conflict
-- Neuroticism
-  - High - fun and exciting experiences
-  - Low - consistent experiences
+- High Openness to Experience: the novelty of the work, free time to explore and learn new things
+  - Invite them to new projects, new challenges, and provide free training
+- Low Openness to Experience: the steadiness of the work
+  - Give clearly-defined roles you expect don't change much
+- High Conscientiousness: the achievement of the work itself, exclusive responsibilities over tasks, well-ordered systems
+  - Give them clear rules and guidelines, as well as clearly-defined goals
+- Low Conscientiousness: the opportunity to be done with the work and relax, a lack of structure
+  - Give them opportunities to cause chaos or break things
+- High Extraversion: the opportunity to be with people, opportunities for advancement or promotion
+  - Give them chances to work on teams, visit events, and go to social events
+- Low Extraversion: the opportunity to be alone
+  - Give them solo projects
+- High Agreeableness: social recognition for completing tasks, social experience in making plans, freedom to fail
+  - Place them in social contexts associated with [customer service](people-customerservice.md)
+- Low Agreeableness: the chance to engage in a conflict
+  - Place them in social contexts where they can [engage in conflicts](people-conflicts.md)
+- High Neuroticism: fun and exciting experiences
+  - Give them chances to [express creatively](mind-creativity.md)
+- Low Neuroticism: consistent experiences
+  - Give them straightforward roles with practical requirements
+
+Make sure your praises are reasonable, and that they're matched with something beyond verbal recognition.
+
+- Many people will be offended with insincere praise.
+- If you praise them that they've contributed to the organization, then make sure you give them results connected to it.
+  - e.g., saying they've made the company a lot of money should be followed with a bonus or pay raise, not a fast food lunch.
 
 Openly ask them directly what they want.
 
@@ -138,7 +160,7 @@ Over time, *every* new member will slowly become less motivated toward the team'
 
 - When they start, their [imagination](mind-imagination.md) about the opportunities within the team are endless, but that fades as they gain more [understanding](mind-understanding.md) about their team and their limits.
 
-Everyone loses their dedication to the group along a relatively straightforward pattern:
+Everyone loses their dedication to the group along a relatively straightforward [trend](people-trends.md):
 
 1. Ambitious drive to succeed in the group.
    - Motivated to accomplish within the group and make a change.
@@ -161,7 +183,7 @@ Everyone loses their dedication to the group along a relatively straightforward 
    - Consistently calling off work, not coming in, or taking days off.
    - They stay in the role and "quiet quit", doing just enough work to not get fired.
 
-This progression of dissatisfaction can be slowed or restarted, but never stopped.
+This progression of dissatisfaction that can be slowed or restarted, but never stopped.
 
 - Making effective, dramatic [organizational changes](mgmt-7_changes.md) can restart the experience for them.
 - A pay increase is effective to inspire loyalty again, but typically not as much as a larger organizational change that more directly rewards hard work.
@@ -227,6 +249,22 @@ Try to foster *healthy* competition with fun and lightweight non-cash incentives
 
 ### Cash & equivalents
 
+Give them a fair market value for their work.
+
+- [Interviewing new hires](mgmt-3_teams.md) may be somewhat cheaper than paying them more, but it's more trouble and redefines the culture every time.
+- If someone is great and you want them to stay around, give them raises without them having to ask for it.
+
+Pay raises commensurate with inflation are *not* raises in the workers' minds.
+
+- Historically, a pay raise should be 5-10% every year, but many management schools teach anti-social raises of 2-3%.
+
+Stay mindful of *your* pay.
+
+- Many people will have an issue with management getting paid more when they don't actually add value.
+- Don't give yourself a pay raise unless everyone else gets one as well, and make sure you can clearly explain why you're getting one.
+
+One radical and transparent move that would instantly provide transparency is to publish *everyone's* pay.
+
 Pay them extra for staying devoted to a project or attaining critical goals.
 
 Cash bonuses always work, but aren't the only way to reward people.
@@ -286,17 +324,6 @@ You can often give *additional* benefits on top of any standard benefits:
 - Allow business travel expenses for personal needs
 - Recreational facilities like video games, pool tables, [fields or courts](fun-sports.md)
 
-Give them anything that will make their job easier or more enjoyable:
-
-- Decorate the workplace with plants and tasteful art.
-- Install a nap room, shower, or pay for their lodging.
-- Arrange for free or discounted productivity and management software for their personal purposes.
-- Let them bring pets to the office.
-- Pay for their commuting costs, or simply let them work from home.
-- Provide childcare.
-- Have free food, juice bars or unlimited snacks available.
-- Hire an on-site masseuse.
-
 Give them the means to grow on their own:
 
 - Fill the organization's library with multiple copies of business and self-help books, then encourage them to take whatever they want.
@@ -325,11 +352,54 @@ Provide support for them to have a healthier lifestyle:
   - One of the most [immoral](morality.md) ways to conceal it is to hire someone who can remove a benefit or cut pay, then dismiss them after they've removed the incentive.
 - The benefits may not attract the highest-possible talent, but they're guaranteed to stick around for longer.
 
+Also, stay mindful of what the industry is doing.
+
+- You may be giving something you *think* is a generous arrangement, but it's what everyone else is doing, or may even be *less* than industry-standard.
+- The quality of the benefits determines how much you'll have to pay to keep good talent.
+
+### Perks
+
+Give them anything that will make their job easier or more enjoyable:
+
+- Give them free coffee or food (e.g., snack bar, cafeteria, catering, pizza every month).
+- Decorate the workplace with plants and tasteful art.
+- Install a nap room, shower, or pay for their lodging.
+- Arrange for free or discounted productivity and management software for their personal purposes.
+- Let them bring pets to the office.
+- Give personal use of company vehicles.
+- Pay for their commuting costs, or simply let them work from home.
+- Provide childcare.
+- Have free food, juice bars or unlimited snacks available.
+- Hire an on-site masseuse.
+
+However, make sure that everyone is sufficiently paid before giving those perks.
+
+- Employees are working to enjoy their life *off* the clock, so your perks are always present to minimize the unpleasantness they feel, *not* to make a place that's comparable to home.
+- Sadly, many managers never understand this and give what *they* would have wanted when they were in their subordinates' position.
+
 ## Managing conflicts
 
 Most conflicts are inevitable, meaning your best option is to let most of them play out.
 
-- Getting *involved* in conflicts the wrong way, however, wastes your time and theirs.
+- Getting *involved* in conflicts the wrong way, however, wastes your time and theirs, and can also expose you to legal liability.
+
+Whatever you do, no matter what, keep your word.
+
+- If you promise to do something, do it.
+- If you over-promised on something you couldn't have predicted, formally apologize to the people affected and do what you can to make amends.
+- A good reputation takes time and effort to build up and only goes so far, but a bad reputation will travel halfway around the globe or become a social media meme if it's bad enough.
+- If, for any reason, a worker comes to disrespect you, you'll only motivate them to produce the same results with better pay, but with no long-term loyalty included.
+
+### Inter-group conflicts
+
+The team will respond in direct proportion to the work they're expected to do.
+
+- There are two major contributors that put stress on group harmony:
+  1. The complexity of the work you expect from them
+  2. The specificity of the results you expect them to create
+- Therefore, if the work is specific or complex, be prepared for natural conflict as people are required to [come to agreement](people-conflicts.md) on how to best approach something.
+- At any time, you can intervene, but stay mindful of your inexperience.
+  - Since you're a manager, you must stay aware that you are *not* as experienced as they are in the domains they're arguing about (e.g., project managers know less about electrical code than electricians).
 
 Keep your position in mind whenever confronting anyone.
 
@@ -370,6 +440,10 @@ Presume that there are no secrets, and that everyone else will hear about the is
 - People tend to be distrustful with authority figures, so expect plenty of [bias](mind-bias.md) against *any* [spin](people-image-distortion.md) you make to the information you know.
 
 ### Disciplinary action
+
+You should never discipline until you absolutely have to.
+
+- You'll get 10 times better results by elevating good behavior rather than punishing bad behavior.
 
 Give grace enough for people to fail.
 
@@ -484,6 +558,67 @@ Never let yourself become complacent or conceited.
 - If you aren't prepared to accept anything, you're letting the entire team down.
 - Always check whether you're showing favoritism or unfairly employ [bias](mind-bias.md).
 
+### Disgruntled workers
+
+At some point, for whatever reason, some people will work in bad faith.
+
+- They will show up, do the bare minimum, and will create a hostile situation as soon as you give preferential treatment against them (which you will because they're awful at their job).
+
+Whatever you do, avoid mixing your [feelings](mind-feelings.md) into the matter.
+
+- Some people are experts at irritating others to react, so take the necessary time to avoid any reactions with them.
+- You need to be fact-based, evidence-based, and [keep a careful record of every interaction or task associated with them](legal-safety.md).
+
+Often, the best solution is to wait for them to make a mistake.
+
+- Company handbooks are often written to be impossible for any human being to comply with to empower you to terminate them according to the pre-written procedure.
+- Sadly, your preparedness *before* the conflict arose often determines the outcome.
+
+All you really can do when you're stuck with a bad employee is to avoid getting into any more trouble.
+
+- While you can leave hints that they should find another job, or you can try to make their workplace more difficult, they may ignore your efforts.
+
+Don't try to make them "quiet quit".
+
+- While it's expedient for business, it is legitimately unethical to make their workplace hell so they quit on their own.
+- Instead, specify the exact expectations you would have for them to achieve a promotion or pay raise.
+  - If they're not the litigious type of person, candidly tell them they'd do better elsewhere, especially if you can see and articulate their natural strengths that aren't part of the job.
+- That way, they may have incentive to act, but will usually leave if they can't rise to the challenge.
+
+If the management of the organization, including yourself, doesn't attend to workers' needs enough, you will eventually see them unionize.
+
+- Workers' unions arise when people feel so heavily mistreated that they'll allow someone else to take a commission to [negotiate](people-conflicts-negotiation.md) for them collectively alongside the worst workers instead of receiving a fair chance to win through over-performance.
+- Generally, they'll unionize after they feel that it has been a long time where their complaints about not receiving pay raises were unheard.
+- You can usually detect this sort of dysfunction when the organization has become [a bad system](mgmt-badsystems.md):
+  - Need to quit a job and get it again to get paid more.
+  - Most of their job involves strange and specific tasks unrelated to adding value to the organization.
+  - They look like they're honoring the rules more than they actually do.
+  - The management don't follow the rules the workers have to follow.
+
+### False positives
+
+It's very easy as a manager to over-implement order.
+
+- Once you've spent time working on maintaining the organization, you don't want any chaos to take the system offline.
+- Unfortunately, the only constant in life is [change](people-changes.md), so you may be stifling a growing [trend](people-trends.md).
+
+Frequently, your rules will be more oppressive than you realize.
+
+- Often, rules will converge with other rules to create near-impossible compliance requirements.
+- Other times, the rules will be redundant and require multiple sources for people to be sufficiently informed.
+
+The easiest and quickest solution is to update [documentation](language-text-documentation.md) that articulates the rules, with references to the original rule books when authoritative.
+
+In practice, the best approach when people break rules is counter-intuitive:
+
+1. Remove rules that can't be sufficiently enforced.
+2. More strictly enforce the remaining rules.
+3. If dumb rules must be enforced due to another organization, explicitly indicate who says those rules.
+
+Examples:
+
+- [Be careful with that thing, it’s a confidential coffee maker](https://devblogs.microsoft.com/oldnewthing/20220426-00/?p=106528/)
+
 ## Work-life balance
 
 There is no work/life balance, since life is the domain that work is meant to support.
@@ -509,3 +644,29 @@ Unless they insist, do *not* let them regularly work late or on weekends.
 - Focus more on efficiency with the time they already have than on persevering for longer periods.
 - If the workload is particularly severe, get temporary or part-time workers under the full-time workers' supervision.
   - Often, overwork to make up for lost income can create a vicious cycle of overworking until burnout.
+
+### Work-from-home
+
+While remote work is popular, it has severe drawbacks and benefits:
+
+- It's far more affordable than renting offices and equipment.
+- There is no "tribal knowledge" from people physically working near each other.
+- The workers' mental health will range considerably more:
+  - Some people will thrive without having a daily commute.
+  - Others will have a hard time separating work from home time.
+
+To maintain any sanity, you must only focus on their produced results far more than the details of their day-to-day life.
+
+## Competing interests
+
+While [leftist](politics-leftism.md) doctrines like ESG and DEI seem to value inclusivity and fairness, they add a competing interest to the organization.
+
+- The fundamental goals of the organization (i.e., profitability or the organization's mission) will also include compliance with a perpetual moving target that broadly defines as inclusivity.
+- Further, the fundamental goals of [critical theory](politics-leftism.md) are at odds with any form of hierarchical social structure, meaning your role as a manager will eventually be outmoded or replaced by DEI management.
+
+One of the most horrifying [trends](people-trends.md) in office culture is the "open office plan".
+
+- The general idea is that workers all have desks facing toward the exterior, meaning they can work together and collaborate more efficiently.
+- However, this essentially allows the manager to monitor every single task the workers do.
+- The result, for most workers who are willing to endure the situation, is to retreat into their phones for most purposes.
+- The open office plan is a [Cluster B personality](mind-neurodivergence-clusterb.md) invention.

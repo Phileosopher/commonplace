@@ -67,6 +67,8 @@ While small children can do this easily, effectively programming a robot takes a
 
 Robot [AI](cs-ai.md) must also incorporate elements of kinesiology to manage complex tasks.
 
+This doesn't even touch any aspects of human intuition. Whenever a task is new, humans always do it faster. Even [machine learning](cs-ai-ml.md) is weak at detecting patterns with very little information available.
+
 ## Less dumb
 
 One of the easiest workarounds for dumb robots is to have robots operated by people who remotely control them:
@@ -111,7 +113,7 @@ In particular, the uncanny valley can deter the public at large, since they're c
 The psychological implications of robots also create other issues with how people interact with them.
 
 - For every WALL-E or Johnny 5, there is a Terminator or M3GAN that horrifies people.
-- Like with [AI](cs-ai.md), people anthropomorphize robots to where working with them is never entirely straightforward.
+- Like with [AI](cs-ai.md), people anthropomorphize robots to where working with them is never entirely straightforward. This includes presuming the robots have [rights](people-boundaries-liberties.md) or [feelings](mind-feelings.md).
 
 ## Economics
 

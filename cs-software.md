@@ -22,6 +22,8 @@ All software, no matter how it was created ([assembly code](cs-langs-specific-as
 4. Maintainable: The software can be modified in response to requirement changes without having to rewrite it. This becomes more difficult the more abstracted it is.
 5. Readable: An educated person familiar with the problem's domain should be able to look at the source code and understand how it works. This also becomes more difficult with more abstraction.
 
+For the last two reasons (maintainability and readability), compliance with style guides is absolutely necessary, even if the developer is a super-genius writing code only for themselves.
+
 ## Mindset
 
 Anyone working with code must have a few specific skills:

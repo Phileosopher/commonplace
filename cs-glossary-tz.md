@@ -87,7 +87,7 @@ TTL - time to live, how many hops until a network signal drops, avoids a signal 
 
 Tunnel - a two-way communication between two resources, typically applies to VPNs but also applies to HTTP communication
 
-Tuple - a finite ordered list of elements, indicated by n (e.g., an n-tuple has n elements)
+Tuple - a finite ordered list of elements, indicated by n (e.g., an n-tuple has n elements), essentially a list that's immutable
 
 Turing test - the mathematician Alan Turing's constantly moving target of what makes a computer indistinguishable from a human
 

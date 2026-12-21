@@ -153,3 +153,26 @@ If you've inherited a prior project and team, you're walking into a new culture 
   - Do *not* presume that the way you did things elsewhere applies here: even highly rigid systems can easily have permutations in [how things get done](habits.md).
 - Workplace politics are guaranteed, simply because your [natural disposition](people-personality.md) will favor people in differing proportion than the last manager.
 - Most of the group will *not* adapt quickly to your approach, but the ones who do may simply be [power-hungry](power.md).
+
+There are four major work styles, which create uniquely different consequences with each worker, even with basic tasks:
+
+- Prioritizers:
+  - logical, analytical, data-oriented
+  - Tends to ask "what" questions
+  - Will only start work once they know what to do next
+  - These are the easiest to manage, since they simply need instruction
+- Planners:
+  - organized, detail-oriented, sequential
+  - Tends to ask "how" questions
+  - Will typically only start work once they know how what they're doing creates results
+  - These are easy to manage, but need extra information
+- Arrangers:
+  - expressive, emotional
+  - Tends to ask "who" questions
+  - Will only work when they are alongside others doing work
+  - While they're great on a team, they're not great when given solo tasks
+- Visualizers:
+  - big picture, creative
+  - Tends to ask "why" questions
+  - Will often only work reliably when they understand what the purpose of the project is
+  - These are the most difficult to manage because they frequently won't work reliably until they understand the whole flow

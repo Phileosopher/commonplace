@@ -29,7 +29,7 @@ Fat is a necessary, healthy part of the body.
 - Too many carbs or protein will make someone fat more than *eating* fat, typically because fat satisfies us more.
 - Animal fats are healthier than processed vegetable oils, mostly because foods like butter and meat have many rare nutrients that are difficult to substitute.
 - Eggs (including yolks) have been scientifically proven to have many health benefits.
-- There is no direct link between cholesterol and heart disease.
+- There is no direct link between cholesterol and heart disease, and low cholesterol can actually be the sign of increased cancer risk.
 
 The body needs more proteins and fats than carbohydrates.
 
@@ -41,6 +41,7 @@ The body needs more proteins and fats than carbohydrates.
   - Spicy craving is for stimulation, which can come from chili peppers, ginger, jalapeños, or cinnamon.
   - Chips and fries cravings come from insufficient hydration, which can be resolved with either water, fruits, or an electrolyte solution.
   - Chocolate cravings are for magnesium, which can come from dark chocolate, spinach, pumpkin seeds, or avocado.
+    - You'll sleep better if you take your magnesium at night instead of the morning.
 - Carbohydrates are our body's energy, but are unhealthy when they spike blood sugar levels.
 - Generally, food with a high glycemic index is full of quickly digested simple sugars.
 - Empty carbs (e.g., candy) are the easiest food and snacks to grab, which is why you'll need a *ton* of impulse control to survive it.

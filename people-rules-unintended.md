@@ -107,7 +107,7 @@ Beef prices (1946)
 Bird problem (1958)
 
 1. Birds in China were eating too much grain.
-2. The eurasian sparrow became labeled an enemy of the state and triggered a campaign to end the species.
+2. The eurasian sparrow became labeled an enemy of the state and triggered the Four Pests campaign to end the species.
 3. Nature is an interconnected web with a food chain and many negative feedback loops.
 4. Sparrows eat insects, who eat more grain than sparrows, and there was an insect epidemic. This caused massive famine, starvation, and deaths of about 15-45 million people.
 

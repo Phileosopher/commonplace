@@ -70,7 +70,7 @@ This situation means most casual (and typically cost-effective) interactions are
 - The [credit score](money-2_debt.md) asks 3 possible reporting companies (Experian, TransUnion, Equifax) if other banks found this entity trustworthy to lend money to.
 - The [insurance score](money-insurance.md) asks a reporting company (LexisNexis) who this entity has had insurance with and what dates.
 - [Health](body-health.md) information is accessible through the Medical Information Bureau.
-- There are numerous other [trade-specific](jobs-specialization.md) reports, ranging from [academic](education.md) records to bank accounts open in your name.
+- There are numerous other [trade-specific](jobs-specialization.md) reports, ranging from [academic](education.md) records to bank accounts open in your name (e.g., LiveRamp/Acxiom, Epsilon)
 - The reports never give a *complete* picture, and instead provide information that may be relevant for that [professional](professionals-who.md) to do their job.
 
 However, about 90% of the USA runs on this reputation-by-legal-fiction, meaning you are a database entry to them, with [customer service requirements](people-customerservice.md) to prevent that walking dataset from moving to another provider.
@@ -119,6 +119,31 @@ To that end, your reputation involves a few arcane tasks:
 3. Watch for the people who abuse this knowledge.
    - The largest risk comes through identity theft, so much of your ability to get *many* things done is dependent on how well you perform [basic cybersecurity practices](cs-infosec.md).
    - There are [*many* laws](legal-lawsaxioms.md) around most situations where this information could be misused, so it's not common.
+
+This also creates tons of issues for [your privacy](safety-security-privacy.md).
+
+- The data brokers know far more than you think they do.
+- Fixing privacy issues isn't particularly easy, since you must practice the skills necessary for it.
+- However, broadly, most people are successful enough by segmenting how much information they give by specific classes:
+  1. People you know closely, who get to know:
+     - What you plan to do
+     - Your birthday
+     - Personally identifying information about your background, places lived, and people you knew
+  2. People you know, who get to know:
+     - What you have done
+     - Your birth month or age
+     - Broad information about your background
+  3. People you pay, who get to know:
+     - What you have publicly done
+     - Your age, and sometimes your birthdate
+     - Personally identifying information that a government holds
+  4. People you don't know, who get to know:
+     - What you are doing right now
+     - Your first name
+     - Broad personally identifying information like your skin or hair color
+- This isn't foolproof, and it's worth assuming that *all* secrets will get out eventually.
+  - The only way to stay safe is to [go completely dark from all human connection](hardship-disaster-3_long-go.md).
+  - If you give your phone number, call someone, or email someone you know, the data brokers will associate it with you within 1-2 months of someone associating that information in their phone's contacts app.
 
 The only way to fully fix a tarnished record is with better decisions and time.
 
