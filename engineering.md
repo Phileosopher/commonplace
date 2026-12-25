@@ -97,6 +97,9 @@ However, they are *not* simple in practice. To quote and abstract the late [Hyma
 
 Most engineering has to wrestle with severe tradeoffs, with the result being a balance based on the quality of materials the engineer can use and time hyper-obsessing about precise design requirements.
 
+- Broadly, every solution has a built-in [correlation between its complexity, durability, and effectiveness](engineering-tradeoffs.jpg).
+  - It can broadly be described as "things get more durable as you make them more complex, until it becomes too complicated and can't be improved anymore".
+
 Complexity itself has some issues. More complex system have more ways they can break down or get sabotaged, so simplicity can be better. The methods, however, create other issues:
 
 - By abstracting the complexity away, it creates a black box around the system. This makes it easier to work with and harder to [fix](https://adequate.life/fix/).

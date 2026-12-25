@@ -11,8 +11,6 @@ Conservation of Matter/Mass Law - In any chemical reaction, its total mass never
 
 Newton's Law of Cooling - Things change proportionally the difference between the two things.
 
-De Morgan's Laws - When at least one of two things aren't, they aren't when put together. When both of something isn't, one of them certainly isn't.
-
 Emmert's Law - Things that are the same size appear to be different sizes when they're at different distances.
 
 Faraday's Law of Electrolysis - The new mass made on an electrode is proportional to the electric current run through it.

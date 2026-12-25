@@ -8,7 +8,9 @@ To prevent the [lawsuits](legal-safety.md) and [implicit contracts](people-contr
 
 For users who consume the product, most software licenses reside within the broader "end user license [agreement](people-contracts.md)", or EULA, often bundled with the software itself.
 
-There are many [licensing options](people-contracts.md) specifically for publishing open-source software:
+There are many [licensing options](people-contracts.md) specifically for publishing open-source software. It broadly categorizes into GPL versus non-GPL compliant.
+
+GPL compliant licenses effectively mean the recipient of the software is also bound by the same terms.
 
 - The GNU "General Public License" ([GPL](https://www.gnu.org/licenses/)) is a very permissive license framed by the Free Software Foundation (FSF), and the source for all the other GNU licenses.
   - It's completely copyleft/hereditary/viral.
@@ -43,14 +45,17 @@ There are many [licensing options](people-contracts.md) specifically for publish
   - One-off licenses for specific projects.
   - Some are for educational institutions or specific software libraries.
   - Large organizations will frequently make a new license that is 95% the same wording of one of the above, but with a few key differences.
-- Other licenses are *not* GPL-compliant, but worth noting:
-  - [Eclipse Public License (EPL)](https://opensource.org/license/epl-2-0/), a replacement for the Common Public License (CPL)
-  - Sun Community Source License (SCSL)
-  - Java Research License (JRL)
-  - Aladdin Free Public License (AFPL)
-  - The [Common Development and Distribution License (CDDL)](https://opensource.org/license/cddl-1-0/), created by Sun Microsystems, was based on the MPL, and was created to overcome the shortcomings of the MPL to allow more commercial business cases.
-  - The [WTFPL](http://www.wtfpl.net/) is intentionally simple, and intentionally non-invasive, but probably not appropriate or granular enough for *many* contexts.
-  - The [Anti-Capitalist Software License (ACSL)](https://anticapitalist.software/) has a [leftist](politics-leftism.md) streak to its licensing approach.
+- The [WTFPL](http://www.wtfpl.net/) is intentionally simple, and intentionally non-invasive, but probably not appropriate or granular enough for *many* contexts.
+
+Other licenses are *not* GPL-compliant, but worth noting:
+
+- [Eclipse Public License (EPL)](https://opensource.org/license/epl-2-0/), a replacement for IBM's older Common Public License (CPL)
+- Sun Community Source License (SCSL)
+- Java Research License (JRL)
+- Aladdin Free Public License (AFPL)
+- Microsoft made the Microsoft Public License (Ms-PL) and Microsoft Reciprocal License (Ms-RL).
+- The [Common Development and Distribution License (CDDL)](https://opensource.org/license/cddl-1-0/), created by Sun Microsystems, was based on the MPL, and was created to overcome the shortcomings of the MPL to allow more commercial business cases.
+- The [Anti-Capitalist Software License (ACSL)](https://anticapitalist.software/) has a [leftist](politics-leftism.md) streak to its licensing approach.
 
 Without any of those licenses in place, a software developer must ask permission first before modifying, distributing, or selling any derivative work. Historically, many developers did *not* do that, but it was certainly illegal.
 
@@ -74,3 +79,33 @@ In general, to summarize:
 Many times, specific enforcement for licenses require lots of legal fees, which is why most open-source developers will often need [not-for-profit organizations](mgmt-npo.md) to back them.
 
 - Thankfully, [there are many to choose from](https://adequate.life/big-tech/), but it's a relentless, ongoing, high-conflict situation.
+
+## Choosing a license
+
+To actually choose a license, the following questions work:
+
+1. Do you want to share the source code?
+   - If so, any of them.
+   - If not, it's not open source and therefore none of them.
+2. Does it matter if others use a different license than you, including a highly restrictive one?
+   - If it doesn't matter, any non-GPL license will work fine based on your needs.
+   - If it matters, it must be a GPL license.
+3. Do you want others to have to get your explicit consent to endorse you by name?
+   - If so, only choose Apache License 2.0 or BSD 3-clause.
+4. Do you require a notification if files are changed or that change to also be distributed as source code?
+   - If not, only BSD 3-clause or MIT license, though MPL requires describing any deviation due to regulation.
+   - If so, most of the others do that automatically.
+5. Would you like to provide warranty if you want to?
+   - If so, Apache License 2.0.
+   - Otherwise, the rest give zero warranty.
+6. Would you like to explicitly charge for providing warranty, guarantee, or transfer of the code?
+   - Most of them provide the software "as is", with no express or implied warranties or guarantees regarding their quality.
+   - If you want more permission in the license to charge a fee, GPL, LGPL, and Apache License 2.0 explicitly permit distributors to give warranty protection for a fee, though Apache makes the distributor not liable.
+   - Otherwise, the rest of them are fine.
+7. Should *all* derivative work be under the same license?
+   - If so, GPL, with AGPL being even more "sticky". This doesn't affect non-derivative works, and may exclude countries with patent law contradictions.
+   - If not, any other one will do, though LGPL lets people attach non-free modules to it.
+
+## More Information
+
+[Open Source Initiative Licenses List](https://opensource.org/licenses)

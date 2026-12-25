@@ -56,7 +56,7 @@ Integers (int)
 
 Floats/Doubles
 
-- Floats hold decimal places up to 32 bits and doubles up to 64 bits.
+- Floating point numbers (or "floats") hold decimal places up to 32 bits and doubles up to 64 bits.
 - They're essentially integers, but with a separate number for the area to the right of the decimal point.
 - They're fully operable.
 - There are also fixed-point numbers that only hold digits out to a certain specific decimal place (e.g., 98.20), which can be very useful for specific things like money.

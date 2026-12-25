@@ -39,7 +39,7 @@ If possible, schedule the interview either in the morning or an hour before the 
 - People tend to remember the first and last parts of their day more.
 - Ideally, aim for the morning before you build up any anxiety throughout your day over it.
 
-## Your Interview Outfit
+## Your interview outfit
 
 Generally, try to look as good as one of the supervisors in your field.
 
@@ -88,7 +88,7 @@ For Women:
   - Tote bags
   - Gaudy or silly jewelry or bags
 
-## Research the Company
+## Research the company
 
 Learn even more about the employer than when you applied for the job:
 
@@ -152,7 +152,7 @@ Once you're there, tailor your approach to the interviewer's attitude:
   - Have plenty of applicable ideas prepared to impress them.
   - If they have tons of experience, give a plan that outlines your ideas for the position.
 
-## Practice for the Event
+## Practice for the event
 
 A. Write down at least a dozen [likely interview questions](jobs-5_interview-questions.md):
 
@@ -178,7 +178,7 @@ C. Incorporate the interview's physical aspects:
 - Practice a warm smile.
 - Rehearse how you'll greet the different interviewers.
 
-## Plan Your Interview Day
+## Plan Your interview day
 
 A. The Day Before:
 
@@ -283,7 +283,7 @@ E. During:
 - After the questions, ask about next steps in the process if you're interested.
 - Thank the interviewers for their time.
 
-## After the Interview
+## After the interview
 
 If you suspect anything that could be a larger problem later, walk away:
 
@@ -313,7 +313,13 @@ If the employer asks for references, don't assume they're going to hire you.
 
 - While it's [unethical](morality.md), many hiring managers keep someone ready to start work "just in case".
 
-## Stay in Touch
+If more than a week goes by, assume they're *not* hiring you.
+
+- Even if they run you through multiple rounds, the fact that they're not hiring you right away when they say they have a need is a sign of [severe corporate dysfunction](mgmt-badsystems.md).
+- Though you may be unemployed, your dignity isn't worth their procrastination, especially if you have [talent or skill in anything that other organizations would be happy to have](jobs-specialization.md).
+- This is particularly bad in [industries that hire more young people](cs-jobs-suck.md).
+
+## Stay in touch either way
 
 Try to connect with them on professional social media like [LinkedIn](https://www.linkedin.com/).
 

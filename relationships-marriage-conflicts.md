@@ -201,6 +201,15 @@ Many marital conflicts come from past psychological issues:
 6. Both spouses hold progressively more extreme views and become unwilling to compromise.
 7. Eventually, they'll both completely sever emotional ties with each other.
 
+One of the most significant destructive forces in modern society is through therapy sessions.
+
+- Someone can go to therapy and receive continual sessions, and it's in the therapist's interests to avoid pushing back too much on any [inner conflicts](people-conflicts-inner.md) that their client may have.
+- Therefore, over time the therapist will only hear the side of the story given by their client, but not of their partner.
+- This can mean the person seeking affirmation more than healthy results will create the following scenario:
+  1. They will use the therapist's language to describe issues with everyone else they don't like and diagnoses for themselves, but will avoid accountability.
+  2. They will feel emboldened to generate more [toxic conflict](people-conflicts-bad.md) with their partner.
+  3. While not intended, the therapist's credential will be the justification for their bad relationship decisions, including divorce.
+
 ## The marital breakdown
 
 In effect, most marriages are in various states of decline.

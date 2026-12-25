@@ -14,11 +14,21 @@ Errors come from 2 facts:
 
 Thus, computers make incredibly fast, incredibly accurate mistakes. These are called "errors" or "bugs".
 
-**Syntax errors** are errors in the syntax because the person writing the code didn't follow the instructions precisely. The [IDE](cs-software-ide.md) usually points this out before even running the code, (usually underlined in red) so the programmer can correct it before running the code.
+Syntax error: the person writing the code didn't follow the instructions precisely. The [IDE](cs-software-ide.md) usually points this out before even running the code, (usually underlined in red) so the programmer can correct it before running the code.
 
-**Runtime errors** are errors that *[feel](mind-feelings.md)* logical, but aren't. They tend to crash the program, website, or computer because the computer has instructions that will *never* stop the functioning of the program. In the old days, the entire computer's operating system would freeze when it ran out of [memory](cs-memory.md), but these days the operating system will detect the "stack overflow" and shut down the program before the situation becomes too extreme.
+- Function error: the system called a function that doesn't exist. The easiest fix for this, assuming the function exists in the code, is to move the function above where it will be first called. However, it may also be a matter of local versus global scope.
 
-**Logic errors** are when the computer did everything correctly, but the human didn't. For whatever reason, the [information output](engineering-screen.md) doesn't match what *should* happen. These are frustrating because it *should* work fine, but the engineer successfully created something useless for their [purposes](purpose.md).
+Runtime errors: it [feels](mind-feelings.md) logical, but isn't. They tend to crash the program, website, or computer because the computer has instructions that will *never* stop the functioning of the program. In the old days, the entire computer's operating system would freeze when it ran out of [memory](cs-memory.md), but these days the operating system will detect the "stack overflow" and shut down the program before the situation becomes too extreme.
+
+- Exception error: the program is executing a command that doesn't work. This includes dividing by 0, accessing a data structure that doesn't exist, and converting data types incorrectly.
+- Index error: there was a call for an indexed data value that was larger than the list it referenced (e.g., asking for 12 in a 10-item list).
+- Value error: the data isn't the correct value for working with it.
+
+Logic errors: when the computer did everything correctly, but the results are wrong. For whatever reason, the [information output](engineering-screen.md) doesn't match what *should* happen. These are frustrating because it *should* work fine, but the engineer successfully created something useless for their [purposes](purpose.md).
+
+- Calculation error: the computer did the math wrong.
+- Off-by-one error: somewhere the [computer's zero-based math](math-stat-cs.md) didn't convert to [human ten-based math](math.md).
+- Loop error: The software looped an incorrect number of times.
 
 Often, logic errors earlier in the code's execution will create runtime errors later. This is *extremely* common in complicated computer activities, such as [operating systems](cs-os.md) or [high-graphics](engineering-graphics.md) [games](cs-software-gamedev.md). Shrewd developers hide the error messages while the brilliant ones fix them.
 
@@ -32,9 +42,9 @@ There are a *ton* of simple rookie mistakes with [file/folder management](cs-fil
 
 One good practice is to name the development folder with a space and, preferably, a permitted special character. That way, you can catch errors *before* someone else's computer runs it.
 
-**Platform errors** are issues with the code once it hits the real world: [network](cs-networks.md) issues, [hard drive](cs-memory.md) failure, invalid [file permissions](cs-infosec.md), etc.
+Platform errors: issues with the code once it hits the real world. This can include [network](cs-networks.md) issues, [hard drive](cs-memory.md) failure, invalid [file permissions](cs-infosec.md), and many more.
 
-The easiest way to save misery long-term is to have preset error messages at the beginning of the code (e.g., "Syntax Error", "Runtime Error"). Even simply putting "error" as the output of an "if statement" for an error will go a long way to prevent misery.
+The easiest way to save misery long-term is to have preset error messages at the beginning of the code (e.g., "Syntax Error", "Runtime Error") or having a clear output that gives plenty of relevant information about the error. Even simply putting "error" as the last output of an else statement will go a long way to prevent misery.
 
 ## Debugging
 

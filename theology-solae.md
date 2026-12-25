@@ -7,11 +7,11 @@ In the same way as the Gentiles destroyed the institution of the Jews (and event
 
 At its core, Protestants have 5 Latin-based philosophical assertions, known as "solae", that distinguish their theological differences with the Catholic Church:
 
-1. Sola Scriptura (Scripture alone): The Bible, and no other text or human statements, has final authority.
-2. Sola Fide (faith alone): Faith in Jesus, not any other pathway, leads to salvation.
-3. Sola Gratia (grace alone): God's grace saves us as sinners, and not our works.
-4. Sola Christo (Christ alone): Jesus is the only one with a role in our salvation.
-5. Soli Deo Gloria (to God's glory alone): the purpose of absolutely everything is only for God's glory.
+1. Sola Scriptura (Scripture alone): The Bible, and no other text or human statements, has final authority (2 Timothy 3:16).
+2. Sola Fide (faith alone): Faith in Jesus, not any other pathway or payment, leads to salvation (Ephesians 2:8).
+3. Sola Gratia (grace alone): God's grace saves us as sinners through faith in Christ, and not our works (Romans 1:17).
+4. Sola Christo (Christ alone): Jesus is the only one with a role in our salvation (1 Timothy 2:5).
+5. Soli Deo Gloria (to God's glory alone): the purpose of absolutely everything is only for God's glory (Romans 11:36).
 
 The 5 Solae were originally the first 3, but it truly all stems from the first assertion: if Scripture alone has the only true authority, then human institutions are only optional.
 

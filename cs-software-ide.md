@@ -14,9 +14,11 @@ Instead, if you wanted to, you *could* write software into a text file, then com
 
 Thus, programmers like to use an IDE ("integrated development environment"). It's a glorified [text editor](cs-cli.md) that expands into a toolbox of various things to let programmers write faster, catch [bugs](cs-software-redesign.md) quicker, and stay organized. Also, depending on the language, it'll also interpret on-the-fly or quickly allow [compilation](cs-langs-compilers.md).
 
-There are a *ton* of IDEs, and they all have their strengths, but they're all designed as [productivity tools](success-4_routine.md). Many features are stock-standard:
+There are a *ton* of IDEs, and they all have their strengths, but they're all designed as [productivity tools](success-4_routine.md). Many features are stock-standard compared to plaintext editors:
 
 - Tab completion, which fills in the rest of the likely text that will follow.
+- Color-coded code that distinguishes different parts of the code.
+- A built-in interpreter or compiler.
 
 ## History
 

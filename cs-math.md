@@ -111,6 +111,13 @@ Getting random things for computer applications, therefore, is *not* trivial.
 
 One of the easiest ways to create this solution is with an [algorithm](cs-langs-algorithms.md) called a linear congruential generator (LCG), which is a simple-enough linear calculation that creates near-random numbers. It requires [the Hull-Dobell Theorem's 3 rules](https://en.wikipedia.org/wiki/Linear_congruential_generator) for the formula to work.
 
+One of the most common pseudorandom generators is the Mersenne Twister, which typically uses the Mersenne prime.
+
+1. The Mersenne prime is a prime number that is one less than a power of two.
+2. Therefore, its first numbers are 3,7,31,127,8191, all the way to 2^136279841-1.
+3. There is a complex tempering transform that mixes the bits themselves based on size and left-shifts the bits.
+4. Mersenne Twister algorithms are actually 20 times fater than hardware-based implementations.
+
 ## Functions
 
 All mathematical functions represent inside a computer and present as an [algorithm](cs-langs-algorithms.md).

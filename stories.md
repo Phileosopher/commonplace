@@ -109,7 +109,9 @@ Frequently, most plots tend to fall into a few predictable patterns:
 - Education - a character must [change](people-changes.md) their negative [understanding](mind-understanding.md) of something.
 - Disillusionment - a character's must change their [positive](mind-understanding-certainty.md) [expectations](mind-imagination.md).
 
-Generally, the first-person [perspective](people-image-why.md) is difficult for most people to handle because it constantly reminds them that *they're* not experiencing the story. Instead, writers tend to prefer second-person viewpoints whenever possible, and they tend to add factual inconsistencies to keep the audience guessing about [reality](reality.md) within the story's context.
+Generally, the first-person [perspective](people-image-why.md) is difficult for most people to handle because it constantly reminds the audience that *they're* not experiencing the story and the suspension of disbelief requires the writer to intimately and strictly articulate only what that character understands in the way they understood it. Instead, writers tend to prefer second-person viewpoints whenever possible, and they tend to add factual inconsistencies to keep the audience guessing about [reality](reality.md) within the story's context.
+
+In any story, the villain's journey will run as a parallel and inferior plot to the protagonist. That plot will rhythmically and poetically bounce back-and-forth between them to draw a distinction. At the highest level, the villain is just like the protagonist, but made different [decisions](mind-decisions.md) at key points in the story.
 
 ### World-building
 

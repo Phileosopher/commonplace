@@ -96,6 +96,14 @@ Among these standards, the US National Institute of Standards and Technology (NI
 - Respond: for when things fail or are stolen, to act to mitigate the damage
 - Recover: for when things fail or are stolen, to bring things back online
 
+The standards, however, are relatively straightforward as a matter of common sense:
+
+1. Keep everything secure.
+2. Stay updated on everything that needs updating.
+3. When hacked, have standards in place already to mitigate the damage.
+4. Prioritize the organization's assets first, the users' critical data second, and everything else third.
+5. If user data is breached, notify the public about the breach.
+
 ## Risks from rules
 
 Managing [cybersecurity](cs-infosec.md) for large organizations is vastly complicated compared with [individually-focused security](safety-security.md).

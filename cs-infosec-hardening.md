@@ -78,3 +78,12 @@ Have a burner browser to work with any suspicious situations.
 - Even if you use privacy-minded things browser features (e.g. private windows, no cookies), some services will still detect other content in that browser.
 - For this reason, have a "burner" browser that has absolutely nothing in it.
 - Preferably, it should use a different framework (e.g., Firefox uses Gecko, Brave uses Chromium)
+
+Always know what website you're going to before selecting it.
+
+- Check the URL (whatever.com) instead of the label (Click To Go To This Website Now).
+- You can usually right-click on desktops or long-press on mobile devices to learn information about the link before selecting it.
+- This is harder than it seems if you have any [habits](habits.md) of opening emails or app links.
+- Unshorten all URLs, since many of them will set ad tracking cookies.
+  - Either get a browser plugin to remove tracking, or delete the back part of the URL that uses a unique identifier.
+    - e.g., "website.com/blog-article/?ikhgajknic34uvhina51fdkn" means everything after the question mark is tracking data.

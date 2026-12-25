@@ -164,8 +164,8 @@ A child needs *both* a mother and a father figure:
   - The mother works to [maintain the home](home-housekeeping.md) and manage numerous details, including the children.
   - The more analytical spouse [manages the finances](money-1_why.md).
   - The parents have authority over the children, who possess miniature roles that imitate their same-sex parent until they move out.
-  - LGBetc. marriages often give confusing guidelines for children about how to define male or female behavior, as well as how they should naturally interact.
-  - Polyamorous relationships (e.g., 2 males and 1 female) can confuse the children about which of those father or mother figures to model.
+  - LGBetc. marriages often give confusing guidelines for children about how to define male or female behavior, as well as how they should naturally interact with society in general.
+  - Polyamorous relationships (e.g., 2 males and 1 female) can confuse the children about which of those father or mother figures to model, and in which context.
 - The quality of good parenting travels downward through a scientifically proven hierarchy:
   1. Mom and dad loving each other [inside marriage](relationships-marriage.md) and parenting together.
   2. Surrogate parents replacing at least one of the roles (e.g., a grandfather and mother).

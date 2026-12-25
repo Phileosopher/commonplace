@@ -67,6 +67,7 @@ There is also paratext with chapters and verses to make the Bible easier to navi
 - In 1382, Stephen Langton added chaptering to the Wycliffe English Bible.
 - In 1448, a Jewish rabbi named Nathan added verses to the Old Testament.
 - In 1555, Robert Estienne, also known as Stephanus, used Nathan's numbering and added the New Testament numbering.
+- In 1899, Louis Klopsch decided to print Jesus' words in red, which was to distinguish from the rest of the text but has created quite a bit of theological controversy (e.g., the words are more inspired, Jesus wasn't present in the Old Testament, etc.)
 
 ## Tanakh / Old Testament
 

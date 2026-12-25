@@ -31,4 +31,6 @@ The diagram must add value to the user, or it's a bad diagram. If it isn't inten
 
 There are [a vast selection of diagrams](data-viz-specific.md), which all have their own benefits and drawbacks.
 
+Flowcharts are common diagrams that indicate a sequence of states based on conditions that change between those states.
+
 One of the most common computer version of a diagram comes through Unified Modeling Language (UML), which gives an easy form of coding a diagram that can be usable anywhere.

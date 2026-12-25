@@ -126,6 +126,8 @@ APPLICATION: While extreme beliefs aren't generally accurate, having a wide vari
 
 As we [age](maturity.md), we either build new understanding to build more assertion or will let our [past trauma](hardship-ptsd.md) scramble our understanding and erode any confidence we had.
 
+The clearest indicator of cognitive understanding comes in the ability for someone who can explain the concept in very simple terms that someone outside the domain (such as [a teenager](maturity.md)) can easily grasp.
+
 ## Social understanding
 
 As we continue to mull over the things we understand and make [conversations](people-conversation.md) with others, we start discovering [patterns](symbols.md) that keep arising throughout existence. Those patterns represent certain [universal characteristics](humanity-universals.md) of human experience.

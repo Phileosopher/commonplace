@@ -6,9 +6,7 @@ Logically eliminate the answers to multiple-choice questions:
 - You can usually remove absurd answers, which will also often remove "all the above" answers as well.
 - If two answers can't logically *both* be the answer, then "all the above" is the wrong answer.
 - All-inclusive adverbs (always, never, must, only, merely) are less frequently the right answer, since most things in life aren't all-inclusive.
-- Consider the lengths of the correct answers on the rest of the test:
-  - If the correct answer is usually longer, choose the longer answer.
-  - If the correct answer is usually shorter, choose the shorter answer.
+  - Pay attention to qualifiers that adapt the answer (e.g., most efficient, best describes, most common).
 - If there are different number values, the correct answer is likely one of the ones in the middle.
 - When two answers have opposite meanings, the correct answer is likely one of those two.
 - If the grammar of one of the choices doesn't match the question, that answer is usually wrong.
@@ -23,6 +21,9 @@ Logically eliminate the answers to multiple-choice questions:
 
 You can usually feel your way through an essay question you don't know:
 
+- Consider the lengths of the correct answers on the rest of the test:
+  - If the correct answer is usually longer, choose the longer answer.
+  - If the correct answer is usually shorter, choose the shorter answer.
 - Write out ideas in the margins to prevent forgetting them.
 - Drop in as many terms and jargon as you can remember.
 - Thoroughly write out as much as you can, since the reviewer is likely looking for a list of details.

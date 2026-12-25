@@ -15,7 +15,7 @@ A compilation of silly, nerdy stuff worth memorializing: [EntertainingSpace](htt
 
 ## Geeky literature
 
-[Vim Kōans](https://blog.sanctum.geek.nz/vim-koans/) and [The Dharma of Vi](https://blog.samwhited.com/2015/04/the-dharma-of-vi/) - Zen wisdom for the age (a very, *very* specific age)
+[Vim Kōans](https://blog.sanctum.geek.nz/vim-koans/), [The Dharma of Vi](https://blog.samwhited.com/2015/04/the-dharma-of-vi/), [Some AI Koans](https://www.catb.org/jargon/html/koans.html) - Zen wisdom for the age (a very, *very* specific age)
 
 ## Pranks/optics
 

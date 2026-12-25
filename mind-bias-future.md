@@ -29,6 +29,8 @@ Nature appeal - we believe natural things are good and unnatural things are bad
 
 Oven logic - we assume adjusting one condition can compensate for changes in another
 
+Overview effect - when we see Earth from space, we come to believe our planet is fragile and easily destroyed
+
 Prevention bias - we prefer to spend more resources on prevention than detection/response, even when they're the same effectiveness
 
 Process of elimination fallacy/Sherlock Holmes fallacy/arcane explanation - we consider an explanation correct when we remove other explanations

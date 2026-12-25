@@ -1,7 +1,32 @@
 
-# The boundaries that need setting with children
+# The boundaries that children need
 
-Many times, they are hyperactive because they need an outlet for their energy.
+Broadly, there are only several major classifications of boundary-setting in a home:
+
+- Authoritarian: heavy focus on [rules](people-rules.md) and conforming to them.
+  - The children learn they can't cry, act, perform, play, and many other things.
+  - To survive, they learn to be [successful](success-1_why.md), but also how to neglect their [feelings](mind-feelings.md).
+  - Later in adulthood, they will have trouble self-defining their [desires](meaning.md).
+  - Many workaholics and bureaucrats were raised in authoritarian homes.
+- Permissive: very few boundaries, with the freedom to do what they want.
+  - The children [learn](mind-understanding.md) many things, including things their parents didn't want them to learn.
+  - However, while they can often become [creative](mind-creativity.md), they will have poor skills in [conflict management](people-conflicts-bad.md) and [self-regulation](mind-awareness-feelings.md).
+  - Many artists and [professional victims](https://gainedin.site/victim) were raised in permissive homes.
+- Authoritative: firm standards, but they saw the standards were set with [love](people-love.md).
+  - Their parents were compassionate, but didn't remove the children from challenges, so they learned to [succeed](success-1_why.md) generally.
+  - Later in adulthood, their freedom to appropriately express allows them to be [creative](mind-creativity.md) while also only [consenting](people-contracts.md) to rules they understand.
+  - Most well-adjusted people grew up in authoritative households.
+- Neglectful: the parents were almost entirely uninvolved.
+  - This is like permissive parenting, but without any emotional support, so the child has to learn to solve their own problems without help.
+  - While this can allow them to be highly [self-sufficient](hardship-disaster.md) later in adulthood, they can also feel constant [meaninglessness](meaning.md) (nihilism) and tremendous [bitterness](mind-feelings-anger.md).
+  - Many phlilosophers and criminals were raised in neglectful homes.
+- Snowplows/Helicopter parenting: the parents were over-involved and removed all obstacles from the children.
+  - Frequently, the parents over-reacted to [their personal trauma](hardship-ptsd.md) and tried to prevent the children from suffering any comparable hardship.
+  - While the children learn to [trust](mind-trust.md) their [community](groups-large.md) into adulthood, they also will have trouble [making decisions](mind-decisions.md) or overcoming challenges by themselves.
+  - Most materialists, hyper-consumers, uncreative people, and "sheeple" were raised with helicopter parents.
+- This is also not a clear demarcation, and most parenting is actually a combination of all the styles.
+
+Many times, children are hyperactive because they need an outlet for their energy.
 
 - If they can get the energy out in about 3 minutes, they can usually stay well-behaved for at least 20.
 - Use [Freddish](language-speaking-children.md) to tell them it's time to get ready for something.

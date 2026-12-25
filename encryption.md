@@ -93,6 +93,10 @@ Almost all computer-based encryption is doing the same thing:
 3. Transfer/store the information in its encoded form.
 4. Decode/verify it later.
 
+Optionally, before hashing the information can have "salting", which adds random strings of data to obfuscate the hash's pattern. This creates a unique secret, but unlike encryption can't be reversed.
+
+- There is also peppering, which is salting across all users, compared to how salting is user-specific. While it requires resetting passwords with any compromise, it's particularly useful against database-only breaches and keeping leaked backups encrypted.
+
 However, computers use several possible types of encryption systems:
 
 - Symmetric: a key encrypts and decrypts the data.

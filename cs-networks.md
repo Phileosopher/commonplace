@@ -37,7 +37,9 @@ While networks started getting faster starting in the 1990s, there's still a maj
 
 ## Topology
 
-There are different types of conventional network "topologies" to connect computers with other computers:
+The number of *possible* network connections is N(N-1)/2. This is an exponential curve, and the reason why complexity scales absurdly with size.
+
+However, not all connections need to be directly connected, so tthere are different types of conventional network "topologies" to connect computers with other computers:
 
 - Point-to-point - Direct connection between two computers.
 - Bus - One straight line: A connected to B, B to C, C to D

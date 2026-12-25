@@ -58,6 +58,17 @@ Designing software requires a few key tools:
 
 ## Design
 
+Each software runs through a predictable cycle:
+
+1. Issue analysis - identify the information that must be represented, and how the selected [programming language](cs-langs.md) will represent it.
+2. Data definitions - define what data will go through it, and make a good variety of sample input [data](data.md).
+3. Purpose definition - create a concise answer to *what* that function will compute, and define the steps that will create the result.
+4. Functional examples - work through examples that show the function's purpose.
+5. Function template - translate the data definitions into an outline of the function.
+6. Function definition - fill in the gaps in the function template by using the purpose definition and sample data.
+7. Testing - use the examples as tests and make sure the function passes all of them, which helps find all [errors](cs-software-redesign.md).
+8. Document - after making the function, create [documentation](language-text-documentation-cs.md) to clarify how to use the function, using sample data to give examples.
+
 There are 3 major types of programs, and their type determines how to approach designing it:
 
 1. Completely abstracted programs that work with clear and simple specifications (e.g., adding 2 numbers).
@@ -77,16 +88,11 @@ No matter what someone is designing, they need to keep a few large-scale ideas i
 7. [Memory](cs-memory.md) works in a hierarchy, and it's either fast or plentiful. While programmers want fast, cheap, and large memory, they'll need to trade off one of them. The capacity of various speeds determines the size of solvable problems. While the "cache" is a great workaround for memory limits, there are *always* hard tradeoffs between fast and large.
 8. Computers need to be dependable, so make the systems "redundant" with multiple copies of everything. Use ECC, store results in different memory registers than inputs, have the software backup user data often, and verify anything downloaded with [checksums](encryption.md).
 
-For each function, a programmer should design it first:
+There are several major programming constructs that define the exact implementation for the code itself, and are layer into each other to create all possible permutations:
 
-1. Issue analysis - identify the information that must be represented, and how the selected [programming language](cs-langs.md) will represent it.
-2. Data definitions - define what data will go through it, and make a good variety of sample input [data](data.md).
-3. Purpose definition - create a concise answer to *what* that function will compute, and define the steps that will create the result.
-4. Functional examples - work through examples that show the function's purpose.
-5. Function template - translate the data definitions into an outline of the function.
-6. Function definition - fill in the gaps in the function template by using the purpose definition and sample data.
-7. Testing - use the examples as tests and make sure the function passes all of them, which helps find all [errors](cs-software-redesign.md).
-8. Document - after making the function, create [documentation](language-text-documentation-cs.md) to clarify how to use the function, using sample data to give examples.
+1. Sequence: the code runs in the exact order it was written, top to bottom.
+2. Selection: the program makes decisions based on [logical](logic.md) conditions and only runs the relevant blocks of code.
+3. Iteration: repeat actions over and over.
 
 ## Building
 

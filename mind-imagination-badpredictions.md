@@ -356,6 +356,10 @@ All this stuff about traveling around the universe in space suits - except for l
 Edward Purcell, Harvard radio astronomer
 1960
 
+Doomsday: Friday, 13 November, A.D. 2026: at this date human population will approach infinity if it grows as it has grown in the last two millennia.
+Heinz von Foerster, Patricia M. Mora, Lawrence W. Amiot, Department of Electrical Engineering, University of Illinois, Urbana
+1960
+
 Transmission of documents via telephone wires is possible in principle, but the apparatus required is so expensive that it will never become a practical proposition.
 Dennis Gabor
 1962

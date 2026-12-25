@@ -80,12 +80,17 @@ This Agreement may have been translated if I have made them available to You on 
 
 I have licensed, not sold, the Service to You for use strictly in accordance with the terms of this Agreement. The content and trademarks on my Services, unless otherwise noted, are My exclusive intellectual property. I grant You a revocable, non-exclusive, non-transferable, limited license to download, install and use the Service strictly in accordance with the terms of this Agreement.
 
-The license that I have granted You for the Service is dependent upon whether it is computer code, and your purpose for your activity:
+The license that I have granted You for the Service is dependent upon whether it is computer code, and your purpose for your activity.
 
-1. All forms of usage for any computer code where you have received direct written consent: for all usage with my consent, you are bound by the [3-Clause BSD License](https://opensource.org/license/BSD-3-clause).
-2. All forms of usage for any computer code where you have not received written consent by Me: for all usage without My consent, you are bound by the GNU [General Public License, or GPL](https://www.gnu.org/licenses/gpl-3.0.en.html).
-3. Your personal, non-commercial purposes for anything that is not computer code: for non-commercial purposes, Your use is bound by the Creative Commons [CC0](https://creativecommons.org/publicdomain/zero/1.0/) license. You are free to reuse, republish, and reprint its content (examples include archiving, web scraping, and modifying it). This includes decrypting, reverse compiling, and reverse engineering any of My software.
-4. Your personal, commercial purposes for anything that is not computer code: for commercial purposes, Your use is bound by the Creative Commons [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/). You are free to reuse, republish, and reprint its content (examples include archiving, web scraping, and modifying it), but You must honor additional limits:
+If the Service is computer code:
+
+1. All forms of usage where you have received direct written consent: for all usage with my consent, you are bound by the [3-Clause BSD License](https://opensource.org/license/BSD-3-clause).
+2. All forms of usage where you have not received written consent by Me: for all usage without My consent, you are bound by the GNU [General Public License, or GPL](https://www.gnu.org/licenses/gpl-3.0.en.html) unless otherwise specified.
+
+If the Service is a creative work:
+
+1. Your personal, non-commercial purposes: for non-commercial purposes, Your use is bound by the Creative Commons [CC0](https://creativecommons.org/publicdomain/zero/1.0/) license. You are free to reuse, republish, and reprint its content (examples include archiving, web scraping, and modifying it). This includes decrypting, reverse compiling, and reverse engineering any of My software.
+2. Your personal, commercial purposes for anything that is not computer code: for commercial purposes, Your use is bound by the Creative Commons [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/). You are free to reuse, republish, and reprint its content (examples include archiving, web scraping, and modifying it), but You must honor additional limits:
    1. You must attribute Me as the original creator of the work. I prefer receiving written consent first and consider it ethical, but do not require it.
    2. You must provide the same CC BY-SA license upon your work to permit others to do the same.
    3. You are not permitted to decrypt, reverse compile, or reverse engineer My software without My express permission. Please contact Me if you wish to do so.

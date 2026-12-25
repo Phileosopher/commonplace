@@ -13,10 +13,20 @@ One key detail about Python is that it is relatively sparse on the punctuation, 
 
 ## Features
 
+Compared to many other languages, Python is very math-friendly, and there are more mathematical operations available than many other languages.
+
 One convenient feature within Python is the formatted string literal, or f-string. It allows a convenient syntax to interpolate strings from various other [data types](data.md):
 
 - fstring = f'This represents {number} examples of the concept for {name} to understand.'
 - fstring = f'This {specific_number:.3f} always presents 3 decimal points even if the number is an integer.'
+
+A tiny detail worth noting is that Python's interpreter reads from right to left, so the code executes in that order. However, mathematical calculations use [standard arithmetic operations](math-arithmetic.md), from left to right.
+
+You can use the "_" indicator inside numbers as a type of thousands separator. It makes large numbers much easier to read.
+
+[Data types](data.md) are implicitly typed, and then they are implicitly adapted as well. This is convenient, until you want a specific data type, and then you'll have to make sure you're clarifying what type of data you want it to express as.
+
+- In practice, this basically means that most integers become floats if you operate on them long enough.
 
 ## Scaling
 
