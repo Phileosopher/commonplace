@@ -129,6 +129,8 @@ Glue record - a DNS resource record that helps prevent a circular reference when
 
 GPL - GNU General Public License, an extremely permissive copyleft legal framework for distributing code
 
+Generic programming - programming commands written in plain language
+
 Geolocation - computer information about geographical location
 
 GNSS - global navigation satellite systems, a meta-concept referring to GPS and other related systems for satellite-based navigation

@@ -20,13 +20,32 @@ One convenient feature within Python is the formatted string literal, or f-strin
 - fstring = f'This represents {number} examples of the concept for {name} to understand.'
 - fstring = f'This {specific_number:.3f} always presents 3 decimal points even if the number is an integer.'
 
-A tiny detail worth noting is that Python's interpreter reads from right to left, so the code executes in that order. However, mathematical calculations use [standard arithmetic operations](math-arithmetic.md), from left to right.
+A tiny detail worth noting is that Python's interpreter reads from right to left, so the code executes in that order. Mostly:
+
+- Mathematical calculations use [standard arithmetic operations](math-arithmetic.md), from left to right.
+- Also, when a function has any default parameters, Python requires them to be specified at the end of the function call, *after* all the required parameters.
+
+Not all function parameters are necessary, and optional arguments have a pre-existing value specified with them (e.g., x=None).
+
+- To make the arguments optional, add "*" to its beginning (e.g., "*args") and place it as the last argument in the function.
+- To make the arguments optional and also map them to a keyword (i.e., a [dictionary data structure](data-structures.md)), add "**" to its beginning (e.g., "**kwargs") and place it as the last argument in the function.
 
 You can use the "_" indicator inside numbers as a type of thousands separator. It makes large numbers much easier to read.
 
 [Data types](data.md) are implicitly typed, and then they are implicitly adapted as well. This is convenient, until you want a specific data type, and then you'll have to make sure you're clarifying what type of data you want it to express as.
 
 - In practice, this basically means that most integers become floats if you operate on them long enough.
+
+One specific form of syntactic sugar for Python is comprehensions for lists, sets, and dictionaries.
+
+- Essentially, most programming would require three separate lines:
+  1. initialize a data structure as a variable (e.g., x = list())
+  2. for (item) in (iterable range with condition as an argument)
+  3. (expression to use)
+- Instead, comprehensions stick it all in one line:
+  - variable = [(expression) for (item) in (iterable range with condition as an argument) if (optional expression) else (optional expression)]
+- Further, there are shortcuts for *nested* comprehensions.
+- While it may seem counterintuitive, comprehensions are actually a little bit faster to execute. The tradeoff is that they can become incredibly hard to read.
 
 ## Scaling
 

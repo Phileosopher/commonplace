@@ -151,6 +151,11 @@ Don't pay a salary premium to compensate for a miserable workplace.
 
 - Instead, devote at least some money to equipping them to have an easier time in the workplace (e.g., paying to keep equipment well-maintained).
 
+Be *very* careful outsourcing your applicant hunt to a computer or third-party organization.
+
+- Applicant tracking systems (ATS) are designed to reject many applicants to find key workers. Often, however, it can work so narrowly that it can revoke workers who are absolutely qualified for the job.
+- Many times, it can be through minor semantic name changes (e.g., Perl/Raku vs. Raku, React.js vs. React, "OSHA-certified" vs. "OSHA certified").
+
 ## Interviewing
 
 Every time you need to interview, improve your process.

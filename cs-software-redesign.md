@@ -21,14 +21,16 @@ Syntax error: the person writing the code didn't follow the instructions precise
 Runtime errors: it [feels](mind-feelings.md) logical, but isn't. They tend to crash the program, website, or computer because the computer has instructions that will *never* stop the functioning of the program. In the old days, the entire computer's operating system would freeze when it ran out of [memory](cs-memory.md), but these days the operating system will detect the "stack overflow" and shut down the program before the situation becomes too extreme.
 
 - Exception error: the program is executing a command that doesn't work. This includes dividing by 0, accessing a data structure that doesn't exist, and converting data types incorrectly.
-- Index error: there was a call for an indexed data value that was larger than the list it referenced (e.g., asking for 12 in a 10-item list).
 - Value error: the data isn't the correct value for working with it.
+  - Index error: there was a call for an indexed data value that was larger than the list it referenced (e.g., asking for 12 in a 10-item list).
+  - Key error: the specified key wasn't in a dictionary
 
 Logic errors: when the computer did everything correctly, but the results are wrong. For whatever reason, the [information output](engineering-screen.md) doesn't match what *should* happen. These are frustrating because it *should* work fine, but the engineer successfully created something useless for their [purposes](purpose.md).
 
 - Calculation error: the computer did the math wrong.
 - Off-by-one error: somewhere the [computer's zero-based math](math-stat-cs.md) didn't convert to [human ten-based math](math.md).
 - Loop error: The software looped an incorrect number of times.
+- Zero division eror: the computer is trying to divide by zero.
 
 Often, logic errors earlier in the code's execution will create runtime errors later. This is *extremely* common in complicated computer activities, such as [operating systems](cs-os.md) or [high-graphics](engineering-graphics.md) [games](cs-software-gamedev.md). Shrewd developers hide the error messages while the brilliant ones fix them.
 
@@ -36,9 +38,11 @@ Another easy way to avoid logic errors is to practice [good coding habits](progr
 
 There are a *ton* of simple rookie mistakes with [file/folder management](cs-files.md) that create logic errors:
 
-- Naming the file/webpage incorrectly (e.g., "My File With Spaces In It.html" will *not* work on an older computer or a website)
-- Failing to reference the correct file (e.g., "CaseSensitive.txt" isn't "casesensitive.txt")
-- Failing to reference the correct folder/path ("./docs/image.jpg" is [*not* the same](cs-cli.md) as "../docs/image.jpg")
+- Name error: naming the file/webpage incorrectly.
+  - Further, names with spaces such as "My File With Spaces In It.html" will *not* work on older computers or code.
+  - Failing to reference the correct file isn't always easy to catch. "CaseSensitive.txt" isn't the same as "casesensitive.txt" in Linux, but often is in Windows.
+- Failing to reference the correct folder/path is easy as well. "./docs/image.jpg" is [*not* the same](cs-cli.md) as "../docs/image.jpg".
+  - One of the easiest workarounds for this, counterintuitively, is to use relative references as much as possible, though it means that all the *other* references need to move with it if that file's location changes.
 
 One good practice is to name the development folder with a space and, preferably, a permitted special character. That way, you can catch errors *before* someone else's computer runs it.
 

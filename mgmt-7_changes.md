@@ -68,6 +68,11 @@ Communicating changes is an art form that requires very specific awareness over 
 - Openly, plainly communicate when things have gone wrong.
   - People aren't stupid, and pretending that something didn't happen is an additional insult to the members' intelligence.
 
+One irony of Agile software development was that managers started only prioritizing flaws that the customers noticed.
+
+- The trouble is that it meant that most systems stay broken, even when they scale.
+- The mindset of doing things well isn't as glamorous, and the quality control produces results a little more slowly, but it guarantees less things breaking and generally causes less chaos for managers to clean up later.
+
 ## Growth
 
 The only way a large organization can grow is by having large-minded systems around it.

@@ -141,6 +141,7 @@ In particular, the covert narcissist is most closely represented in monster movi
   - The [love](people-love.md) and [community](groups-large.md) that comes with legitimate [church experience](church.md) rapidly stops all narcissistic behavior.
   - This extends to the crucifix, which represents the complete sacrifice of [Jesus Christ](https://theologos.site/gospel/), which dismantles everything they stand for.
 - The garlic deters them because it is an ancient antiseptic, but is also a bit of a social deterrent (since garlic breath is *not* pleasant).
+- Their lack of presence in a mirror demonstrates their complete and utter [self-unawareness](mind-awareness.md).
 - The undying nature comes through how a narcissist never seems to receive the proper justice they deserve.
 
 ## A narcissist's descent

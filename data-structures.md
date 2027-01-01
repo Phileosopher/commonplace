@@ -5,7 +5,15 @@ To store information, engineers have a variety of possible techniques to work wi
 
 At its base, there are [data primitives](data.md). They are combined to create more elaborate structures of data.
 
-There are *many* elaborate ways to store data. Each one has its "use cases".
+There are *many* elaborate ways to store data. Each one has its "use cases", and each data structure has five major aspects:
+
+1. Nature: the structure of the data and how it's stored.
+2. Insertion: how to add data to that structure.
+3. Access: how to find data in the structure.
+4. Update: how to replace data in the structure.
+5. Deletion: how to remove data from the structure.
+
+While many data structures are ordered, not all of them are, which heavily affects how easy it is to work with that data.
 
 ## Lists
 
@@ -102,6 +110,10 @@ An associative array, or "dictionary", is a variation of an array, but uses a "k
 While the values can be the same, each key must be unique or the database will spit out an error. Thus, `bobjohnson@yahoo.com` is taken right now, but `bobjohnson_2015@yahoo.com` or `bobjohnsondestroyerof17worldsofwarcraft@yahoo.com` might still be open.
 
 If the key is designed to grab more than one value, then the data structure is called a "multimap".
+
+Dictionaries are *not* ordered, which can make accessing them complicated, but adding to them doesn't require sorting.
+
+Dictionaries are also built on smaller data structures, so the key or value could absolutely be an integer, list, tuple, or something else. This can make things *very* complicated sometimes.
 
 ### Stacks
 

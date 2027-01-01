@@ -28,6 +28,11 @@ Do *not* expect any systems to legitimately show the status of a project.
 - It's also likely that members of the group will leave the project or the original plan gets abandoned.
 - Often, the only way to resolve this is through *lots* of communication, mixed with having to make difficult decisions.
 
+Ironically, managers do *not* communicate as much as they think they do.
+
+- Even with all the meetings they hold, most managers will waste time and not communicate important information.
+- The best way to avoid wasting time is to work *very* hard at [improving your speaking skills](education-how.md).
+
 ## Making schedules
 
 People almost never work as much as they say they do.

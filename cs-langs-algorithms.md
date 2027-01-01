@@ -34,6 +34,8 @@ Computer scientists focus on how much time and memory those algorithms take with
 
 However, most data scientists worry the most about Big O because it's the most likely to leave the computer hung-up on calculating.
 
+- Part of the issue is because many operations do not scale linearly, but quadratically (i.e., exponentially). Scanning a list for text is linear (search x for 1 through n), but finding a relationship between a list and another list is quadratic (search 1 through n against 1 through n).
+
 ## Searching algorithms
 
 It may seem simple to search for stuff, but it gets complicated with 100,000,000 points of data. Even a 1% increase in efficiency is a noticeable improvement.

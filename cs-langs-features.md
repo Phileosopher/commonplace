@@ -11,7 +11,7 @@ Deciding how to assemble the high-level logic is complicated, and based heavily 
 - Do you want it to use copy-pasted boilerplate "callable" procedures, or do you want it to group things as "objects" which each have special rules (i.e., object-oriented vs. procedure-oriented)?
 - Do you want to maximize the computer's efficiency with lower high-level languages (e.g., C) or want something super easy to learn (e.g., Ruby on Rails)?
 
-There's no "one-size-fits-all" solution for a high-level language. But, some languages *do* work better than others for various applications.
+There's no "one-size-fits-all" solution for a high-level language. But, some languages *do* work better than others for various applications. It really comes down to how much time you want to spend on making it efficient and precise, versus how fast you want to slap it together and move to something else.
 
 Some languages are really, *really* specific (e.g., HTML, CSS). Think of them as only existing in a certain "box" of possible solutions. If you want to write web-enabled content, HTML is your friend, but will abandon you when you want to make a fun game.
 
@@ -44,6 +44,8 @@ There are a *lot* of people who work with computers. The beauty of [specializati
 
 Thus, many programmers have created "libraries" of [functions](math-formulas.md). By using a library, programmers can create vastly complex things with only a few lines of code. It's basically a big block of commands that you can add to your language that save the time of building the functions yourself.
 
+- Positional arguments are sequentially mapped (e.g., function(a,b,c) gets used as a,b,c) and keyword arguments are mapped according to their keyword (e.g., function(a=2,b=3,c=1) gets used as c,a,b).
+
 For any popular language, most typical things have *many* libraries to choose from. Unless you have an edge case, there's probably a library for that.
 
 Beyond [debugging](cs-software-redesign.md) and writing code, a programmer spends a *lot* of time researching to find library packages that make their life easier.
@@ -75,6 +77,12 @@ To work with large sets of data, there's a reliable two-step model for processin
    - e.g., the dataset [1,2,3] can have a mapped function of (x => x * 2), which makes [2, 4, 6].
 2. Reduce the information step-by-step:
    - e.g., to add [7, 8, 9], reduce 7 and 8 to 15, then reduce 15 and 9 to 24.
+
+## Lambdas
+
+Lambda functions are unnamed little functions that operate as small one-line code for small tasks.
+
+While the [Lisp](cs-langs-specific-lisp.md) and ML family of languages (e.g., Haskell, OCaml, F#) use lambdas as a core concept, many others like [Java](cs-langs-specific-java.md), C#, [Python](cs-langs-specific-python.md) and [C++](cs-langs-specific-cpp.md) have had lambdas added.
 
 ## API
 
@@ -246,18 +254,45 @@ Back in the day, programmers used all-caps to delineate commands. This was when 
 - WHILE I have a handle
 - ELSE on what syntax is about
 
-Now, programmers often use "camel case" or "Pascal case" or "bicapitialization", all in one word, no special characters like periods or commas. It separates out the words for easy reading, but it's still "one" word:
+Now, programmers often use "camel case" or "bicapitialization", all in one word, no special characters like periods or commas. It separates out the words for easy reading, but it's still "one" word:
 
 - hairColor
 - HairColor
 - headShapePlayerCharacter
 - playerHitPointsAfterFirstBossButBeforeFinalBoss
 
-If you have multiple words, many languages use the convention of "snake case":
+If you have multiple words, many languages use the convention of "snake case", which uses no capital letters and underscore separators:
 
 - player_hit_points
 - hat_color
 - cheese_eaten
+
+While less common, there is also "PascalCase", made popular by the Pascal programming community, which starts every word with a capital letter and no separators:
+
+- MyVariable
+- ThisClass
+- StartedCar
+
+Of course, text editing is a *huge* part of most software development, so there are many other options:
+
+- Screaming Snake Case or Make Constant Case: test string becomes TEST_STRING
+  - Particularly useful with older programming languages and operating systems
+- Dot Case: test string becomes test.string
+  - Particularly useful when working with [file names](cs-files.md).
+- Header Case or Train Case: test string becomes Test-String
+- No Case: testString becomes test string
+- Flat Case: testString becomes teststring
+- Pascal Snake Case: Test string becomes Test_String
+- Camel Snake Case: Test string becomes test_String
+- Kebab Case: Test string becomes test-string
+- Screaming Kebab Case: Test string becomes TEST-STRING
+- Path Case: test string becomes test/string
+- Sentence Case: testString becomes Test string
+- Sponge Case: Test string becomes tEsT StRiNG
+- Capital Case: Test string becomes Test String
+- Lower Case: Test string becomes test string
+- Upper Case: Test string becomes TEST STRING
+- Title Case: test-string instructions becomes Test-String Instructions
 
 If you just need to use placeholder variables, most programmers use "foo" and "bar". Its history goes back to [MIT's Model Railroad Club](https://en.wikipedia.org/wiki/Foobar#History_and_etymology), because computers have always been cool.
 
